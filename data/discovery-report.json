@@ -1,6 +1,9 @@
 {
   "admitted": [
-    "vukan-markovic/Github-Android-Action"
+    "onramper/action-deploy-aws-static-site",
+    "brunnojob/ForgeLabs",
+    "bcomnes/deploy-to-neocities",
+    "ghalactic/github-release-from-tag"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -90,8 +93,8 @@
       "status": "rejected"
     },
     "Dicklesworthstone/doodlestein_self_releaser": {
-      "checked_at": "2026-10-13T12:13:52.792695+00:00",
-      "reason": "No action.yml or action.yaml at Dicklesworthstone/doodlestein_self_releaser@e9eaace4cc8e732ab2d748b9e20ebbb1326cdd5e",
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at Dicklesworthstone/doodlestein_self_releaser@bb44aa3fbe01efa8809cd9bdd08755efbbb3304b",
       "status": "rejected"
     },
     "Drieam/rspec-github": {
@@ -237,8 +240,8 @@
       "status": "rejected"
     },
     "LindseyB/dummy": {
-      "checked_at": "2026-11-24T15:20:57.267879+00:00",
-      "reason": "No action.yml or action.yaml at LindseyB/dummy@68884ed3a8592fe32642c4e584f5a54e9377d331",
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at LindseyB/dummy@355a249937f64b160ad7ecf5ac9b48a6d5bedcd8",
       "status": "rejected"
     },
     "MauroDruwel/NIMStats": {
@@ -295,8 +298,8 @@
       "status": "rejected"
     },
     "ProxyScrape/free-proxy-list": {
-      "checked_at": "2026-11-24T15:20:57.267879+00:00",
-      "reason": "No action.yml or action.yaml at ProxyScrape/free-proxy-list@5ab0f08fe0ec965f80d433a9258699d041cf3d2f",
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at ProxyScrape/free-proxy-list@71391aebe522a8c29d72fdafe61be5131fd23a7d",
       "status": "rejected"
     },
     "RamiKrispin/ai-dev-2024-ml-workshop": {
@@ -363,8 +366,8 @@
       "status": "admitted"
     },
     "TideDra/zotero-arxiv-daily": {
-      "checked_at": "2026-10-31T10:37:49.470676+00:00",
-      "reason": "No action.yml or action.yaml at TideDra/zotero-arxiv-daily@0b1df9d118342f89091a3d9957e91b42db06020b",
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at TideDra/zotero-arxiv-daily@808e6a05e9db02ab946744a331a2ee3f922e4d12",
       "status": "rejected"
     },
     "UiPath/coder_eval": {
@@ -525,6 +528,12 @@
       "reason": "No action.yml or action.yaml at bartstc/vite-ts-react-template@fce5cfb4f25cb5cf3cf4615bef659f19bb4e577f",
       "status": "rejected"
     },
+    "bcomnes/deploy-to-neocities": {
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "d3130bbcb634128d79a86a8b02a7d2b61ed39879",
+      "status": "admitted"
+    },
     "benchmark-action/github-action-benchmark": {
       "checked_at": "2026-09-15T09:38:35.764623+00:00",
       "scanner_version": "1.30.1",
@@ -535,6 +544,12 @@
       "checked_at": "2026-11-04T12:36:43.337874+00:00",
       "reason": "No action.yml or action.yaml at bitscoper/bitscoper_cyberkit@249dcead287d4dd1c915c56ec13ebba238726791",
       "status": "rejected"
+    },
+    "brunnojob/ForgeLabs": {
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "6fd18d28811f6bbf169193b16f229b31e13a28d0",
+      "status": "admitted"
     },
     "brunnojob/patchscope": {
       "checked_at": "2026-11-07T11:21:51.548787+00:00",
@@ -556,6 +571,11 @@
     "cisco-open/forge": {
       "checked_at": "2026-11-03T12:25:18.945096+00:00",
       "reason": "No action.yml or action.yaml at cisco-open/forge@5f38f67946e7c0b5a8bff5babf4e71f4bbb36506",
+      "status": "rejected"
+    },
+    "clearframes/mcp-observatory": {
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at clearframes/mcp-observatory@a1890ec8b5c3cb2efff6702d4ea62a083906b11a",
       "status": "rejected"
     },
     "cloudbase/garm": {
@@ -831,6 +851,12 @@
       "reason": "No action.yml or action.yaml at gh-intel/sisakulint@e4d2a0c67b870a3a7399a1d6851461e3437dcc1a",
       "status": "rejected"
     },
+    "ghalactic/github-release-from-tag": {
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "9f42a2621f736a93800a90930fdfde5409d69321",
+      "status": "admitted"
+    },
     "github-aws-runners/terraform-aws-github-runner": {
       "checked_at": "2026-10-19T10:20:53.851081+00:00",
       "reason": "No action.yml or action.yaml at github-aws-runners/terraform-aws-github-runner@c5b9a474f96b1c01e2c05de074dfc6415f4ca928",
@@ -1017,8 +1043,8 @@
       "status": "admitted"
     },
     "kkzzhizhou/scoop-apps": {
-      "checked_at": "2026-11-24T15:20:57.267879+00:00",
-      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@d0ca433f293e2344b6cdf1f0d3294cf33f676be0",
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@f29751855232241a1e5be7878ca7cb5b65a26fdf",
       "status": "rejected"
     },
     "koki-develop/ghasec": {
@@ -1139,6 +1165,11 @@
       "source_sha": "06746d1e902629c5e22e5fea001c3dcbadaa914e",
       "status": "admitted"
     },
+    "mizchi/actrun": {
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at mizchi/actrun@f9870e4f2586683bde669a6f49be214eecdc868d",
+      "status": "rejected"
+    },
     "mockdr/mockdr": {
       "checked_at": "2026-10-14T09:46:51.196855+00:00",
       "reason": "Default-branch action manifest has blocking findings",
@@ -1160,9 +1191,14 @@
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
+    "nirtal85/Playwright-Python-Example": {
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at nirtal85/Playwright-Python-Example@bc11251edc12a167433907553586e0ddbb92d2e1",
+      "status": "rejected"
+    },
     "nirtal85/Selenium-Python-Example": {
-      "checked_at": "2026-11-04T12:36:43.337874+00:00",
-      "reason": "No action.yml or action.yaml at nirtal85/Selenium-Python-Example@08de648ff6528605d5661295a0871d90bbc9fd89",
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "No action.yml or action.yaml at nirtal85/Selenium-Python-Example@890d8b5b57d0f807e69059575d4603ba63c9f99c",
       "status": "rejected"
     },
     "nnnkkk7/lazyactions": {
@@ -1198,7 +1234,7 @@
       "status": "admitted"
     },
     "omarmhaimdat/pepe": {
-      "checked_at": "2026-10-18T09:10:17.904329+00:00",
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1206,6 +1242,12 @@
       "checked_at": "2026-11-23T15:26:06.966192+00:00",
       "reason": "No action.yml or action.yaml at ones20250/Openwrt-AX6600@f6c9c22ddc137df6a739d85eebb554939df68769",
       "status": "rejected"
+    },
+    "onramper/action-deploy-aws-static-site": {
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "f3fedbe0791b5946cbcd661127053ffef4c45969",
+      "status": "admitted"
     },
     "openqodex/openqodex": {
       "checked_at": "2026-10-09T11:32:08.649652+00:00",
@@ -1218,6 +1260,11 @@
       "scanner_version": "1.30.1",
       "source_sha": "42902ffb5244d6d63501c1daf4f4ec82884025f6",
       "status": "admitted"
+    },
+    "pantheongpu/pantheonsim": {
+      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
     },
     "pedrocatalao/github-cool-readme": {
       "checked_at": "2026-11-25T15:01:55.366001+00:00",
@@ -1686,7 +1733,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-11-30T16:15:51.386908+00:00",
+  "checked_at": "2026-12-01T23:15:12.637424+00:00",
   "errors": [],
-  "inspected": 7
+  "inspected": 15
 }
