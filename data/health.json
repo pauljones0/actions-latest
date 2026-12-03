@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-01T23:17:31.900169+00:00",
-  "published_at": "2026-12-01T23:17:29.543949+00:00",
+  "checked_at": "2026-12-03T04:25:17.027013+00:00",
+  "published_at": "2026-12-03T04:25:15.039895+00:00",
   "healthy": true,
   "reasons": [],
-  "actions": 657,
+  "actions": 660,
   "stale_observations": [],
   "update_errors": [],
   "scan_errors": [
@@ -16,10 +16,10 @@
     "secfoo-com/secfoo"
   ],
   "security_counts": {
-    "clean": 570,
+    "clean": 572,
     "warning": 12,
-    "blocked": 59,
-    "unknown": 9,
+    "blocked": 58,
+    "unknown": 11,
     "stale": 0,
     "error": 7
   },

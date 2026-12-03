@@ -520,6 +520,27 @@
     "reviewed_at": null
   },
   {
+    "action": "clowdhaus/argo-cd-action",
+    "description": "GitHub action for installing/executing Argo CD cli",
+    "category": "Discovered",
+    "tags": [
+      "argo-cd",
+      "argocd",
+      "gitops"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/clowdhaus/argo-cd-action/tree/f6aa6fa5b839b45c50f26140ca844d977fb27572",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "cncf/prow-github-actions",
     "description": "Prow inspired github CI/CD actions",
     "category": "Discovered",
@@ -1158,6 +1179,30 @@
     "performance": "",
     "origin": "discovered",
     "source_url": "https://github.com/github/branch-deploy/tree/97edad089bbbe0c0ad13db7bf9ac085eaa47e255",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
+    "action": "githubnext/projections",
+    "description": "Extract or compare the repository's projections in CI, report each one's changes in the job summary and upload them as an artifact",
+    "category": "Discovered",
+    "tags": [
+      "architecture",
+      "code-review",
+      "code-visualization",
+      "developer-tools",
+      "diagrams",
+      "vscode-extension"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/githubnext/projections/tree/011c0c8f554e6e269a8659c457d594181d941d8b",
     "reviewed_sha": null,
     "reviewed_at": null
   },
@@ -2676,6 +2721,30 @@
     "performance": "",
     "origin": "discovered",
     "source_url": "https://github.com/typesafegithub/github-actions-typing/tree/32a3c4cd9313ad519f262b32cdd09ebcc7305f47",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
+    "action": "typst-community/setup-typst",
+    "description": "\ud83d\udcd1 Install Typst and add it to the PATH with package management",
+    "category": "Discovered",
+    "tags": [
+      "action",
+      "compiler",
+      "installer",
+      "markup",
+      "typesetting",
+      "typst"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/typst-community/setup-typst/tree/3fb84ba373b9f0968ecf9b99c8bf1c180e449595",
     "reviewed_sha": null,
     "reviewed_at": null
   },

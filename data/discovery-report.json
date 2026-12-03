@@ -1,9 +1,8 @@
 {
   "admitted": [
-    "onramper/action-deploy-aws-static-site",
-    "brunnojob/ForgeLabs",
-    "bcomnes/deploy-to-neocities",
-    "ghalactic/github-release-from-tag"
+    "clowdhaus/argo-cd-action",
+    "githubnext/projections",
+    "typst-community/setup-typst"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -387,8 +386,8 @@
       "status": "rejected"
     },
     "Wangnov/codex-app-mirror": {
-      "checked_at": "2026-09-23T09:35:06.503212+00:00",
-      "reason": "No action.yml or action.yaml at Wangnov/codex-app-mirror@a4a8f45127f0d4f8194f78f879f741781626e22b",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at Wangnov/codex-app-mirror@724dc59bd632fe3f0619e69cea144101a3c9a7b9",
       "status": "rejected"
     },
     "WtfJoke/setup-tectonic": {
@@ -420,9 +419,9 @@
       "status": "rejected"
     },
     "aeonfun/aeon": {
-      "checked_at": "2026-09-05T20:09:31.916888+00:00",
-      "reason": "No action.yml or action.yaml at aeonfun/aeon@ad4dd8250ccb76c9308c6b27977fa17acd634756",
-      "status": "error"
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at aeonfun/aeon@5fce23b6f6af6a1dd1c14dbae74c009a2df85b03",
+      "status": "rejected"
     },
     "akiomik/mado": {
       "checked_at": "2026-09-05T20:49:50.304295+00:00",
@@ -514,8 +513,8 @@
       "status": "admitted"
     },
     "azat-io/actions-up": {
-      "checked_at": "2026-10-21T09:42:08.473049+00:00",
-      "reason": "No action.yml or action.yaml at azat-io/actions-up@48f131819afb7c57822cb60c9c0c91e81c093e20",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at azat-io/actions-up@2b6b2dd948ac24167542c3228f68aa4af9ee525d",
       "status": "rejected"
     },
     "bahdotsh/wrkflw": {
@@ -541,8 +540,8 @@
       "status": "admitted"
     },
     "bitscoper/bitscoper_cyberkit": {
-      "checked_at": "2026-11-04T12:36:43.337874+00:00",
-      "reason": "No action.yml or action.yaml at bitscoper/bitscoper_cyberkit@249dcead287d4dd1c915c56ec13ebba238726791",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at bitscoper/bitscoper_cyberkit@83dac01bdb5266c135fbf188964aad678953155c",
       "status": "rejected"
     },
     "brunnojob/ForgeLabs": {
@@ -589,6 +588,12 @@
       "source_sha": "ced188e65124cf26fd6ee87794dc1859c9a5827a",
       "status": "admitted"
     },
+    "clowdhaus/argo-cd-action": {
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "f6aa6fa5b839b45c50f26140ca844d977fb27572",
+      "status": "admitted"
+    },
     "cncf/prow-github-actions": {
       "checked_at": "2026-09-08T09:10:11.633765+00:00",
       "scanner_version": "1.30.0",
@@ -602,8 +607,8 @@
       "status": "admitted"
     },
     "cobusgreyling/loop-engineering": {
-      "checked_at": "2026-11-16T13:12:00.047619+00:00",
-      "reason": "No action.yml or action.yaml at cobusgreyling/loop-engineering@260e575bf5fa6f0636ab3fdd7122b430f8b2d1f9",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at cobusgreyling/loop-engineering@82fa30328e316e6a0b407e401c5df12b27ceaf0a",
       "status": "rejected"
     },
     "codician-team/diffinery": {
@@ -884,6 +889,12 @@
       "reason": "No action.yml or action.yaml at github/gh-aw@1774173a53b0d7faa267b1a851bf469365bdc42b",
       "status": "rejected"
     },
+    "githubnext/projections": {
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "011c0c8f554e6e269a8659c457d594181d941d8b",
+      "status": "admitted"
+    },
     "go-gitea/gitea": {
       "checked_at": "2026-11-26T14:31:56.294681+00:00",
       "reason": "No action.yml or action.yaml at go-gitea/gitea@14d2bdc19a2f7142f58cd641fc723fa695aeb64c",
@@ -895,8 +906,8 @@
       "status": "rejected"
     },
     "goreleaser/goreleaser": {
-      "checked_at": "2026-09-26T09:34:33.065894+00:00",
-      "reason": "No action.yml or action.yaml at goreleaser/goreleaser@ff8de3d6c38984ba20ea48e13b54d0767f123d64",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at goreleaser/goreleaser@9411188a16c5196d98b9a5b66278a4c76fa8ac8e",
       "status": "rejected"
     },
     "goreleaser/goreleaser-pro": {
@@ -920,8 +931,8 @@
       "status": "rejected"
     },
     "gy15901580825/Argus": {
-      "checked_at": "2026-11-14T11:47:57.292540+00:00",
-      "reason": "No action.yml or action.yaml at gy15901580825/Argus@ba97689c054b58828d9183b7030884c887e4e99b",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at gy15901580825/Argus@58b4d33b16c404256ccb7855129edc32ba60f8ce",
       "status": "rejected"
     },
     "haidang666/awesome-tool-for-readme-profile": {
@@ -940,7 +951,7 @@
       "status": "rejected"
     },
     "hect0x7/JMComic-Crawler-Python": {
-      "checked_at": "2026-11-12T13:19:38.892595+00:00",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
       "reason": "No action.yml or action.yaml at hect0x7/JMComic-Crawler-Python@f60b752c771dbc50212a7c9b7929951573c76001",
       "status": "rejected"
     },
@@ -1134,8 +1145,8 @@
       "status": "rejected"
     },
     "matlab-actions/.github": {
-      "checked_at": "2026-09-23T09:35:06.503212+00:00",
-      "reason": "No action.yml or action.yaml at matlab-actions/.github@5cc6685169f0296f12afda6a650bb2ec6cee0180",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at matlab-actions/.github@610e2924c0fbfe8c7a23c9155affcfebfd21a4e4",
       "status": "rejected"
     },
     "melogabriel/tinfoil-shops-status": {
@@ -1155,7 +1166,7 @@
       "status": "admitted"
     },
     "microsoft/ps-rule": {
-      "checked_at": "2026-11-17T13:54:34.572670+00:00",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1375,7 +1386,7 @@
       "status": "rejected"
     },
     "rakeshnitb23/toolism": {
-      "checked_at": "2026-11-20T13:39:03.843541+00:00",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1587,6 +1598,12 @@
       "reason": "No action.yml or action.yaml at typesafegithub/github-workflows-kt@7f83d6dd8b709690ef38c12889218c29c128500c",
       "status": "rejected"
     },
+    "typst-community/setup-typst": {
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "3fb84ba373b9f0968ecf9b99c8bf1c180e449595",
+      "status": "admitted"
+    },
     "ubicloud/ubicloud": {
       "checked_at": "2026-11-30T16:15:51.386908+00:00",
       "reason": "No action.yml or action.yaml at ubicloud/ubicloud@4aa5069ee26742f74e4de7866208cde345a178df",
@@ -1713,8 +1730,8 @@
       "status": "admitted"
     },
     "zhongfly/mpv-winbuild": {
-      "checked_at": "2026-11-25T15:01:55.366001+00:00",
-      "reason": "No action.yml or action.yaml at zhongfly/mpv-winbuild@49520b9987f0e6dc7cf0db83634e45c416bd58b6",
+      "checked_at": "2026-12-03T04:22:58.887357+00:00",
+      "reason": "No action.yml or action.yaml at zhongfly/mpv-winbuild@d42a89e52ddd4034cc6a9be57d72d3053c007f55",
       "status": "rejected"
     },
     "zhuyansen/new-term-radar": {
@@ -1733,7 +1750,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-01T23:15:12.637424+00:00",
+  "checked_at": "2026-12-03T04:22:58.887357+00:00",
   "errors": [],
   "inspected": 15
 }
