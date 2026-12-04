@@ -6,7 +6,7 @@
 
 Stored observations outside the 72-hour window: 0.
 
-660 catalog entries. 7 action-specific fetch/scan failures; 0 reviews invalidated by revision changes; 541 historical guidance reviews.
+660 catalog entries. 8 action-specific fetch/scan failures; 0 reviews invalidated by revision changes; 541 historical guidance reviews.
 
 Routine observations and compatible Python/tool maintenance are automatic. Historical editorial reviews are a backlog, not a reason to stop all updates.
 
@@ -16,6 +16,7 @@ Routine observations and compatible Python/tool maintenance are automatic. Histo
 
 | Action | Why it is here | Next step |
 | --- | --- | --- |
+| [asklokesh/loki-mode](https://github.com/asklokesh/loki-mode/tree/05ba77321737f2b07749c05c85f44c1973998b32/) | Fetch or scan failed: No action.yml or action.yaml at asklokesh/loki-mode@05ba77321737f2b07749c05c85f44c1973998b32 | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review asklokesh/loki-mode`. |
 | [secfoo-com/secfoo](https://github.com/secfoo-com/secfoo/tree/e2967cae64453167bc43c109208c79c789c5a258/) | Fetch or scan failed: No action.yml or action.yaml at secfoo-com/secfoo@e2967cae64453167bc43c109208c79c789c5a258 | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review secfoo-com/secfoo`. |
 | [aalsanie/shamash](https://github.com/aalsanie/shamash/tree/63234551db917159032d120df875d668039dbc54/) | Fetch or scan failed: No action.yml or action.yaml at aalsanie/shamash@63234551db917159032d120df875d668039dbc54 | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review aalsanie/shamash`. |
 | [asdf-vm/actions](https://github.com/asdf-vm/actions/tree/b7bcd026f18772e44fe1026d729e1611cc435d47/) | Fetch or scan failed: No action.yml or action.yaml at asdf-vm/actions@b7bcd026f18772e44fe1026d729e1611cc435d47 | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review asdf-vm/actions`. |
@@ -30,4 +31,3 @@ Routine observations and compatible Python/tool maintenance are automatic. Histo
 | [appleboy/ssh-action](https://github.com/appleboy/ssh-action/tree/0ff4204d59e8e51228ff73bce53f80d53301dee2/) | Historical editorial guidance has not been reviewed:  | Review source-backed facts and human claims. Unsupported claims should be corrected or removed. Run `uv run python manage.py review appleboy/ssh-action`. |
 | [Platane/snk](https://github.com/Platane/snk/tree/d8f6715049803e982ee5ff501b6b9b7d5deeb09b/) | Historical editorial guidance has not been reviewed:  | Review source-backed facts and human claims. Unsupported claims should be corrected or removed. Run `uv run python manage.py review Platane/snk`. |
 | [softprops/action-gh-release](https://github.com/softprops/action-gh-release/tree/8a0cd651e5b2365bd640854a3fa5dfc70e4875f3/) | Historical editorial guidance has not been reviewed:  | Review source-backed facts and human claims. Unsupported claims should be corrected or removed. Run `uv run python manage.py review softprops/action-gh-release`. |
-| [actions/cache](https://github.com/actions/cache/tree/55cc8345863c7cc4c66a329aec7e433d2d1c52a9/) | Historical editorial guidance has not been reviewed:  | Review source-backed facts and human claims. Unsupported claims should be corrected or removed. Run `uv run python manage.py review actions/cache`. |

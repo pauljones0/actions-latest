@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-03T04:25:17.027013+00:00",
-  "published_at": "2026-12-03T04:25:15.039895+00:00",
+  "checked_at": "2026-12-04T05:38:04.972951+00:00",
+  "published_at": "2026-12-04T05:38:02.930408+00:00",
   "healthy": true,
   "reasons": [],
   "actions": 660,
@@ -11,17 +11,18 @@
     "actions/actions-sync",
     "ansible/ansible-content-actions",
     "asdf-vm/actions",
+    "asklokesh/loki-mode",
     "bitwarden/gh-actions",
     "bytecodealliance/actions",
     "secfoo-com/secfoo"
   ],
   "security_counts": {
-    "clean": 572,
+    "clean": 574,
     "warning": 12,
-    "blocked": 58,
-    "unknown": 11,
+    "blocked": 57,
+    "unknown": 9,
     "stale": 0,
-    "error": 7
+    "error": 8
   },
   "editorial_review_queue": [
     "1Password/load-secrets-action",

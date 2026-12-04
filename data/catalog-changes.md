@@ -1,194 +1,134 @@
 # Latest catalog changes
 
-19 actions have meaningful changes. Observation timestamps and popularity fluctuations are omitted.
+11 actions have meaningful changes. Observation timestamps and popularity fluctuations are omitted.
 
-## aminya/setup-cpp
+## actions-hub/kubectl
 
-[Previous source](https://github.com/aminya/setup-cpp/tree/15a6bd8cf39030f88b5da3d203a829ec4eea4955/) · [Current source](https://github.com/aminya/setup-cpp/tree/3006fc52cbd7f8c3cfe211a20e77b9c096d0a010/) · [Upstream code diff](https://github.com/aminya/setup-cpp/compare/15a6bd8cf39030f88b5da3d203a829ec4eea4955...3006fc52cbd7f8c3cfe211a20e77b9c096d0a010)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 15a6bd8cf39030f88b5da3d203a829ec4eea4955 | 3006fc52cbd7f8c3cfe211a20e77b9c096d0a010 |
-| Selected tag | v1.10.1 | v1.11.0 |
-
-## ansible/ansible-lint
-
-[Previous source](https://github.com/ansible/ansible-lint/tree/b74fb6f73d234bf92672372cb1c10768e4018d16/) · [Current source](https://github.com/ansible/ansible-lint/tree/b5609548ec49df35aabb89b6cb71de8f398cd195/) · [Upstream code diff](https://github.com/ansible/ansible-lint/compare/b74fb6f73d234bf92672372cb1c10768e4018d16...b5609548ec49df35aabb89b6cb71de8f398cd195)
+[Previous source](https://github.com/actions-hub/kubectl/tree/d95b167fd6c1be77bcace93d188d57d19dfc5258/) · [Current source](https://github.com/actions-hub/kubectl/tree/7fe3ac432d6dc9534aeb3474a9d2e2b34562808d/) · [Upstream code diff](https://github.com/actions-hub/kubectl/compare/d95b167fd6c1be77bcace93d188d57d19dfc5258...7fe3ac432d6dc9534aeb3474a9d2e2b34562808d)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | b74fb6f73d234bf92672372cb1c10768e4018d16 | b5609548ec49df35aabb89b6cb71de8f398cd195 |
-| Selected tag | v26.11.0 | v26.11.1 |
+| Selected SHA | d95b167fd6c1be77bcace93d188d57d19dfc5258 | 7fe3ac432d6dc9534aeb3474a9d2e2b34562808d |
+| Selected tag | v1.37.2 | v1.37.3 |
 
-## anthropics/claude-code-action
+## anzy-renlab-ai/pronounce
 
-[Previous source](https://github.com/anthropics/claude-code-action/tree/eb56b6666facdbd501035f4a0269d8caee2e7a8b/) · [Current source](https://github.com/anthropics/claude-code-action/tree/4411a9e9b0283becf4b924f7bce360fd7756c78c/) · [Upstream code diff](https://github.com/anthropics/claude-code-action/compare/eb56b6666facdbd501035f4a0269d8caee2e7a8b...4411a9e9b0283becf4b924f7bce360fd7756c78c)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | eb56b6666facdbd501035f4a0269d8caee2e7a8b | 4411a9e9b0283becf4b924f7bce360fd7756c78c |
-| Selected tag | v1.0.289 | v1.0.290 |
-
-## awalsh128/cache-apt-pkgs-action
-
-[Previous source](https://github.com/awalsh128/cache-apt-pkgs-action/tree/553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9/) · [Current source](https://github.com/awalsh128/cache-apt-pkgs-action/tree/009d70260b0f2e115cfa77447f8bd04c8e797064/) · [Upstream code diff](https://github.com/awalsh128/cache-apt-pkgs-action/compare/553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9...009d70260b0f2e115cfa77447f8bd04c8e797064)
+[Previous source](https://github.com/anzy-renlab-ai/pronounce) · [Current source](https://github.com/anzy-renlab-ai/pronounce/tree/abdf68a967f54880ba35eb1ad921a42e555fe616/)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Findings | \[\[&quot;github-env&quot;, &quot;error&quot;, &quot;dangerous use of environment file&quot;\]\] | \[\] |
-| Input: add-repository | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Space delimited list of repositories to add via apt-add-repository before installing packages. Supports PPA (ppa:user/repo) and other repository formats.&quot;, &quot;required&quot;: false} | null |
-| Input: debug | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Enable debugging when there are issues with action. Minor performance penalty.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Enable debugging when there are issues with action. Also uploads the action logs and manifests as a workflow artifact, which is otherwise done only when the action fails. Minor performance penalty.&quot;, &quot;required&quot;: false} |
-| Input: execute\_install\_scripts | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Execute Debian package pre and post install script upon restore. See README.md caveats for more information.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Execute Debian package pre and post install script upon restore. See https://github.com/awalsh128/cache-apt-pkgs-action/tree/main-2/README.md caveats for more information.\\n&quot;, &quot;required&quot;: false} |
-| Input: refresh | {&quot;deprecationMessage&quot;: &quot;Refresh is not used by the action, use version instead.&quot;, &quot;description&quot;: &quot;OBSOLETE: Refresh is not used by the action, use version instead.&quot;} | null |
-| Input: version | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Version of cache to load. Each version will have its own cache. Note, all characters except spaces are allowed.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;User defined version value of cache to load. Each version will have its own cache. Note, all characters except spaces are allowed.&quot;, &quot;required&quot;: false} |
-| Runtime | composite | node24 |
-| Security | blocked | clean |
-| Selected SHA | 553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9 | 009d70260b0f2e115cfa77447f8bd04c8e797064 |
-| Selected tag | v1.6.3 | v2.0.0 |
-
-## bridgecrewio/checkov-action
-
-[Previous source](https://github.com/bridgecrewio/checkov-action/tree/d4770c1ac4a966d8c3305b79c348c26232123aa1/) · [Current source](https://github.com/bridgecrewio/checkov-action/tree/b782b35c8411ff565b881fba67ceebdb426d7dc4/) · [Upstream code diff](https://github.com/bridgecrewio/checkov-action/compare/d4770c1ac4a966d8c3305b79c348c26232123aa1...b782b35c8411ff565b881fba67ceebdb426d7dc4)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | d4770c1ac4a966d8c3305b79c348c26232123aa1 | b782b35c8411ff565b881fba67ceebdb426d7dc4 |
-| Selected tag | v12.3146.0 | v12.3147.0 |
-
-## calibreapp/image-actions
-
-[Previous source](https://github.com/calibreapp/image-actions/tree/9d037c06280028c110ff61c433ad4dc7d33c3c43/) · [Current source](https://github.com/calibreapp/image-actions/tree/761ca74da1e23f79c4892b4311e153f2d93780eb/) · [Upstream code diff](https://github.com/calibreapp/image-actions/compare/9d037c06280028c110ff61c433ad4dc7d33c3c43...761ca74da1e23f79c4892b4311e153f2d93780eb)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 9d037c06280028c110ff61c433ad4dc7d33c3c43 | 761ca74da1e23f79c4892b4311e153f2d93780eb |
-| Selected tag | 1.5.0 | 1.6.0 |
-
-## chromaui/action
-
-[Previous source](https://github.com/chromaui/action/tree/25d2d37fcbe164dfbf5479a432fbd73d03bae733/) · [Current source](https://github.com/chromaui/action/tree/0a7067e5ffc663a631b14db505d8a94b26e1bf2f/) · [Upstream code diff](https://github.com/chromaui/action/compare/25d2d37fcbe164dfbf5479a432fbd73d03bae733...0a7067e5ffc663a631b14db505d8a94b26e1bf2f)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 25d2d37fcbe164dfbf5479a432fbd73d03bae733 | 0a7067e5ffc663a631b14db505d8a94b26e1bf2f |
-| Selected tag | v18.15.2 | v18.15.3 |
-
-## Added: clowdhaus/argo-cd-action
-
-[Source](https://github.com/clowdhaus/argo-cd-action) — GitHub action for installing/executing Argo CD cli
-
-New entries still require observed stability and fresh scan evidence before usage.
-
-## EmbarkStudios/cargo-deny-action
-
-[Previous source](https://github.com/EmbarkStudios/cargo-deny-action/tree/17aeb3c839e42274e2b8adf721c8c65edfdc74dd/) · [Current source](https://github.com/EmbarkStudios/cargo-deny-action/tree/81891abc19297b21343b15ef67dc61e4aea74fda/) · [Upstream code diff](https://github.com/EmbarkStudios/cargo-deny-action/compare/17aeb3c839e42274e2b8adf721c8c65edfdc74dd...81891abc19297b21343b15ef67dc61e4aea74fda)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 17aeb3c839e42274e2b8adf721c8c65edfdc74dd | 81891abc19297b21343b15ef67dc61e4aea74fda |
-| Selected tag | v2.1.3 | v2.1.4 |
-
-## garnet-org/action
-
-[Previous source](https://github.com/garnet-org/action/tree/7106b4f608f40dd8df44e44346066fdccbae4433/) · [Current source](https://github.com/garnet-org/action/tree/24833a47c19aad605bb10bcd9b8cad8f318ca187/) · [Upstream code diff](https://github.com/garnet-org/action/compare/7106b4f608f40dd8df44e44346066fdccbae4433...24833a47c19aad605bb10bcd9b8cad8f318ca187)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Input: api\_token | {&quot;description&quot;: &quot;Garnet API token from app.garnet.ai. Optional when the job has \`id-token: write\`\\n(GitHub OIDC). When set, the token is used as-is instead of OIDC.\\nIf neither OIDC nor api\_token is available, a pull request run is recorded locally and\\nuploaded as a workflow artifact for the Garnet GitHub App to collect. This includes\\npull\_request runs from forks, which get neither secrets nor OIDC. On any other event runtime\\nrecording is skipped with a warning and a Job Summary explanation. The workflow continues.\\n&quot;, &quot;required&quot;: false} | {&quot;description&quot;: &quot;Garnet API token from app.garnet.ai. Optional when the job has \`id-token: write\`\\n(GitHub OIDC). When set, the token is used as-is instead of OIDC.\\nIf neither OIDC nor api\_token is available, only a pull\_request from a fork — which GitHub\\ndenies both secrets and OIDC — is recorded locally and uploaded as a workflow artifact for\\nthe Garnet GitHub App to collect. Other credential-less runs, including same-repo pull\\nrequests, pull\_request\_target, and Dependabot, are skipped with a warning and Job Summary.\\nThe workflow continues.\\n&quot;, &quot;required&quot;: false} |
-| Selected SHA | 7106b4f608f40dd8df44e44346066fdccbae4433 | 24833a47c19aad605bb10bcd9b8cad8f318ca187 |
-| Selected tag | v2.5.3 | v2.6.0 |
-
-## gauravsharmaGG/mergejudge-runner
-
-[Previous source](https://github.com/gauravsharmaGG/mergejudge-runner) · [Current source](https://github.com/gauravsharmaGG/mergejudge-runner/tree/7b76dd6e56e535d88918b3884ec2e74d7d63fb12/)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Description | Open-source AI pull request reviewer: sorts every PR into auto, review or block. Rules first, your own AI key. | AI code review for pull requests: auto/review/block lanes and line comments. Bring your own AI key, or run rules-only. |
-| Input: api\_key\_env | null | {&quot;description&quot;: &quot;Override provider.api\_key\_env (name of the env var holding the key).&quot;, &quot;required&quot;: false} |
-| Input: app\_id | null | {&quot;description&quot;: &quot;Optional GitHub App ID. With app\_private\_key, an installation token is minted and used for all API calls.&quot;, &quot;required&quot;: false} |
-| Input: app\_private\_key | null | {&quot;description&quot;: &quot;Optional GitHub App private key (PEM). Pass it from a secret.&quot;, &quot;required&quot;: false} |
-| Input: base\_url | null | {&quot;description&quot;: &quot;Override provider.base\_url.&quot;, &quot;required&quot;: false} |
-| Input: config\_path | null | {&quot;default&quot;: &quot;.mergejudge.yml&quot;, &quot;description&quot;: &quot;Path to the config file in the repository (read from the PR base).&quot;} |
-| Input: github\_token | null | {&quot;default&quot;: &quot;${{ github.token }}&quot;, &quot;description&quot;: &quot;Token with pull-requests:write and checks:write; contents:write is needed to store lessons and open learning PRs.&quot;} |
-| Input: mode | null | {&quot;default&quot;: &quot;auto&quot;, &quot;description&quot;: &quot;auto (default) \| triage \| feedback \| propose. auto picks from the GitHub event.&quot;} |
-| Input: model | null | {&quot;description&quot;: &quot;Override provider.model.&quot;, &quot;required&quot;: false} |
-| Input: provider | null | {&quot;description&quot;: &quot;Override provider.type (anthropic \| openai \| zai \| openai-compatible \| none). none = rules-only, no AI call.&quot;, &quot;required&quot;: false} |
+| Input: fail-on-match | null | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Fail the step after producing the glossary when at least one term is found.&quot;, &quot;required&quot;: false} |
+| Input: files | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Comma- or newline-separated Markdown files. Empty means changed Markdown in a pull request, then all Markdown as a fallback.&quot;, &quot;required&quot;: false} |
+| Input: include-unsourced | null | {&quot;default&quot;: &quot;true&quot;, &quot;description&quot;: &quot;Include dictionary entries that do not yet carry a source URL.&quot;, &quot;required&quot;: false} |
+| Input: max-results | null | {&quot;default&quot;: &quot;25&quot;, &quot;description&quot;: &quot;Maximum number of unique terms in the generated glossary.&quot;, &quot;required&quot;: false} |
 | Observed stability | null | observed |
-| Outputs | null | \[&quot;lane&quot;, &quot;proposal\_pr&quot;\] |
+| Outputs | null | \[&quot;count&quot;, &quot;markdown&quot;, &quot;words&quot;\] |
 | Runtime | null | node24 |
 | Security | unknown | clean |
-| Selected SHA | null | 7b76dd6e56e535d88918b3884ec2e74d7d63fb12 |
-| Selected tag | null | v1.0.0 |
+| Selected SHA | null | abdf68a967f54880ba35eb1ad921a42e555fe616 |
+| Selected tag | null | v2.43.2 |
 
-## GitGuardian/ggshield-action
+## asklokesh/loki-mode
 
-[Previous source](https://github.com/GitGuardian/ggshield-action/tree/5cc1ed2be3e8bf625d354c7170731880670f74de/) · [Current source](https://github.com/GitGuardian/ggshield-action/tree/60b8b0ad58c307757756e0aa127e23170ef73c2f/) · [Upstream code diff](https://github.com/GitGuardian/ggshield-action/compare/5cc1ed2be3e8bf625d354c7170731880670f74de...60b8b0ad58c307757756e0aa127e23170ef73c2f)
+[Previous source](https://github.com/asklokesh/loki-mode/tree/3dbe79e0ea25d7e7fbcbcc7bed1c4d48fed1449c/) · [Current source](https://github.com/asklokesh/loki-mode/tree/05ba77321737f2b07749c05c85f44c1973998b32/) · [Upstream code diff](https://github.com/asklokesh/loki-mode/compare/3dbe79e0ea25d7e7fbcbcc7bed1c4d48fed1449c...05ba77321737f2b07749c05c85f44c1973998b32)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 5cc1ed2be3e8bf625d354c7170731880670f74de | 60b8b0ad58c307757756e0aa127e23170ef73c2f |
-| Selected tag | v1.56.1 | v1.57.0 |
+| Description | Multi-agent autonomous code review using loki-mode. Supports Claude Code and opencode providers. | Pre-condition: Pull request event and AI API keys. Transform: Analyzes code changes using multiple AI agents. Post-condition: Comprehensive code review comments posted to PR. |
+| Findings | \[\[&quot;adhoc-packages&quot;, &quot;warning&quot;, &quot;ad-hoc installation of packages&quot;\], \[&quot;adhoc-packages&quot;, &quot;warning&quot;, &quot;ad-hoc installation of packages&quot;\], \[&quot;adhoc-packages&quot;, &quot;warning&quot;, &quot;ad-hoc installation of packages&quot;\], \[&quot;template-injection&quot;, &quot;error&quot;, &quot;code injection via template expansion&quot;\], \[&quot;template-injection&quot;, &quot;error&quot;, &quot;code injection via template expansion&quot;\], \[&quot;template-injection&quot;, &quot;info&quot;, &quot;code injection via template expansion&quot;\], \[&quot;template-injection&quot;, &quot;info&quot;, &quot;code injection via template expansion&quot;\], \[&quot;template-injection&quot;, &quot;info&quot;, &quot;code injection via template expansion&quot;\], \[&quot;unpinned-uses&quot;, &quot;error&quot;, &quot;unpinned action reference&quot;\]\] | \[\] |
+| Input: auto\_confirm | {&quot;default&quot;: &quot;true&quot;, &quot;description&quot;: &quot;Skip confirmation prompts (auto-enabled in CI environments)&quot;, &quot;required&quot;: false} | null |
+| Input: budget | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Alias for budget\_limit (max cost in USD before stopping)&quot;, &quot;required&quot;: false} | null |
+| Input: budget\_limit | {&quot;default&quot;: &quot;5.00&quot;, &quot;description&quot;: &quot;Max cost in USD before stopping (maps to the Loki 10 --max-cost flag)&quot;, &quot;required&quot;: false} | null |
+| Input: github\_token | {&quot;description&quot;: &quot;GitHub token for PR comments&quot;, &quot;required&quot;: true} | null |
+| Input: install\_claude | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Deprecated: use install\_cli instead. Kept for backward compatibility.&quot;, &quot;required&quot;: false} | null |
+| Input: install\_cli | {&quot;default&quot;: &quot;true&quot;, &quot;description&quot;: &quot;Automatically install the provider CLI if not present&quot;, &quot;required&quot;: false} | null |
+| Input: max\_iterations | {&quot;default&quot;: &quot;3&quot;, &quot;description&quot;: &quot;Maximum loki iterations (sets LOKI\_MAX\_ITERATIONS env var)&quot;, &quot;required&quot;: false} | null |
+| Input: mode | {&quot;default&quot;: &quot;review&quot;, &quot;description&quot;: &quot;Review mode: review, fix, or test&quot;, &quot;required&quot;: false} | null |
+| Input: node\_version | {&quot;default&quot;: &quot;20&quot;, &quot;description&quot;: &quot;Node.js version to use&quot;, &quot;required&quot;: false} | null |
+| Input: prd\_file | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Path to PRD file relative to repo root (optional, folded into the task text passed to loki start)&quot;, &quot;required&quot;: false} | null |
+| Input: provider | {&quot;default&quot;: &quot;claude&quot;, &quot;description&quot;: &quot;AI provider: claude or opencode&quot;, &quot;required&quot;: false} | null |
+| Outputs | \[\] | null |
+| Runtime | composite | null |
+| Scan error | null | No action.yml or action.yaml at asklokesh/loki-mode@05ba77321737f2b07749c05c85f44c1973998b32 |
+| Security | blocked | error |
+| Selected SHA | 3dbe79e0ea25d7e7fbcbcc7bed1c4d48fed1449c | 05ba77321737f2b07749c05c85f44c1973998b32 |
+| Selected tag | v11.178.0 | v11.185.0 |
 
-## Added: githubnext/projections
+## aws-actions/configure-aws-credentials
 
-[Source](https://github.com/githubnext/projections) — Extract or compare the repository&#x27;s projections in CI, report each one&#x27;s changes in the job summary and upload them as an artifact
+[Previous source](https://github.com/aws-actions/configure-aws-credentials/tree/e1253824e5c10ff9df46874f81ed3ec929e19cfd/) · [Current source](https://github.com/aws-actions/configure-aws-credentials/tree/45666896f5d8e0f10ae255413f3a4cdd03bdc8f5/) · [Upstream code diff](https://github.com/aws-actions/configure-aws-credentials/compare/e1253824e5c10ff9df46874f81ed3ec929e19cfd...45666896f5d8e0f10ae255413f3a4cdd03bdc8f5)
 
-New entries still require observed stability and fresh scan evidence before usage.
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | e1253824e5c10ff9df46874f81ed3ec929e19cfd | 45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 |
+| Selected tag | v6.3.0 | v6.3.1 |
+
+## fortran-lang/setup-fortran
+
+[Previous source](https://github.com/fortran-lang/setup-fortran/tree/1f630c95fa9e0c941248f52e4674260139020365/) · [Current source](https://github.com/fortran-lang/setup-fortran/tree/369d6841433a85d859bfbd129ea01a3970167919/) · [Upstream code diff](https://github.com/fortran-lang/setup-fortran/compare/1f630c95fa9e0c941248f52e4674260139020365...369d6841433a85d859bfbd129ea01a3970167919)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | 1f630c95fa9e0c941248f52e4674260139020365 | 369d6841433a85d859bfbd129ea01a3970167919 |
+| Selected tag | v1.11.0 | v1.11.1 |
 
 ## openqodex/openqodex
 
-[Previous source](https://github.com/openqodex/openqodex/tree/154b098d454297062e84982ac0348566ad1a3940/) · [Current source](https://github.com/openqodex/openqodex/tree/fc0b48bca6749b472d73d09660d1948724a2c734/) · [Upstream code diff](https://github.com/openqodex/openqodex/compare/154b098d454297062e84982ac0348566ad1a3940...fc0b48bca6749b472d73d09660d1948724a2c734)
+[Previous source](https://github.com/openqodex/openqodex/tree/fc0b48bca6749b472d73d09660d1948724a2c734/) · [Current source](https://github.com/openqodex/openqodex/tree/7685c86a9fee80d0466926bc63807b292e991dc3/) · [Upstream code diff](https://github.com/openqodex/openqodex/compare/fc0b48bca6749b472d73d09660d1948724a2c734...7685c86a9fee80d0466926bc63807b292e991dc3)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Input: config-from | {&quot;default&quot;: &quot;base&quot;, &quot;description&quot;: &quot;In a pull request, read the OpenQodex config and the review&#x27;s custom instructions from the base branch (base, the default) or from the pull request&#x27;s own code (head). The pull request&#x27;s author can change the head files to hide findings.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;base&quot;, &quot;description&quot;: &quot;In a pull request, read the OpenQodex config, its reviewer list and the review&#x27;s custom instructions from the base branch (base, the default) or from the pull request&#x27;s own code (head). The pull request&#x27;s author can change the head files to hide findings or choose their own reviewer.&quot;, &quot;required&quot;: false} |
-| Input: review | {&quot;default&quot;: &quot;auto&quot;, &quot;description&quot;: &quot;auto runs the full review when the step&#x27;s environment holds ANTHROPIC\_API\_KEY, and the scanners only without it. off always runs the scanners only. required always attempts the review and fails the job unless the review completes or the change has nothing to review.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;auto&quot;, &quot;description&quot;: &quot;auto runs the full review when a reviewer the config lists can run (Claude Code with ANTHROPIC\_API\_KEY in the step&#x27;s environment, Codex on the runner&#x27;s PATH; with no list, Claude Code), and the scanners only otherwise. off always runs the scanners only. required always attempts the review and fails the job unless the review completes or the change has nothing to review.&quot;, &quot;required&quot;: false} |
-| Input: version | {&quot;default&quot;: &quot;0.23.0&quot;, &quot;description&quot;: &quot;The openqodex version to run, an exact release version such as 0.6.1. The release workflow sets the default to the version it publishes.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;0.24.0&quot;, &quot;description&quot;: &quot;The openqodex version to run, an exact release version such as 0.6.1. The release workflow sets the default to the version it publishes.&quot;, &quot;required&quot;: false} |
-| Selected SHA | 154b098d454297062e84982ac0348566ad1a3940 | fc0b48bca6749b472d73d09660d1948724a2c734 |
-| Selected tag | v0.23.0 | v0.24.0 |
+| Input: version | {&quot;default&quot;: &quot;0.24.0&quot;, &quot;description&quot;: &quot;The openqodex version to run, an exact release version such as 0.6.1. The release workflow sets the default to the version it publishes.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;0.26.0&quot;, &quot;description&quot;: &quot;The openqodex version to run, an exact release version such as 0.6.1. The release workflow sets the default to the version it publishes.&quot;, &quot;required&quot;: false} |
+| Selected SHA | fc0b48bca6749b472d73d09660d1948724a2c734 | 7685c86a9fee80d0466926bc63807b292e991dc3 |
+| Selected tag | v0.24.0 | v0.26.0 |
 
 ## pullfrog/pullfrog
 
-[Previous source](https://github.com/pullfrog/pullfrog/tree/19ed08a1c60d607423b3096ae625ddb70bc161ca/) · [Current source](https://github.com/pullfrog/pullfrog/tree/297233107454120a5d2e9926b20fdc15d234dca6/) · [Upstream code diff](https://github.com/pullfrog/pullfrog/compare/19ed08a1c60d607423b3096ae625ddb70bc161ca...297233107454120a5d2e9926b20fdc15d234dca6)
+[Previous source](https://github.com/pullfrog/pullfrog/tree/297233107454120a5d2e9926b20fdc15d234dca6/) · [Current source](https://github.com/pullfrog/pullfrog/tree/f0c4d6113b6424c6d60c94f8d87db319d207bdaa/) · [Upstream code diff](https://github.com/pullfrog/pullfrog/compare/297233107454120a5d2e9926b20fdc15d234dca6...f0c4d6113b6424c6d60c94f8d87db319d207bdaa)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 19ed08a1c60d607423b3096ae625ddb70bc161ca | 297233107454120a5d2e9926b20fdc15d234dca6 |
-| Selected tag | v0.1.142 | v0.1.146 |
+| Selected SHA | 297233107454120a5d2e9926b20fdc15d234dca6 | f0c4d6113b6424c6d60c94f8d87db319d207bdaa |
+| Selected tag | v0.1.146 | v0.1.147 |
 
-## pulumi/actions
+## rharkor/caching-for-turbo
 
-[Previous source](https://github.com/pulumi/actions/tree/96c7761824268174e0d2a4e8c7d75671eebd24a7/) · [Current source](https://github.com/pulumi/actions/tree/0ce33695f880624d4f27bd6db25e680c7df4d551/) · [Upstream code diff](https://github.com/pulumi/actions/compare/96c7761824268174e0d2a4e8c7d75671eebd24a7...0ce33695f880624d4f27bd6db25e680c7df4d551)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 96c7761824268174e0d2a4e8c7d75671eebd24a7 | 0ce33695f880624d4f27bd6db25e680c7df4d551 |
-| Selected tag | v7.1.0 | v7.2.0 |
-
-## sigstore/cosign-installer
-
-[Previous source](https://github.com/sigstore/cosign-installer/tree/756fe2d284c7292c4e9b62c8a28f1e5629c59532/) · [Current source](https://github.com/sigstore/cosign-installer/tree/881c63bd87e38389154debd8331404ce7ca8a3ab/) · [Upstream code diff](https://github.com/sigstore/cosign-installer/compare/756fe2d284c7292c4e9b62c8a28f1e5629c59532...881c63bd87e38389154debd8331404ce7ca8a3ab)
+[Previous source](https://github.com/rharkor/caching-for-turbo/tree/760158c05c47e7a764f78e9a22ca3b5a6ed8c52e/) · [Current source](https://github.com/rharkor/caching-for-turbo/tree/74fd4fd6e8e7771af315fea79708a924fa9107f5/) · [Upstream code diff](https://github.com/rharkor/caching-for-turbo/compare/760158c05c47e7a764f78e9a22ca3b5a6ed8c52e...74fd4fd6e8e7771af315fea79708a924fa9107f5)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Input: cosign-release | {&quot;default&quot;: &quot;v3.1.4&quot;, &quot;description&quot;: &quot;cosign release version to be installed&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;v3.1.5&quot;, &quot;description&quot;: &quot;cosign release version to be installed&quot;, &quot;required&quot;: false} |
-| Selected SHA | 756fe2d284c7292c4e9b62c8a28f1e5629c59532 | 881c63bd87e38389154debd8331404ce7ca8a3ab |
-| Selected tag | v4.1.3 | v4.1.4 |
+| Selected SHA | 760158c05c47e7a764f78e9a22ca3b5a6ed8c52e | 74fd4fd6e8e7771af315fea79708a924fa9107f5 |
+| Selected tag | v2.5.2 | v2.5.4 |
 
-## Added: typst-community/setup-typst
+## ruzickap/action-my-broken-link-checker
 
-[Source](https://github.com/typst-community/setup-typst) — 📑 Install Typst and add it to the PATH with package management
-
-New entries still require observed stability and fresh scan evidence before usage.
-
-## upsidr/merge-gatekeeper
-
-[Previous source](https://github.com/upsidr/merge-gatekeeper/tree/09af7a82c1666d0e64d2bd8c01797a0bcfd3bb5d/) · [Current source](https://github.com/upsidr/merge-gatekeeper/tree/bcae4dd95601d7f4dec78eac18d17f372efbd7dd/) · [Upstream code diff](https://github.com/upsidr/merge-gatekeeper/compare/09af7a82c1666d0e64d2bd8c01797a0bcfd3bb5d...bcae4dd95601d7f4dec78eac18d17f372efbd7dd)
+[Previous source](https://github.com/ruzickap/action-my-broken-link-checker/tree/973e61c81036a180b3df2c60360e03920b0dc5d3/) · [Current source](https://github.com/ruzickap/action-my-broken-link-checker/tree/568c4e0e64c61a15d529e33b53408dfa7454ad45/) · [Upstream code diff](https://github.com/ruzickap/action-my-broken-link-checker/compare/973e61c81036a180b3df2c60360e03920b0dc5d3...568c4e0e64c61a15d529e33b53408dfa7454ad45)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Input: initial-delay | null | {&quot;default&quot;: &quot;0&quot;, &quot;description&quot;: &quot;set the delay in seconds before the first validation. Not included in timeout (default 0)&quot;, &quot;required&quot;: false} |
-| Runtime | docker | node24 |
-| Selected SHA | 09af7a82c1666d0e64d2bd8c01797a0bcfd3bb5d | bcae4dd95601d7f4dec78eac18d17f372efbd7dd |
-| Selected tag | v1.2.1 | v2.0.0 |
+| Selected SHA | 973e61c81036a180b3df2c60360e03920b0dc5d3 | 568c4e0e64c61a15d529e33b53408dfa7454ad45 |
+| Selected tag | v3.1.0 | v3.1.1 |
+
+## taiki-e/install-action
+
+[Previous source](https://github.com/taiki-e/install-action/tree/fe3acb53a98b62c772db35de75ce0e4595e7ca8c/) · [Current source](https://github.com/taiki-e/install-action/tree/893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e/) · [Upstream code diff](https://github.com/taiki-e/install-action/compare/fe3acb53a98b62c772db35de75ce0e4595e7ca8c...893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | fe3acb53a98b62c772db35de75ce0e4595e7ca8c | 893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e |
+| Selected tag | v2.90.8 | v2.90.10 |
+
+## tiangolo/issue-manager
+
+[Previous source](https://github.com/tiangolo/issue-manager) · [Current source](https://github.com/tiangolo/issue-manager/tree/dc846170c36eb62fb434b3d943b36399fe240fb5/)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Input: config | null | {&quot;description&quot;: &quot;Optional JSON with settings as described in the README&quot;, &quot;required&quot;: false} |
+| Input: token | null | {&quot;description&quot;: &quot;Token for the repo. Can be passed in using {{ secrets.GITHUB\_TOKEN }}&quot;, &quot;required&quot;: true} |
+| Observed stability | null | observed |
+| Outputs | null | \[\] |
+| Runtime | null | docker |
+| Security | unknown | clean |
+| Selected SHA | null | dc846170c36eb62fb434b3d943b36399fe240fb5 |
+| Selected tag | null | 0.8.1 |

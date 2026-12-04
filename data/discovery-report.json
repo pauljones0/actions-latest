@@ -1,9 +1,5 @@
 {
-  "admitted": [
-    "clowdhaus/argo-cd-action",
-    "githubnext/projections",
-    "typst-community/setup-typst"
-  ],
+  "admitted": [],
   "candidates": {
     "15H4NT/Grade-Prophet": {
       "checked_at": "2026-11-17T13:54:34.572670+00:00",
@@ -145,8 +141,8 @@
       "status": "rejected"
     },
     "ITJoker233/BingPicApi": {
-      "checked_at": "2026-11-26T14:31:56.294681+00:00",
-      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@d6d908bb0650e28607625fc0e23134a21fb9152d",
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@f408f0218ce2c40fcc563417e287081c8d08f551",
       "status": "rejected"
     },
     "Ikalus1988/MisakaNet": {
@@ -660,8 +656,8 @@
       "status": "admitted"
     },
     "cybersecsi/RAUDI": {
-      "checked_at": "2026-11-26T14:31:56.294681+00:00",
-      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@3f0b57f74f6506a77d9e605902b0a3b3690963ab",
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@e850903f21351c8e31eb6f3a572a8059935a542b",
       "status": "rejected"
     },
     "cycjimmy/semantic-release-action": {
@@ -780,8 +776,8 @@
       "status": "rejected"
     },
     "eyupio/zoomies": {
-      "checked_at": "2026-11-26T14:31:56.294681+00:00",
-      "reason": "No action.yml or action.yaml at eyupio/zoomies@bee8f8d7a941133b012dee6840949d19d781104f",
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "reason": "No action.yml or action.yaml at eyupio/zoomies@41728a8ee1d478796bc5f33f9898c21c91288077",
       "status": "rejected"
     },
     "f/wvw.dev": {
@@ -795,8 +791,8 @@
       "status": "rejected"
     },
     "fabriziosalmi/websites-monitor": {
-      "checked_at": "2026-11-05T12:47:16.397358+00:00",
-      "reason": "No action.yml or action.yaml at fabriziosalmi/websites-monitor@aa33e71df994ebc6148cb039beef59e88c27d6a9",
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "reason": "No action.yml or action.yaml at fabriziosalmi/websites-monitor@625dfbf5417c226e22fe32a81e811c490d5a9ea7",
       "status": "rejected"
     },
     "falcondev-oss/github-actions-cache-server": {
@@ -885,8 +881,8 @@
       "status": "rejected"
     },
     "github/gh-aw": {
-      "checked_at": "2026-11-26T14:31:56.294681+00:00",
-      "reason": "No action.yml or action.yaml at github/gh-aw@1774173a53b0d7faa267b1a851bf469365bdc42b",
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "reason": "No action.yml or action.yaml at github/gh-aw@efc3115d3a9ccdf6419c0f748c5987e1762d580a",
       "status": "rejected"
     },
     "githubnext/projections": {
@@ -960,6 +956,11 @@
       "scanner_version": "1.30.1",
       "source_sha": "4e264caedd67bf11e2f8124748d0392b852f8a60",
       "status": "admitted"
+    },
+    "hffgzktbcc-blip/ounce-core": {
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
     },
     "hostinger/fireactions": {
       "checked_at": "2026-11-09T13:25:28.909187+00:00",
@@ -1069,7 +1070,7 @@
       "status": "rejected"
     },
     "kucherenko/jscpd": {
-      "checked_at": "2026-11-24T15:20:57.267879+00:00",
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1103,6 +1104,11 @@
     "levnikolaevich/claude-code-skills": {
       "checked_at": "2026-10-12T12:29:19.620945+00:00",
       "reason": "No action.yml or action.yaml at levnikolaevich/claude-code-skills@a4b251c63287ec4e938435fa1c8bd237ea0ab42c",
+      "status": "rejected"
+    },
+    "limbowatch/limbowatch": {
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "reason": "No action.yml or action.yaml at limbowatch/limbowatch@019e4542648596e5cac9b7d8d05233c1951175dd",
       "status": "rejected"
     },
     "liudf0716/xfrpc": {
@@ -1229,8 +1235,8 @@
       "status": "rejected"
     },
     "nowscott/EverydayTechNews": {
-      "checked_at": "2026-11-09T13:25:28.909187+00:00",
-      "reason": "No action.yml or action.yaml at nowscott/EverydayTechNews@ecb8dc4a9ce86cf49ad2e816c50d5f1f30a81b87",
+      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "reason": "No action.yml or action.yaml at nowscott/EverydayTechNews@0e80072edec46fd7caad28f3d377b37e51f86d98",
       "status": "rejected"
     },
     "oasdiff/oasdiff": {
@@ -1750,7 +1756,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-03T04:22:58.887357+00:00",
+  "checked_at": "2026-12-04T05:36:42.836830+00:00",
   "errors": [],
-  "inspected": 15
+  "inspected": 9
 }
