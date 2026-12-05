@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04T05:38:04.972951+00:00",
-  "published_at": "2026-12-04T05:38:02.930408+00:00",
+  "checked_at": "2026-12-05T13:53:18.806726+00:00",
+  "published_at": "2026-12-05T13:53:16.863273+00:00",
   "healthy": true,
   "reasons": [],
   "actions": 660,
@@ -17,10 +17,10 @@
     "secfoo-com/secfoo"
   ],
   "security_counts": {
-    "clean": 574,
+    "clean": 575,
     "warning": 12,
     "blocked": 57,
-    "unknown": 9,
+    "unknown": 8,
     "stale": 0,
     "error": 8
   },
