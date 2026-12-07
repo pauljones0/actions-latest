@@ -1,8 +1,5 @@
 {
-  "admitted": [
-    "localixai/localix-cli",
-    "crazy-max/ghaction-github-labeler"
-  ],
+  "admitted": [],
   "candidates": {
     "15H4NT/Grade-Prophet": {
       "checked_at": "2026-12-05T13:51:58.121341+00:00",
@@ -42,8 +39,8 @@
       "status": "admitted"
     },
     "AmadeusITGroup/otter": {
-      "checked_at": "2026-11-02T12:53:59.834194+00:00",
-      "reason": "No action.yml or action.yaml at AmadeusITGroup/otter@9d6af1109bcd52e924d28439f737b9d85c93e3fb",
+      "checked_at": "2026-12-07T16:25:30.672391+00:00",
+      "reason": "No action.yml or action.yaml at AmadeusITGroup/otter@f7361478be6b1ee8863690bde3ea2d161d161c79",
       "status": "rejected"
     },
     "Apple-Actions/download-provisioning-profiles": {
@@ -352,8 +349,8 @@
       "status": "rejected"
     },
     "SpaceTimee/Fusion-JetBrainsMapleMono": {
-      "checked_at": "2026-11-30T16:15:51.386908+00:00",
-      "reason": "No action.yml or action.yaml at SpaceTimee/Fusion-JetBrainsMapleMono@518267428f3cca3b140c3581615c42854845bbf9",
+      "checked_at": "2026-12-07T16:25:30.672391+00:00",
+      "reason": "No action.yml or action.yaml at SpaceTimee/Fusion-JetBrainsMapleMono@f8c9dbfdc4e39a0258029284ef78beed973f6069",
       "status": "rejected"
     },
     "Teamwork/github-sync": {
@@ -762,6 +759,11 @@
       "reason": "No action.yml or action.yaml at docker/github-builder@b446b747a509b6f3d2fea4b17e100577aceb448d",
       "status": "rejected"
     },
+    "dominikmaye5/gh-star-audit": {
+      "checked_at": "2026-12-07T16:25:30.672391+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
+    },
     "drumdiscipletz-tz/lighter-love-library": {
       "checked_at": "2026-12-05T13:51:58.121341+00:00",
       "reason": "No action.yml or action.yaml at drumdiscipletz-tz/lighter-love-library@4e6ceb6de73558b797f2cd544d45ac25079179ed",
@@ -936,8 +938,8 @@
       "status": "rejected"
     },
     "graycoreio/github-actions-magento2": {
-      "checked_at": "2026-11-25T15:01:55.366001+00:00",
-      "reason": "No action.yml or action.yaml at graycoreio/github-actions-magento2@b2d7b930cb057416f971d30ad1cc2af8eab26750",
+      "checked_at": "2026-12-07T16:25:30.672391+00:00",
+      "reason": "No action.yml or action.yaml at graycoreio/github-actions-magento2@72e09784d00ba1fb9eef7877b5f140ec1b6670be",
       "status": "rejected"
     },
     "grifosaint/exurd-roblox-leaderboard-archive": {
@@ -1222,6 +1224,11 @@
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
+    "mraible/ng-demo": {
+      "checked_at": "2026-12-07T16:25:30.672391+00:00",
+      "reason": "No action.yml or action.yaml at mraible/ng-demo@5f5a0d816f3ddf90bb54a0d957c6e21a31a2f7b3",
+      "status": "rejected"
+    },
     "myoung34/docker-github-actions-runner": {
       "checked_at": "2026-11-20T13:39:03.843541+00:00",
       "reason": "No action.yml or action.yaml at myoung34/docker-github-actions-runner@5df28a36678fff960994cc1749efe4d4cc6c9f83",
@@ -1270,8 +1277,8 @@
       "status": "rejected"
     },
     "oasdiff/oasdiff": {
-      "checked_at": "2026-11-08T11:33:53.115600+00:00",
-      "reason": "No action.yml or action.yaml at oasdiff/oasdiff@316821e7173ea0db5028c044a2dc36d419f068e3",
+      "checked_at": "2026-12-07T16:25:30.672391+00:00",
+      "reason": "No action.yml or action.yaml at oasdiff/oasdiff@82f23cc09c5abe2cee582d4b6c0c14f36bb00c0e",
       "status": "rejected"
     },
     "ocaml/setup-ocaml": {
@@ -1429,6 +1436,11 @@
     "ram0verflow/ram0verflow": {
       "checked_at": "2026-11-29T13:50:08.296020+00:00",
       "reason": "No action.yml or action.yaml at ram0verflow/ram0verflow@01e6213e1f611e25e96601e092f708fe61cbc6e2",
+      "status": "rejected"
+    },
+    "randifajar/developer-portfolio": {
+      "checked_at": "2026-12-07T16:25:30.672391+00:00",
+      "reason": "No action.yml or action.yaml at randifajar/developer-portfolio@77e50fc98f198e1ec7c83e293baa711c7972324f",
       "status": "rejected"
     },
     "reagento/relator": {
@@ -1786,7 +1798,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-06T13:59:46.916004+00:00",
+  "checked_at": "2026-12-07T16:25:30.672391+00:00",
   "errors": [],
-  "inspected": 10
+  "inspected": 7
 }
