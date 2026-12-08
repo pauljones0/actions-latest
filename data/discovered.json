@@ -1227,6 +1227,27 @@
     "reviewed_at": null
   },
   {
+    "action": "gradle-update/update-gradle-wrapper-action",
+    "description": "Keeps Gradle Wrapper script in your projects up-to-date",
+    "category": "Discovered",
+    "tags": [
+      "dependencies",
+      "gradle",
+      "gradle-wrapper"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/gradle-update/update-gradle-wrapper-action/tree/c116697fcf4ee386a04116665bdb459f6d95b49c",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "hermes-labs-ai/lintlang",
     "description": "Statically lint AI agent configs, tool definitions, and prompts with LintLang.",
     "category": "Discovered",
@@ -2980,6 +3001,34 @@
     "performance": "",
     "origin": "discovered",
     "source_url": "https://github.com/vukan-markovic/Github-Android-Action/tree/43c5deb805e7805757b19557ed3b655a5ddcb393",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
+    "action": "wangyuchen5110/opencodeplugginprogram",
+    "description": "Audit your agent skills in CI \u2014 per-step token budget, shadowed duplicates and broken references.",
+    "category": "Discovered",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "cli",
+      "developer-tools",
+      "lint",
+      "mcp",
+      "opencode",
+      "plugin",
+      "skills",
+      "token-budget"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/wangyuchen5110/opencodeplugginprogram/tree/e2e0fda58f71cbdd4315d5bfe833e3f7acf5fac6",
     "reviewed_sha": null,
     "reviewed_at": null
   },
