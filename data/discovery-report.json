@@ -1,7 +1,7 @@
 {
   "admitted": [
-    "wangyuchen5110/opencodeplugginprogram",
-    "gradle-update/update-gradle-wrapper-action"
+    "hooosberg/SOP.md",
+    "OctopusDeploy/install-octopus-cli-action"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -137,6 +137,11 @@
       "reason": "No action.yml or action.yaml at HoussemDellai/github-actions-course@ef48d9c7bd62de559c4a7de3d591708d2c2b76f9",
       "status": "rejected"
     },
+    "IBM/audit-ci": {
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at IBM/audit-ci@f1231cdb9ce64a79b53dce89c69fa4599650d228",
+      "status": "rejected"
+    },
     "IEvangelist/resource-translator": {
       "checked_at": "2026-09-07T07:23:29.528680+00:00",
       "scanner_version": "1.30.0",
@@ -253,8 +258,8 @@
       "status": "rejected"
     },
     "LindseyB/dummy": {
-      "checked_at": "2026-12-01T23:15:12.637424+00:00",
-      "reason": "No action.yml or action.yaml at LindseyB/dummy@355a249937f64b160ad7ecf5ac9b48a6d5bedcd8",
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at LindseyB/dummy@71bb003af234c7236fd0b2dccee50bfd042cee1b",
       "status": "rejected"
     },
     "MauroDruwel/NIMStats": {
@@ -291,14 +296,20 @@
       "status": "rejected"
     },
     "MustacheCase/zanadir": {
-      "checked_at": "2026-11-21T13:05:17.040519+00:00",
-      "reason": "No action.yml or action.yaml at MustacheCase/zanadir@f0803446872d37be0b8bc148129cb4051a992998",
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at MustacheCase/zanadir@61d79d2da44bbe17f595e709aa92e464cf2c9e5d",
       "status": "rejected"
     },
     "Nuitka/Nuitka-Action": {
       "checked_at": "2026-11-28T13:42:21.758004+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
+    },
+    "OctopusDeploy/install-octopus-cli-action": {
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "606b7ee3d5738b90c0be8c6c6f0d01273846a569",
+      "status": "admitted"
     },
     "Oval-Tutu/bootstrap-love2d-project": {
       "checked_at": "2026-11-25T15:01:55.366001+00:00",
@@ -311,8 +322,8 @@
       "status": "rejected"
     },
     "ProxyScrape/free-proxy-list": {
-      "checked_at": "2026-12-01T23:15:12.637424+00:00",
-      "reason": "No action.yml or action.yaml at ProxyScrape/free-proxy-list@71391aebe522a8c29d72fdafe61be5131fd23a7d",
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at ProxyScrape/free-proxy-list@3489a3c269fe2556507c39cc855caf44e28658ba",
       "status": "rejected"
     },
     "RamiKrispin/ai-dev-2024-ml-workshop": {
@@ -335,6 +346,11 @@
       "scanner_version": "1.30.0",
       "source_sha": "10b572562febeed6640a8683434b34a864a7e044",
       "status": "admitted"
+    },
+    "Ronchy2000/epic-freebies-helper": {
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at Ronchy2000/epic-freebies-helper@f82db27dc3072b00848f288611b090452eaf283b",
+      "status": "rejected"
     },
     "RookieEnough/Morphe-AutoBuilds": {
       "checked_at": "2026-11-27T14:26:42.118723+00:00",
@@ -587,8 +603,8 @@
       "status": "rejected"
     },
     "clearframes/mcp-observatory": {
-      "checked_at": "2026-12-01T23:15:12.637424+00:00",
-      "reason": "No action.yml or action.yaml at clearframes/mcp-observatory@a1890ec8b5c3cb2efff6702d4ea62a083906b11a",
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at clearframes/mcp-observatory@85bf947d6591ca7855963f623ad4d5c7351f1399",
       "status": "rejected"
     },
     "cloudbase/garm": {
@@ -815,8 +831,8 @@
       "status": "rejected"
     },
     "f2calv/yamlizr": {
-      "checked_at": "2026-10-24T09:10:13.944715+00:00",
-      "reason": "No action.yml or action.yaml at f2calv/yamlizr@5baecbb3adf0503105d8b3b19ec3e932bfd06bfd",
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at f2calv/yamlizr@48fbaefea98189209ff67e91d8f6079a98f41737",
       "status": "rejected"
     },
     "fabriziosalmi/websites-monitor": {
@@ -997,6 +1013,12 @@
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
+    "hooosberg/SOP.md": {
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "827f3302088d7de9fc4679e7e6972d6779942ec0",
+      "status": "admitted"
+    },
     "hostinger/fireactions": {
       "checked_at": "2026-11-09T13:25:28.909187+00:00",
       "reason": "No action.yml or action.yaml at hostinger/fireactions@c6d21e7ef9f95a1fa2e4bae17827da729fd6776a",
@@ -1090,8 +1112,8 @@
       "status": "admitted"
     },
     "kkzzhizhou/scoop-apps": {
-      "checked_at": "2026-12-01T23:15:12.637424+00:00",
-      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@f29751855232241a1e5be7878ca7cb5b65a26fdf",
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@b617404130bb337bf033f1307d8c08198d28be91",
       "status": "rejected"
     },
     "koki-develop/ghasec": {
@@ -1156,6 +1178,11 @@
       "scanner_version": "1.30.1",
       "source_sha": "d89cff0d1ccb39b336997841762d7eaaf49673d1",
       "status": "admitted"
+    },
+    "loophalt/loophalt": {
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
     },
     "lucernae/nixos-pi": {
       "checked_at": "2026-11-26T14:31:56.294681+00:00",
@@ -1236,6 +1263,11 @@
     "mraible/ng-demo": {
       "checked_at": "2026-12-07T16:25:30.672391+00:00",
       "reason": "No action.yml or action.yaml at mraible/ng-demo@5f5a0d816f3ddf90bb54a0d957c6e21a31a2f7b3",
+      "status": "rejected"
+    },
+    "mykpono/ultimate-seo-geo": {
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
     "myoung34/docker-github-actions-runner": {
@@ -1585,6 +1617,11 @@
       "reason": "No action.yml or action.yaml at step-security/agent@5dfd35813b46206ef0bc72a139af7811b5102357",
       "status": "rejected"
     },
+    "supercorp-ai/superci": {
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at supercorp-ai/superci@e7090d3616c155305da9f0b7b780cd7371c387cc",
+      "status": "rejected"
+    },
     "suzuki-shunsuke/ghalint": {
       "checked_at": "2026-10-31T10:37:49.470676+00:00",
       "reason": "No action.yml or action.yaml at suzuki-shunsuke/ghalint@175075dad44963996b5b048f7e57bbddac5d4650",
@@ -1662,8 +1699,8 @@
       "status": "admitted"
     },
     "ubicloud/ubicloud": {
-      "checked_at": "2026-11-30T16:15:51.386908+00:00",
-      "reason": "No action.yml or action.yaml at ubicloud/ubicloud@4aa5069ee26742f74e4de7866208cde345a178df",
+      "checked_at": "2026-12-09T18:31:21.117011+00:00",
+      "reason": "No action.yml or action.yaml at ubicloud/ubicloud@4021bfb19be22fa02774bb091539b4b9736f53c8",
       "status": "rejected"
     },
     "ugurroski-commits/ticktock-automation": {
@@ -1813,7 +1850,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-08T16:00:27.389502+00:00",
+  "checked_at": "2026-12-09T18:31:21.117011+00:00",
   "errors": [],
-  "inspected": 7
+  "inspected": 14
 }
