@@ -1,7 +1,6 @@
 {
   "admitted": [
-    "hooosberg/SOP.md",
-    "OctopusDeploy/install-octopus-cli-action"
+    "openai/fence"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -406,8 +405,8 @@
       "status": "admitted"
     },
     "VeryGoodOpenSource/very_good_workflows": {
-      "checked_at": "2026-11-18T13:30:26.544589+00:00",
-      "reason": "No action.yml or action.yaml at VeryGoodOpenSource/very_good_workflows@ffa474d22032d8e08506a28f8b661cb06d5e3792",
+      "checked_at": "2026-12-10T20:21:21.569026+00:00",
+      "reason": "No action.yml or action.yaml at VeryGoodOpenSource/very_good_workflows@8dbf837608ccab2acaf05b88783578b3956713ba",
       "status": "rejected"
     },
     "Vladimir-Human/humanizer-ru": {
@@ -1344,6 +1343,12 @@
       "source_sha": "f3fedbe0791b5946cbcd661127053ffef4c45969",
       "status": "admitted"
     },
+    "openai/fence": {
+      "checked_at": "2026-12-10T20:21:21.569026+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "b94410f687ef170cf778a1237514aa7323d33b65",
+      "status": "admitted"
+    },
     "openqodex/openqodex": {
       "checked_at": "2026-10-09T11:32:08.649652+00:00",
       "scanner_version": "1.30.1",
@@ -1503,8 +1508,8 @@
       "status": "admitted"
     },
     "roaldnefs/roaldnefs": {
-      "checked_at": "2026-11-15T12:19:24.053630+00:00",
-      "reason": "No action.yml or action.yaml at roaldnefs/roaldnefs@4e4db46d12f908e179fdf33e3d23c9e978f7bda1",
+      "checked_at": "2026-12-10T20:21:21.569026+00:00",
+      "reason": "No action.yml or action.yaml at roaldnefs/roaldnefs@ae173a1d4a7b6bd6a4d2ebc5fe33ac4cbaab3a2c",
       "status": "rejected"
     },
     "robvanderleek/create-issue-branch": {
@@ -1794,6 +1799,11 @@
       "reason": "No action.yml or action.yaml at yahyaouiraouf31-sys/l-ve-light-shadow-library@b0a751180ce09516b2893ac9f2fb8b365916b590",
       "status": "rejected"
     },
+    "yalongwastaken/git-koi": {
+      "checked_at": "2026-12-10T20:21:21.569026+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
+    },
     "yamadashy/tech-blog-rss-feed": {
       "checked_at": "2026-09-13T09:47:10.016412+00:00",
       "reason": "No action.yml or action.yaml at yamadashy/tech-blog-rss-feed@d58541832514ff00f3203839bd01e06fc1dd607c",
@@ -1850,7 +1860,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-09T18:31:21.117011+00:00",
+  "checked_at": "2026-12-10T20:21:21.569026+00:00",
   "errors": [],
-  "inspected": 14
+  "inspected": 4
 }

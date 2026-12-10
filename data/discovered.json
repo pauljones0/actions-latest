@@ -2066,6 +2066,27 @@
     "reviewed_at": null
   },
   {
+    "action": "openai/fence",
+    "description": "Launch the bundled Fence Linux x64 agent on a supported GitHub-hosted runner",
+    "category": "Discovered",
+    "tags": [
+      "cicd",
+      "security",
+      "supply-chain-security"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/openai/fence/tree/b94410f687ef170cf778a1237514aa7323d33b65",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "openqodex/openqodex",
     "description": "AI code review and scanners for pull requests: SAST, secrets, dependencies, lint. Review needs your Anthropic key.",
     "category": "Discovered",
