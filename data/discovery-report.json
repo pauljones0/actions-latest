@@ -1,6 +1,7 @@
 {
   "admitted": [
-    "openai/fence"
+    "mablhq/github-run-tests-action",
+    "cpp-linter/cpp-linter-action"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -153,8 +154,8 @@
       "status": "rejected"
     },
     "ITJoker233/BingPicApi": {
-      "checked_at": "2026-12-04T05:36:42.836830+00:00",
-      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@f408f0218ce2c40fcc563417e287081c8d08f551",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@df877fc0c7d6af524e528cddff6ae8914d547ffe",
       "status": "rejected"
     },
     "Ikalus1988/MisakaNet": {
@@ -297,6 +298,11 @@
     "MustacheCase/zanadir": {
       "checked_at": "2026-12-09T18:31:21.117011+00:00",
       "reason": "No action.yml or action.yaml at MustacheCase/zanadir@61d79d2da44bbe17f595e709aa92e464cf2c9e5d",
+      "status": "rejected"
+    },
+    "NVIDIA/SkillEvaluator": {
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "No action.yml or action.yaml at NVIDIA/SkillEvaluator@e4738f5b1bfdf109198dd8fa6889116fb192cafe",
       "status": "rejected"
     },
     "Nuitka/Nuitka-Action": {
@@ -525,6 +531,11 @@
       "reason": "No action.yml or action.yaml at aripalo/aws-cdk-github-oidc@6b61f33dd9ea7725e9b50636e642611cfed33e83",
       "status": "rejected"
     },
+    "arxdeus/xcross": {
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
+    },
     "ashleymavericks/ashleymavericks": {
       "checked_at": "2026-11-11T12:13:33.931925+00:00",
       "reason": "No action.yml or action.yaml at ashleymavericks/ashleymavericks@9ade3f1771a8337736657318fe6a99ec7e09be2c",
@@ -678,9 +689,10 @@
       "status": "admitted"
     },
     "cpp-linter/cpp-linter-action": {
-      "checked_at": "2026-09-22T09:30:22.736679+00:00",
-      "reason": "Default-branch action manifest has blocking findings",
-      "status": "rejected"
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "eac0dfc92d8881eee0c5a5025d5cbe22792b5d49",
+      "status": "admitted"
     },
     "crazy-max/ghaction-github-labeler": {
       "checked_at": "2026-12-06T13:59:46.916004+00:00",
@@ -695,8 +707,8 @@
       "status": "admitted"
     },
     "cybersecsi/RAUDI": {
-      "checked_at": "2026-12-04T05:36:42.836830+00:00",
-      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@e850903f21351c8e31eb6f3a572a8059935a542b",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@5fab4f2ebc3819419c263cf616bc6f64715cb768",
       "status": "rejected"
     },
     "cycjimmy/semantic-release-action": {
@@ -820,8 +832,8 @@
       "status": "rejected"
     },
     "eyupio/zoomies": {
-      "checked_at": "2026-12-04T05:36:42.836830+00:00",
-      "reason": "No action.yml or action.yaml at eyupio/zoomies@41728a8ee1d478796bc5f33f9898c21c91288077",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "No action.yml or action.yaml at eyupio/zoomies@66b1e75632ad21a34243a90345c1e65099459db0",
       "status": "rejected"
     },
     "f/wvw.dev": {
@@ -925,8 +937,8 @@
       "status": "rejected"
     },
     "github/gh-aw": {
-      "checked_at": "2026-12-04T05:36:42.836830+00:00",
-      "reason": "No action.yml or action.yaml at github/gh-aw@efc3115d3a9ccdf6419c0f748c5987e1762d580a",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "No action.yml or action.yaml at github/gh-aw@cb9d66e379da3baae8f994f2afd076505dc4949c",
       "status": "rejected"
     },
     "githubnext/projections": {
@@ -1008,7 +1020,7 @@
       "status": "admitted"
     },
     "hffgzktbcc-blip/ounce-core": {
-      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1126,7 +1138,7 @@
       "status": "rejected"
     },
     "kucherenko/jscpd": {
-      "checked_at": "2026-12-04T05:36:42.836830+00:00",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1204,6 +1216,12 @@
       "checked_at": "2026-09-09T09:14:54.525651+00:00",
       "scanner_version": "1.30.0",
       "source_sha": "5ad8bfa6267ef808f7d48cf4004c879bed752401",
+      "status": "admitted"
+    },
+    "mablhq/github-run-tests-action": {
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "e6ce27697dd80b19c51bf40f591016efc3ed14da",
       "status": "admitted"
     },
     "macalbert/envilder": {
@@ -1362,7 +1380,7 @@
       "status": "admitted"
     },
     "pantheongpu/pantheonsim": {
-      "checked_at": "2026-12-01T23:15:12.637424+00:00",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1597,6 +1615,11 @@
       "source_sha": "e1a61b8eff97eb7f41488af1dc1fd7b86b72a136",
       "status": "admitted"
     },
+    "simonw/simonw": {
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "No action.yml or action.yaml at simonw/simonw@66e8918edd4307f8a742d2ef12ccb8edb39fbe1f",
+      "status": "rejected"
+    },
     "some-natalie/kubernoodles": {
       "checked_at": "2026-10-25T09:27:21.732403+00:00",
       "reason": "No action.yml or action.yaml at some-natalie/kubernoodles@bf9b1b865ee00eed6b304effde5a58caba23e966",
@@ -1633,8 +1656,8 @@
       "status": "rejected"
     },
     "suzuki-shunsuke/pinact": {
-      "checked_at": "2026-11-15T12:19:24.053630+00:00",
-      "reason": "No action.yml or action.yaml at suzuki-shunsuke/pinact@5783849eab2ef9431b20893457bfe3b906d8acb4",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "No action.yml or action.yaml at suzuki-shunsuke/pinact@4658e3afc6d24cf63dc67d6bb8abeeee7c0caf3e",
       "status": "rejected"
     },
     "suzuki-shunsuke/pinact-action": {
@@ -1840,8 +1863,8 @@
       "status": "admitted"
     },
     "zhongfly/mpv-winbuild": {
-      "checked_at": "2026-12-03T04:22:58.887357+00:00",
-      "reason": "No action.yml or action.yaml at zhongfly/mpv-winbuild@d42a89e52ddd4034cc6a9be57d72d3053c007f55",
+      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "reason": "No action.yml or action.yaml at zhongfly/mpv-winbuild@4b2acbd735cb8ed6501fdcd910e152a84221163f",
       "status": "rejected"
     },
     "zhuyansen/new-term-radar": {
@@ -1860,7 +1883,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-10T20:21:21.569026+00:00",
+  "checked_at": "2026-12-11T21:30:17.863860+00:00",
   "errors": [],
-  "inspected": 4
+  "inspected": 14
 }

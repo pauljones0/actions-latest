@@ -692,6 +692,30 @@
     "reviewed_at": null
   },
   {
+    "action": "cpp-linter/cpp-linter-action",
+    "description": "Linting C/C++ code with clang-tidy or clang-format to give feedback as comments, PR reviews, and more.",
+    "category": "Discovered",
+    "tags": [
+      "clang-format",
+      "clang-tidy",
+      "lint",
+      "linter",
+      "pull-requests",
+      "static-analysis"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/cpp-linter/cpp-linter-action/tree/eac0dfc92d8881eee0c5a5025d5cbe22792b5d49",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "crazy-max/ghaction-github-labeler",
     "description": "GitHub Action to manage labels on GitHub",
     "category": "Discovered",
@@ -1794,6 +1818,31 @@
     "performance": "",
     "origin": "discovered",
     "source_url": "https://github.com/lukka/run-vcpkg/tree/5ad8bfa6267ef808f7d48cf4004c879bed752401",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
+    "action": "mablhq/github-run-tests-action",
+    "description": "Register a deployment event with mabl and run associated tests",
+    "category": "Discovered",
+    "tags": [
+      "action",
+      "actions",
+      "deployments",
+      "functional-testing",
+      "javascript",
+      "mabl",
+      "typescript"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/mablhq/github-run-tests-action/tree/e6ce27697dd80b19c51bf40f591016efc3ed14da",
     "reviewed_sha": null,
     "reviewed_at": null
   },
