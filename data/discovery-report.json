@@ -1,8 +1,5 @@
 {
-  "admitted": [
-    "mablhq/github-run-tests-action",
-    "cpp-linter/cpp-linter-action"
-  ],
+  "admitted": [],
   "candidates": {
     "15H4NT/Grade-Prophet": {
       "checked_at": "2026-12-05T13:51:58.121341+00:00",
@@ -53,8 +50,8 @@
       "status": "admitted"
     },
     "Bush2021/chrome_installer": {
-      "checked_at": "2026-11-27T14:26:42.118723+00:00",
-      "reason": "No action.yml or action.yaml at Bush2021/chrome_installer@ca0874030280c91e672475e6460007e4d8c3c8e0",
+      "checked_at": "2026-12-12T20:13:29.876538+00:00",
+      "reason": "No action.yml or action.yaml at Bush2021/chrome_installer@efc6a1f313dcad2353131352c536b96d1cb1ae79",
       "status": "rejected"
     },
     "CDFER/jlcpcb-parts-database": {
@@ -363,8 +360,8 @@
       "status": "rejected"
     },
     "Sarthzk/internship-tracker": {
-      "checked_at": "2026-12-05T13:51:58.121341+00:00",
-      "reason": "No action.yml or action.yaml at Sarthzk/internship-tracker@5dd9c5d2f888c63984f490634bfb0de12d138731",
+      "checked_at": "2026-12-12T20:13:29.876538+00:00",
+      "reason": "No action.yml or action.yaml at Sarthzk/internship-tracker@c77d2c730e0ba7fd65c7059c928ea0c4d520a7fb",
       "status": "rejected"
     },
     "SecOpsNews/news": {
@@ -389,8 +386,8 @@
       "status": "rejected"
     },
     "Thordata/awesome-free-proxy-list": {
-      "checked_at": "2026-12-05T13:51:58.121341+00:00",
-      "reason": "No action.yml or action.yaml at Thordata/awesome-free-proxy-list@0b60640d4c434225f93fac843417fa0964fb6593",
+      "checked_at": "2026-12-12T20:13:29.876538+00:00",
+      "reason": "No action.yml or action.yaml at Thordata/awesome-free-proxy-list@9337370662e9c1fe0cf7d857c2fdbb3f843039c4",
       "status": "rejected"
     },
     "ThreeMoonsLab/agents-shipgate": {
@@ -795,8 +792,8 @@
       "status": "rejected"
     },
     "drumdiscipletz-tz/lighter-love-library": {
-      "checked_at": "2026-12-05T13:51:58.121341+00:00",
-      "reason": "No action.yml or action.yaml at drumdiscipletz-tz/lighter-love-library@4e6ceb6de73558b797f2cd544d45ac25079179ed",
+      "checked_at": "2026-12-12T20:13:29.876538+00:00",
+      "reason": "No action.yml or action.yaml at drumdiscipletz-tz/lighter-love-library@bf3bd90140076ba871274e562def5258dedd92de",
       "status": "rejected"
     },
     "duriantaco/skylos": {
@@ -1412,7 +1409,7 @@
       "status": "rejected"
     },
     "pipelab-org/pipelock": {
-      "checked_at": "2026-12-05T13:51:58.121341+00:00",
+      "checked_at": "2026-12-12T20:13:29.876538+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1518,6 +1515,11 @@
       "scanner_version": "1.30.1",
       "source_sha": "16042e67893932a3c93a9fb9ac768b5be9d5cc5a",
       "status": "admitted"
+    },
+    "relayrunner/relayrunner": {
+      "checked_at": "2026-12-12T20:13:29.876538+00:00",
+      "reason": "No action.yml or action.yaml at relayrunner/relayrunner@d5dee093d3221b6427f86dee072bb51f91815bac",
+      "status": "rejected"
     },
     "rjstone/discord-webhook-notify": {
       "checked_at": "2026-09-27T10:14:10.079085+00:00",
@@ -1792,8 +1794,8 @@
       "status": "admitted"
     },
     "wader/bump": {
-      "checked_at": "2026-12-05T13:51:58.121341+00:00",
-      "reason": "No action.yml or action.yaml at wader/bump@45459aec6c3f4435231e91c88eaf888cfa54de37",
+      "checked_at": "2026-12-12T20:13:29.876538+00:00",
+      "reason": "No action.yml or action.yaml at wader/bump@bea91df03f2c43fa69020170fc9e21f1cd045099",
       "status": "rejected"
     },
     "wangyuchen5110/opencodeplugginprogram": {
@@ -1883,7 +1885,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-11T21:30:17.863860+00:00",
+  "checked_at": "2026-12-12T20:13:29.876538+00:00",
   "errors": [],
-  "inspected": 14
+  "inspected": 7
 }

@@ -1,177 +1,230 @@
 # Latest catalog changes
 
-19 actions have meaningful changes. Observation timestamps and popularity fluctuations are omitted.
+24 actions have meaningful changes. Observation timestamps and popularity fluctuations are omitted.
 
-## 1Password/load-secrets-action
+## Aletheore/Aletheore
 
-[Previous source](https://github.com/1Password/load-secrets-action/tree/70062d7a876d3eb6334754fa26efd2fbd90c32f2/) · [Current source](https://github.com/1Password/load-secrets-action/tree/55bb48c218ea7595f76ba4566718d9d09d9ab9c8/) · [Upstream code diff](https://github.com/1Password/load-secrets-action/compare/70062d7a876d3eb6334754fa26efd2fbd90c32f2...55bb48c218ea7595f76ba4566718d9d09d9ab9c8)
+[Previous source](https://github.com/Aletheore/Aletheore/tree/8e8dabe2981bd141c38fb842f48936bfe8a824f1/) · [Current source](https://github.com/Aletheore/Aletheore/tree/f8f075a590f881f3b0767b1ecda628287a531c4a/) · [Upstream code diff](https://github.com/Aletheore/Aletheore/compare/8e8dabe2981bd141c38fb842f48936bfe8a824f1...f8f075a590f881f3b0767b1ecda628287a531c4a)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 70062d7a876d3eb6334754fa26efd2fbd90c32f2 | 55bb48c218ea7595f76ba4566718d9d09d9ab9c8 |
-| Selected tag | v5.0.1 | v5.0.2 |
+| Selected SHA | 8e8dabe2981bd141c38fb842f48936bfe8a824f1 | f8f075a590f881f3b0767b1ecda628287a531c4a |
+| Selected tag | v0.14.1 | v0.15.0 |
 
 ## anthropics/claude-code-action
 
-[Previous source](https://github.com/anthropics/claude-code-action/tree/79726e053e92242dd7646f03bbe761ca2a2a6aa6/) · [Current source](https://github.com/anthropics/claude-code-action/tree/8691f69327002595490e21392d8cf8d0308763df/) · [Upstream code diff](https://github.com/anthropics/claude-code-action/compare/79726e053e92242dd7646f03bbe761ca2a2a6aa6...8691f69327002595490e21392d8cf8d0308763df)
+[Previous source](https://github.com/anthropics/claude-code-action/tree/8691f69327002595490e21392d8cf8d0308763df/) · [Current source](https://github.com/anthropics/claude-code-action/tree/55f40d5a5f8e26ab89392273c9ba4aa91db07a19/) · [Upstream code diff](https://github.com/anthropics/claude-code-action/compare/8691f69327002595490e21392d8cf8d0308763df...55f40d5a5f8e26ab89392273c9ba4aa91db07a19)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 79726e053e92242dd7646f03bbe761ca2a2a6aa6 | 8691f69327002595490e21392d8cf8d0308763df |
-| Selected tag | v1.0.293 | v1.0.294 |
+| Selected SHA | 8691f69327002595490e21392d8cf8d0308763df | 55f40d5a5f8e26ab89392273c9ba4aa91db07a19 |
+| Selected tag | v1.0.294 | v1.0.295 |
 
-## anzy-renlab-ai/pronounce
+## asklokesh/loki-mode
 
-[Previous source](https://github.com/anzy-renlab-ai/pronounce/tree/8727a381cf1c5b316967875bbd0b70e8a63367c2/) · [Current source](https://github.com/anzy-renlab-ai/pronounce/tree/ff12ef4dc1dcb15bb19e192f080e6a76050824b0/) · [Upstream code diff](https://github.com/anzy-renlab-ai/pronounce/compare/8727a381cf1c5b316967875bbd0b70e8a63367c2...ff12ef4dc1dcb15bb19e192f080e6a76050824b0)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 8727a381cf1c5b316967875bbd0b70e8a63367c2 | ff12ef4dc1dcb15bb19e192f080e6a76050824b0 |
-| Selected tag | v2.47.0 | v2.48.0 |
-
-## astral-sh/setup-uv
-
-[Previous source](https://github.com/astral-sh/setup-uv/tree/2a39bcff78b189a5800d31cfcf0205c7a3e8381e/) · [Current source](https://github.com/astral-sh/setup-uv/tree/36300bab3f61b84e19f32b6bd26b7897f3c7e951/) · [Upstream code diff](https://github.com/astral-sh/setup-uv/compare/2a39bcff78b189a5800d31cfcf0205c7a3e8381e...36300bab3f61b84e19f32b6bd26b7897f3c7e951)
+[Previous source](https://github.com/asklokesh/loki-mode/tree/eea8680eca72a26783aba35e167554fdd5a62c54/) · [Current source](https://github.com/asklokesh/loki-mode/tree/d4de2714fc98a1d599cb7882c1a11fdf62a1db99/) · [Upstream code diff](https://github.com/asklokesh/loki-mode/compare/eea8680eca72a26783aba35e167554fdd5a62c54...d4de2714fc98a1d599cb7882c1a11fdf62a1db99)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Input: download-from-astral-mirror | {&quot;default&quot;: &quot;true&quot;, &quot;description&quot;: &quot;Download uv from the Astral mirror instead of directly from GitHub Releases.&quot;} | {&quot;default&quot;: &quot;true&quot;, &quot;description&quot;: &quot;Use the Astral mirror for the default version manifest and uv release archives.&quot;} |
-| Selected SHA | 2a39bcff78b189a5800d31cfcf0205c7a3e8381e | 36300bab3f61b84e19f32b6bd26b7897f3c7e951 |
-| Selected tag | v10.4.1 | v10.4.2 |
+| Scan error | No action.yml or action.yaml at asklokesh/loki-mode@eea8680eca72a26783aba35e167554fdd5a62c54 | No action.yml or action.yaml at asklokesh/loki-mode@d4de2714fc98a1d599cb7882c1a11fdf62a1db99 |
+| Selected SHA | eea8680eca72a26783aba35e167554fdd5a62c54 | d4de2714fc98a1d599cb7882c1a11fdf62a1db99 |
+| Selected tag | v11.199.0 | v11.200.0 |
 
-## cachix/cachix-action
+## awalsh128/cache-apt-pkgs-action
 
-[Previous source](https://github.com/cachix/cachix-action/tree/38b082610b782e7e93e209c35fd730d399dee866/) · [Current source](https://github.com/cachix/cachix-action/tree/982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d/) · [Upstream code diff](https://github.com/cachix/cachix-action/compare/38b082610b782e7e93e209c35fd730d399dee866...982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d)
+[Previous source](https://github.com/awalsh128/cache-apt-pkgs-action/tree/54581a8d1a80cd2e5c3a14980b06d1d12531a9a0/) · [Current source](https://github.com/awalsh128/cache-apt-pkgs-action/tree/e229f87d784465340debff6031d8a0debd72b2ee/) · [Upstream code diff](https://github.com/awalsh128/cache-apt-pkgs-action/compare/54581a8d1a80cd2e5c3a14980b06d1d12531a9a0...e229f87d784465340debff6031d8a0debd72b2ee)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Input: cachixArgs | {&quot;description&quot;: &quot;Additional command-line arguments to pass to Cachix commands. Defaults to -j8 for parallel processing&quot;} | {&quot;description&quot;: &quot;Additional command-line arguments to pass to Cachix commands. In store scan mode, defaults to -j8&quot;} |
-| Input: cachixVersion | null | {&quot;description&quot;: &quot;Version of the Cachix CLI to install, for example 1.15.0, or latest. Defaults to the version pinned by this release of the action&quot;} |
-| Input: host | null | {&quot;description&quot;: &quot;URL of the Cachix server to connect to. Defaults to https://cachix.org&quot;} |
-| Input: pushFilter | {&quot;description&quot;: &quot;Regular expression to exclude derivations from being pushed, for example \\&quot;(-source$\|nixpkgs\\\\.tar\\\\.gz$)\\&quot;. Ignored if pathsToPush is set. Warning: paths may still be pushed if they are part of another path&#x27;s closure.&quot;} | {&quot;description&quot;: &quot;Regular expression to exclude derivations from being pushed, for example \\&quot;(-source$\|nixpkgs\\\\.tar\\\\.gz$)\\&quot;. Cannot be combined with pathsToPush. Warning: paths may still be pushed if they are part of another path&#x27;s closure.&quot;} |
-| Selected SHA | 38b082610b782e7e93e209c35fd730d399dee866 | 982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d |
-| Selected tag | v17 | v18.0.0 |
+| Input: debug | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Enable debugging when there are issues with action. Also uploads the action logs and manifests as a workflow artifact, which is otherwise done only when the action fails. Minor performance penalty.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Enable debugging when there are issues with action. Shows package queries and their output in the job log, and uploads the action logs and manifests as a workflow artifact, which is otherwise done only when the action fails. Minor performance penalty.&quot;, &quot;required&quot;: false} |
+| Selected SHA | 54581a8d1a80cd2e5c3a14980b06d1d12531a9a0 | e229f87d784465340debff6031d8a0debd72b2ee |
+| Selected tag | v2.0.1 | v2.0.3 |
+
+## Borales/actions-yarn
+
+[Previous source](https://github.com/Borales/actions-yarn/tree/3766bb1335b98fb13c60eaf358fe20811b730a88/) · [Current source](https://github.com/Borales/actions-yarn/tree/4766b9233ed7c83dde7b757978326f561ff7ec3c/) · [Upstream code diff](https://github.com/Borales/actions-yarn/compare/3766bb1335b98fb13c60eaf358fe20811b730a88...4766b9233ed7c83dde7b757978326f561ff7ec3c)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Runtime | node20 | node24 |
+| Selected SHA | 3766bb1335b98fb13c60eaf358fe20811b730a88 | 4766b9233ed7c83dde7b757978326f561ff7ec3c |
+| Selected tag | v5.0.0 | v6.0.0 |
+
+## brunnojob/ForgeLabs
+
+[Previous source](https://github.com/brunnojob/ForgeLabs/tree/a93d1286d060974a0d9dd50bb2a400c8971adca9/) · [Current source](https://github.com/brunnojob/ForgeLabs/tree/c039431a200d0d226bf72e40a75507ba5a59ac15/) · [Upstream code diff](https://github.com/brunnojob/ForgeLabs/compare/a93d1286d060974a0d9dd50bb2a400c8971adca9...c039431a200d0d226bf72e40a75507ba5a59ac15)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Description | Turn GitHub Actions check annotations into a ForgeLab review case without downloading logs. | Turn GitHub Actions check annotations into a ForgeLabs review case without downloading logs. |
+| Outputs | \[&quot;case-path&quot;, &quot;evidence-count&quot;\] | \[&quot;case-path&quot;, &quot;evidence-count&quot;, &quot;report-markdown-path&quot;\] |
+| Selected SHA | a93d1286d060974a0d9dd50bb2a400c8971adca9 | c039431a200d0d226bf72e40a75507ba5a59ac15 |
+| Selected tag | v1.0.0 | v1.2.0 |
 
 ## chromaui/action
 
-[Previous source](https://github.com/chromaui/action/tree/7a465b13039e8ea0d067a1808b0e364edcfab201/) · [Current source](https://github.com/chromaui/action/tree/2f0d984e54aea2fabf88b41e3e0da424af44ede6/) · [Upstream code diff](https://github.com/chromaui/action/compare/7a465b13039e8ea0d067a1808b0e364edcfab201...2f0d984e54aea2fabf88b41e3e0da424af44ede6)
+[Previous source](https://github.com/chromaui/action/tree/2f0d984e54aea2fabf88b41e3e0da424af44ede6/) · [Current source](https://github.com/chromaui/action/tree/2bf39c5491a49e013e1be4f110a28999b2057601/) · [Upstream code diff](https://github.com/chromaui/action/compare/2f0d984e54aea2fabf88b41e3e0da424af44ede6...2bf39c5491a49e013e1be4f110a28999b2057601)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 7a465b13039e8ea0d067a1808b0e364edcfab201 | 2f0d984e54aea2fabf88b41e3e0da424af44ede6 |
-| Selected tag | v18.15.6 | v18.16.0 |
+| Selected SHA | 2f0d984e54aea2fabf88b41e3e0da424af44ede6 | 2bf39c5491a49e013e1be4f110a28999b2057601 |
+| Selected tag | v18.16.0 | v18.17.0 |
 
-## Added: cpp-linter/cpp-linter-action
+## ctrf-io/github-test-reporter
 
-[Source](https://github.com/cpp-linter/cpp-linter-action) — Linting C/C++ code with clang-tidy or clang-format to give feedback as comments, PR reviews, and more.
+[Previous source](https://github.com/ctrf-io/github-test-reporter/tree/c2e2997afb89a9a515d83121ce7499e272630446/) · [Current source](https://github.com/ctrf-io/github-test-reporter/tree/15e755e3b91ecb55ad8f58428be50691d30d4c41/) · [Upstream code diff](https://github.com/ctrf-io/github-test-reporter/compare/c2e2997afb89a9a515d83121ce7499e272630446...15e755e3b91ecb55ad8f58428be50691d30d4c41)
 
-New entries still require observed stability and fresh scan evidence before usage.
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | c2e2997afb89a9a515d83121ce7499e272630446 | 15e755e3b91ecb55ad8f58428be50691d30d4c41 |
+| Selected tag | v1.4.0 | v1.5.0 |
 
 ## DeterminateSystems/determinate-nix-action
 
-[Previous source](https://github.com/DeterminateSystems/determinate-nix-action/tree/4b040423529d49b1a19ba918742e0aa9aa95031a/) · [Current source](https://github.com/DeterminateSystems/determinate-nix-action/tree/dc616ff0f765e3d16f5719801515cdfbddd37cd2/) · [Upstream code diff](https://github.com/DeterminateSystems/determinate-nix-action/compare/4b040423529d49b1a19ba918742e0aa9aa95031a...dc616ff0f765e3d16f5719801515cdfbddd37cd2)
+[Previous source](https://github.com/DeterminateSystems/determinate-nix-action/tree/dc616ff0f765e3d16f5719801515cdfbddd37cd2/) · [Current source](https://github.com/DeterminateSystems/determinate-nix-action/tree/d807decd753207f0fad037e6bef17ded35c92b04/) · [Upstream code diff](https://github.com/DeterminateSystems/determinate-nix-action/compare/dc616ff0f765e3d16f5719801515cdfbddd37cd2...d807decd753207f0fad037e6bef17ded35c92b04)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Input: source-tag | {&quot;default&quot;: &quot;v3.24.3&quot;, &quot;description&quot;: &quot;The tag of \`nix-installer\` to use (conflicts with \`source-revision\`, \`source-branch\`, \`source-pr\`)&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;v3.24.4&quot;, &quot;description&quot;: &quot;The tag of \`nix-installer\` to use (conflicts with \`source-revision\`, \`source-branch\`, \`source-pr\`)&quot;, &quot;required&quot;: false} |
-| Selected SHA | 4b040423529d49b1a19ba918742e0aa9aa95031a | dc616ff0f765e3d16f5719801515cdfbddd37cd2 |
-| Selected tag | v3.24.3 | v3.24.4 |
+| Input: source-tag | {&quot;default&quot;: &quot;v3.24.4&quot;, &quot;description&quot;: &quot;The tag of \`nix-installer\` to use (conflicts with \`source-revision\`, \`source-branch\`, \`source-pr\`)&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;v3.24.5&quot;, &quot;description&quot;: &quot;The tag of \`nix-installer\` to use (conflicts with \`source-revision\`, \`source-branch\`, \`source-pr\`)&quot;, &quot;required&quot;: false} |
+| Selected SHA | dc616ff0f765e3d16f5719801515cdfbddd37cd2 | d807decd753207f0fad037e6bef17ded35c92b04 |
+| Selected tag | v3.24.4 | v3.24.5 |
+
+## duriantaco/skylos
+
+[Previous source](https://github.com/duriantaco/skylos/tree/754355dec981b0b6520753dbf6842fb258814242/) · [Current source](https://github.com/duriantaco/skylos/tree/43fbf829955a2daa62a8aa2ed3e28ee747c5ea36/) · [Upstream code diff](https://github.com/duriantaco/skylos/compare/754355dec981b0b6520753dbf6842fb258814242...43fbf829955a2daa62a8aa2ed3e28ee747c5ea36)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | 754355dec981b0b6520753dbf6842fb258814242 | 43fbf829955a2daa62a8aa2ed3e28ee747c5ea36 |
+| Selected tag | v5.9.0 | v5.10.1 |
+
+## garnet-org/action
+
+[Previous source](https://github.com/garnet-org/action/tree/24833a47c19aad605bb10bcd9b8cad8f318ca187/) · [Current source](https://github.com/garnet-org/action/tree/800806fc092862eab406a1e7fab048a3608cfbef/) · [Upstream code diff](https://github.com/garnet-org/action/compare/24833a47c19aad605bb10bcd9b8cad8f318ca187...800806fc092862eab406a1e7fab048a3608cfbef)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | 24833a47c19aad605bb10bcd9b8cad8f318ca187 | 800806fc092862eab406a1e7fab048a3608cfbef |
+| Selected tag | v2.6.0 | v2.6.1 |
 
 ## githubnext/projections
 
-[Previous source](https://github.com/githubnext/projections/tree/13b2a085abb4a81e3e1c756c7b50073f1950cb26/) · [Current source](https://github.com/githubnext/projections/tree/cfaf25b5e3c2345d8761549a055ac2439068cf8d/) · [Upstream code diff](https://github.com/githubnext/projections/compare/13b2a085abb4a81e3e1c756c7b50073f1950cb26...cfaf25b5e3c2345d8761549a055ac2439068cf8d)
+[Previous source](https://github.com/githubnext/projections/tree/cfaf25b5e3c2345d8761549a055ac2439068cf8d/) · [Current source](https://github.com/githubnext/projections/tree/8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1/) · [Upstream code diff](https://github.com/githubnext/projections/compare/cfaf25b5e3c2345d8761549a055ac2439068cf8d...8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 13b2a085abb4a81e3e1c756c7b50073f1950cb26 | cfaf25b5e3c2345d8761549a055ac2439068cf8d |
-| Selected tag | v0.3.1 | v0.3.2 |
+| Selected SHA | cfaf25b5e3c2345d8761549a055ac2439068cf8d | 8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1 |
+| Selected tag | v0.3.2 | v0.3.3 |
 
-## hermes-labs-ai/lintlang
+## hendrikmuhs/ccache-action
 
-[Previous source](https://github.com/hermes-labs-ai/lintlang/tree/645f57879ff5dbe3bbff37e9696834fb00371194/) · [Current source](https://github.com/hermes-labs-ai/lintlang/tree/8c624b1cc71d99b57efc92148ac8d3e05209e45c/) · [Upstream code diff](https://github.com/hermes-labs-ai/lintlang/compare/645f57879ff5dbe3bbff37e9696834fb00371194...8c624b1cc71d99b57efc92148ac8d3e05209e45c)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 645f57879ff5dbe3bbff37e9696834fb00371194 | 8c624b1cc71d99b57efc92148ac8d3e05209e45c |
-| Selected tag | v0.8.3 | v0.9.0 |
-
-## Added: mablhq/github-run-tests-action
-
-[Source](https://github.com/mablhq/github-run-tests-action) — Register a deployment event with mabl and run associated tests
-
-New entries still require observed stability and fresh scan evidence before usage.
-
-## mr-smithers-excellent/docker-build-push
-
-[Previous source](https://github.com/mr-smithers-excellent/docker-build-push/tree/d5c61b2f16a7e023c9bc5a81335ad0030486980d/) · [Current source](https://github.com/mr-smithers-excellent/docker-build-push/tree/a9cdb7fcb0e57ef477954ccd7d881860a9c305fc/) · [Upstream code diff](https://github.com/mr-smithers-excellent/docker-build-push/compare/d5c61b2f16a7e023c9bc5a81335ad0030486980d...a9cdb7fcb0e57ef477954ccd7d881860a9c305fc)
+[Previous source](https://github.com/hendrikmuhs/ccache-action/tree/e91f31892a1d1b8c44424b1a94c0b7f52d337168/) · [Current source](https://github.com/hendrikmuhs/ccache-action/tree/c8eb9d11a6190c4bad1cf7dbe822b648672895ae/) · [Upstream code diff](https://github.com/hendrikmuhs/ccache-action/compare/e91f31892a1d1b8c44424b1a94c0b7f52d337168...c8eb9d11a6190c4bad1cf7dbe822b648672895ae)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | d5c61b2f16a7e023c9bc5a81335ad0030486980d | a9cdb7fcb0e57ef477954ccd7d881860a9c305fc |
-| Selected tag | v7.2 | v7.2.1 |
+| Selected SHA | e91f31892a1d1b8c44424b1a94c0b7f52d337168 | c8eb9d11a6190c4bad1cf7dbe822b648672895ae |
+| Selected tag | v1.2.26 | v1.2.27 |
+
+## JS-DevTools/npm-publish
+
+[Previous source](https://github.com/JS-DevTools/npm-publish/tree/0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f/) · [Current source](https://github.com/JS-DevTools/npm-publish/tree/adb65b3e0d15329b47ad3b279d8b5afd05ef77ad/) · [Upstream code diff](https://github.com/JS-DevTools/npm-publish/compare/0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f...adb65b3e0d15329b47ad3b279d8b5afd05ef77ad)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | 0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f | adb65b3e0d15329b47ad3b279d8b5afd05ef77ad |
+| Selected tag | v4.1.5 | v4.1.6 |
+
+## KengoTODA/actions-setup-docker-compose
+
+[Previous source](https://github.com/KengoTODA/actions-setup-docker-compose/tree/b09fb2b902df45b91982bc46858188f2a714ee5f/) · [Current source](https://github.com/KengoTODA/actions-setup-docker-compose/tree/e6598093cda6a2d7bf0e8a4b5a614d0fc64282a0/) · [Upstream code diff](https://github.com/KengoTODA/actions-setup-docker-compose/compare/b09fb2b902df45b91982bc46858188f2a714ee5f...e6598093cda6a2d7bf0e8a4b5a614d0fc64282a0)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | b09fb2b902df45b91982bc46858188f2a714ee5f | e6598093cda6a2d7bf0e8a4b5a614d0fc64282a0 |
+| Selected tag | v1.2.11 | v1.2.12 |
+
+## mikepenz/release-changelog-builder-action
+
+[Previous source](https://github.com/mikepenz/release-changelog-builder-action/tree/b0db9d18b53447ef9f940a46c8f31653c4d9f621/) · [Current source](https://github.com/mikepenz/release-changelog-builder-action/tree/fd5e5bd95bc816fdb5da704f80acfdb18895aca6/) · [Upstream code diff](https://github.com/mikepenz/release-changelog-builder-action/compare/b0db9d18b53447ef9f940a46c8f31653c4d9f621...fd5e5bd95bc816fdb5da704f80acfdb18895aca6)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Input: baseUrl | {&quot;description&quot;: &quot;Defines the base url for GitHub Enterprise authentication, uses \`https://api.github.com\` by default&quot;} | {&quot;description&quot;: &quot;Defines the base url for GitHub Enterprise authentication, uses \`https://api.github.com\` by default. For \`gitea\` set this to the web url of your instance (without \`/api/v1\`), uses \`https://gitea.com\` by default&quot;} |
+| Input: fetchNewContributors | null | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Will enable identifying the authors whose first pull request was merged in this release (does 1 additional API request per 20 PR authors). Only supported for GitHub in \`PR\` and \`HYBRID\` mode.&quot;} |
+| Input: homeUrl | null | {&quot;description&quot;: &quot;Optional web url of the instance, used for links such as \`RELEASE\_DIFF\`. By default derived from \`baseUrl\` (e.g. \`https://api.github.com\` -&gt; \`https://github.com\`, \`https://github.example.com/api/v3\` -&gt; \`https://github.example.com\`).&quot;} |
+| Outputs | \[&quot;cache&quot;, &quot;categorized\_prs&quot;, &quot;changelog&quot;, &quot;contributors&quot;, &quot;failed&quot;, &quot;fromTag&quot;, &quot;open\_prs&quot;, &quot;owner&quot;, &quot;pull\_requests&quot;, &quot;repo&quot;, &quot;toTag&quot;, &quot;uncategorized\_prs&quot;\] | \[&quot;additions&quot;, &quot;cache&quot;, &quot;categorized&quot;, &quot;categorized\_prs&quot;, &quot;changed\_files&quot;, &quot;changelog&quot;, &quot;changes&quot;, &quot;commits&quot;, &quot;contributors&quot;, &quot;deletions&quot;, &quot;failed&quot;, &quot;fromTag&quot;, &quot;ignored\_prs&quot;, &quot;new\_contributors&quot;, &quot;open\_prs&quot;, &quot;owner&quot;, &quot;pull\_requests&quot;, &quot;repo&quot;, &quot;toTag&quot;, &quot;uncategorized\_prs&quot;\] |
+| Selected SHA | b0db9d18b53447ef9f940a46c8f31653c4d9f621 | fd5e5bd95bc816fdb5da704f80acfdb18895aca6 |
+| Selected tag | v6.5.0 | v6.6.0 |
 
 ## node9-ai/node9-proxy
 
-[Previous source](https://github.com/node9-ai/node9-proxy/tree/490bedc9c2284e7c74488a7d7263697b06c8d930/) · [Current source](https://github.com/node9-ai/node9-proxy/tree/0feee6c94947b3ea3de9191c306a9d5f5a1c2085/) · [Upstream code diff](https://github.com/node9-ai/node9-proxy/compare/490bedc9c2284e7c74488a7d7263697b06c8d930...0feee6c94947b3ea3de9191c306a9d5f5a1c2085)
+[Previous source](https://github.com/node9-ai/node9-proxy/tree/0feee6c94947b3ea3de9191c306a9d5f5a1c2085/) · [Current source](https://github.com/node9-ai/node9-proxy/tree/70616a4812ba858809a444960d8872e017df3b36/) · [Upstream code diff](https://github.com/node9-ai/node9-proxy/compare/0feee6c94947b3ea3de9191c306a9d5f5a1c2085...70616a4812ba858809a444960d8872e017df3b36)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 490bedc9c2284e7c74488a7d7263697b06c8d930 | 0feee6c94947b3ea3de9191c306a9d5f5a1c2085 |
-| Selected tag | v2.81.0 | v2.81.1 |
+| Selected SHA | 0feee6c94947b3ea3de9191c306a9d5f5a1c2085 | 70616a4812ba858809a444960d8872e017df3b36 |
+| Selected tag | v2.81.1 | v2.83.0 |
 
 ## plengauer/Thoth
 
-[Previous source](https://github.com/plengauer/Thoth/tree/af82b8c3e169f06062ac75ffa55f40e221299d36/) · [Current source](https://github.com/plengauer/Thoth/tree/bd10fab7b875725ea1cd2dd3c13450fd018df19d/) · [Upstream code diff](https://github.com/plengauer/Thoth/compare/af82b8c3e169f06062ac75ffa55f40e221299d36...bd10fab7b875725ea1cd2dd3c13450fd018df19d)
+[Previous source](https://github.com/plengauer/Thoth/tree/bd10fab7b875725ea1cd2dd3c13450fd018df19d/) · [Current source](https://github.com/plengauer/Thoth/tree/c4b54d70bde4e9144ef7e08efdbe21eb4a72d5fc/) · [Upstream code diff](https://github.com/plengauer/Thoth/compare/bd10fab7b875725ea1cd2dd3c13450fd018df19d...c4b54d70bde4e9144ef7e08efdbe21eb4a72d5fc)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | af82b8c3e169f06062ac75ffa55f40e221299d36 | bd10fab7b875725ea1cd2dd3c13450fd018df19d |
-| Selected tag | v5.67.0 | v5.68.0 |
+| Selected SHA | bd10fab7b875725ea1cd2dd3c13450fd018df19d | c4b54d70bde4e9144ef7e08efdbe21eb4a72d5fc |
+| Selected tag | v5.68.0 | v5.69.0 |
 
-## raven-actions/actionlint
+## pullfrog/pullfrog
 
-[Previous source](https://github.com/raven-actions/actionlint/tree/3d39aea434753780c3b3d4a1a31c854b4dbf49d7/) · [Current source](https://github.com/raven-actions/actionlint/tree/b2c081142d48083ced1b35912160cab58b91b816/) · [Upstream code diff](https://github.com/raven-actions/actionlint/compare/3d39aea434753780c3b3d4a1a31c854b4dbf49d7...b2c081142d48083ced1b35912160cab58b91b816)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Input: tool-repo-name | null | {&quot;default&quot;: &quot;actionlint&quot;, &quot;description&quot;: &quot;The tool repository name for the actionlint tool.&quot;, &quot;required&quot;: false} |
-| Input: tool-repo-owner | null | {&quot;default&quot;: &quot;rhysd&quot;, &quot;description&quot;: &quot;The tool repository owner for the actionlint tool.&quot;, &quot;required&quot;: false} |
-| Selected SHA | 3d39aea434753780c3b3d4a1a31c854b4dbf49d7 | b2c081142d48083ced1b35912160cab58b91b816 |
-| Selected tag | v2.2.0 | v2.3.0 |
-
-## reviewdog/action-actionlint
-
-[Previous source](https://github.com/reviewdog/action-actionlint/tree/ae857e78c1b42b3d0a49637181b09d3d56d402b4/) · [Current source](https://github.com/reviewdog/action-actionlint/tree/21b0d2b49e827194ccb5d015624c00b5a84c093b/) · [Upstream code diff](https://github.com/reviewdog/action-actionlint/compare/ae857e78c1b42b3d0a49637181b09d3d56d402b4...21b0d2b49e827194ccb5d015624c00b5a84c093b)
+[Previous source](https://github.com/pullfrog/pullfrog/tree/362372298f2a831399dc2bb046775ff9f1e826d1/) · [Current source](https://github.com/pullfrog/pullfrog/tree/f06b548b3709782e60cb21d47a70bf083c82d783/) · [Upstream code diff](https://github.com/pullfrog/pullfrog/compare/362372298f2a831399dc2bb046775ff9f1e826d1...f06b548b3709782e60cb21d47a70bf083c82d783)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | ae857e78c1b42b3d0a49637181b09d3d56d402b4 | 21b0d2b49e827194ccb5d015624c00b5a84c093b |
-| Selected tag | v1.84.1 | v1.85.0 |
+| Selected SHA | 362372298f2a831399dc2bb046775ff9f1e826d1 | f06b548b3709782e60cb21d47a70bf083c82d783 |
+| Selected tag | v0.1.162 | v0.1.166 |
 
-## reviewdog/action-shellcheck
+## reviewdog/action-depup
 
-[Previous source](https://github.com/reviewdog/action-shellcheck/tree/950c9d71535c8c49e5c029c33a438ade63b9009c/) · [Current source](https://github.com/reviewdog/action-shellcheck/tree/39385a63cdff3dd57980aa2de7b02d88b9c5a2c8/) · [Upstream code diff](https://github.com/reviewdog/action-shellcheck/compare/950c9d71535c8c49e5c029c33a438ade63b9009c...39385a63cdff3dd57980aa2de7b02d88b9c5a2c8)
+[Previous source](https://github.com/reviewdog/action-depup/tree/a03fa2103b273193becba8cca43a992b9173f5dc/) · [Current source](https://github.com/reviewdog/action-depup/tree/913d79bee393e8781552525257650430a28663e6/) · [Upstream code diff](https://github.com/reviewdog/action-depup/compare/a03fa2103b273193becba8cca43a992b9173f5dc...913d79bee393e8781552525257650430a28663e6)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 950c9d71535c8c49e5c029c33a438ade63b9009c | 39385a63cdff3dd57980aa2de7b02d88b9c5a2c8 |
-| Selected tag | v1.35.1 | v1.36.0 |
+| Selected SHA | a03fa2103b273193becba8cca43a992b9173f5dc | 913d79bee393e8781552525257650430a28663e6 |
+| Selected tag | v1.6.7 | v1.6.8 |
+
+## shogo82148/actions-setup-perl
+
+[Previous source](https://github.com/shogo82148/actions-setup-perl/tree/eebc5c886de14ebbfcd2493d49a12007d2c30477/) · [Current source](https://github.com/shogo82148/actions-setup-perl/tree/5ea674d4659deeadfc66a192e90a239404c012f2/) · [Upstream code diff](https://github.com/shogo82148/actions-setup-perl/compare/eebc5c886de14ebbfcd2493d49a12007d2c30477...5ea674d4659deeadfc66a192e90a239404c012f2)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | eebc5c886de14ebbfcd2493d49a12007d2c30477 | 5ea674d4659deeadfc66a192e90a239404c012f2 |
+| Selected tag | v1.44.5 | v1.44.6 |
 
 ## taiki-e/install-action
 
-[Previous source](https://github.com/taiki-e/install-action/tree/43dc658ea8a4fa76c68a84c0acd17c34169b6e2a/) · [Current source](https://github.com/taiki-e/install-action/tree/b581dad4aab2de49d9f6c9a8dfadeeef765c8960/) · [Upstream code diff](https://github.com/taiki-e/install-action/compare/43dc658ea8a4fa76c68a84c0acd17c34169b6e2a...b581dad4aab2de49d9f6c9a8dfadeeef765c8960)
+[Previous source](https://github.com/taiki-e/install-action/tree/b581dad4aab2de49d9f6c9a8dfadeeef765c8960/) · [Current source](https://github.com/taiki-e/install-action/tree/b5eb9569a29786d1a546d194cfecdb4cb75a3814/) · [Upstream code diff](https://github.com/taiki-e/install-action/compare/b581dad4aab2de49d9f6c9a8dfadeeef765c8960...b5eb9569a29786d1a546d194cfecdb4cb75a3814)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 43dc658ea8a4fa76c68a84c0acd17c34169b6e2a | b581dad4aab2de49d9f6c9a8dfadeeef765c8960 |
-| Selected tag | v2.90.12 | v2.90.13 |
+| Selected SHA | b581dad4aab2de49d9f6c9a8dfadeeef765c8960 | b5eb9569a29786d1a546d194cfecdb4cb75a3814 |
+| Selected tag | v2.90.13 | v2.90.14 |
 
-## Teamwork/github-sync
+## taiki-e/setup-cross-toolchain-action
 
-[Previous source](https://github.com/Teamwork/github-sync/tree/f1583e6a648574e36d95b15c9d56babad3454383/) · [Current source](https://github.com/Teamwork/github-sync/tree/3d6c7fc79ec7aa2cb72b4bf97071a7e3aa5c490e/) · [Upstream code diff](https://github.com/Teamwork/github-sync/compare/f1583e6a648574e36d95b15c9d56babad3454383...3d6c7fc79ec7aa2cb72b4bf97071a7e3aa5c490e)
+[Previous source](https://github.com/taiki-e/setup-cross-toolchain-action/tree/0375eb1d01bea430aa3202965839a7092960a23b/) · [Current source](https://github.com/taiki-e/setup-cross-toolchain-action/tree/926f9eb3af2b3f41b71e29cebb5615c3114be767/) · [Upstream code diff](https://github.com/taiki-e/setup-cross-toolchain-action/compare/0375eb1d01bea430aa3202965839a7092960a23b...926f9eb3af2b3f41b71e29cebb5615c3114be767)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Runtime | docker | composite |
-| Selected SHA | f1583e6a648574e36d95b15c9d56babad3454383 | 3d6c7fc79ec7aa2cb72b4bf97071a7e3aa5c490e |
-| Selected tag | v1.6.0 | v1.7.0 |
+| Selected SHA | 0375eb1d01bea430aa3202965839a7092960a23b | 926f9eb3af2b3f41b71e29cebb5615c3114be767 |
+| Selected tag | v1.43.1 | v1.44.0 |
+
+## UiPath/coder\_eval
+
+[Previous source](https://github.com/UiPath/coder_eval/tree/4779486ec0fbb4b790a31cac3fe672c43e10c224/) · [Current source](https://github.com/UiPath/coder_eval/tree/1255c46eec3b41f038fd82a8efc21cec9b8d67fc/) · [Upstream code diff](https://github.com/UiPath/coder_eval/compare/4779486ec0fbb4b790a31cac3fe672c43e10c224...1255c46eec3b41f038fd82a8efc21cec9b8d67fc)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Input: version | {&quot;default&quot;: &quot;0.12.18&quot;, &quot;description&quot;: &quot;coder-eval version to install from PyPI, or \\&quot;local\\&quot; to install from the action checkout&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;0.12.19&quot;, &quot;description&quot;: &quot;coder-eval version to install from PyPI, or \\&quot;local\\&quot; to install from the action checkout&quot;, &quot;required&quot;: false} |
+| Selected SHA | 4779486ec0fbb4b790a31cac3fe672c43e10c224 | 1255c46eec3b41f038fd82a8efc21cec9b8d67fc |
+| Selected tag | v0.12.18 | v0.12.19 |
