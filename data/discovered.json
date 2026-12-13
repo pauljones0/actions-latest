@@ -2015,6 +2015,38 @@
     "reviewed_at": null
   },
   {
+    "action": "necoz-oss/changelog-bot",
+    "description": "Auto-update CHANGELOG.md from git history and release notes, optionally using an LLM. Creates a PR with the changes.",
+    "category": "Discovered",
+    "tags": [
+      "ai",
+      "anthropic-api",
+      "automation",
+      "changelog",
+      "ci",
+      "ci-cd",
+      "cli",
+      "developer-tools",
+      "devops",
+      "nodejs",
+      "openai-api",
+      "release",
+      "release-notes",
+      "typescript"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/necoz-oss/changelog-bot/tree/066c6d668d562ac448e09e470f8eb1af06f513d2",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "node9-ai/node9-proxy",
     "description": "Scan a repo for agent-security risks (injectable CI workflows, unsafe agent configs, MCP) and comment on the PR.",
     "category": "Discovered",

@@ -1,230 +1,148 @@
 # Latest catalog changes
 
-24 actions have meaningful changes. Observation timestamps and popularity fluctuations are omitted.
-
-## Aletheore/Aletheore
-
-[Previous source](https://github.com/Aletheore/Aletheore/tree/8e8dabe2981bd141c38fb842f48936bfe8a824f1/) · [Current source](https://github.com/Aletheore/Aletheore/tree/f8f075a590f881f3b0767b1ecda628287a531c4a/) · [Upstream code diff](https://github.com/Aletheore/Aletheore/compare/8e8dabe2981bd141c38fb842f48936bfe8a824f1...f8f075a590f881f3b0767b1ecda628287a531c4a)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 8e8dabe2981bd141c38fb842f48936bfe8a824f1 | f8f075a590f881f3b0767b1ecda628287a531c4a |
-| Selected tag | v0.14.1 | v0.15.0 |
+12 actions have meaningful changes. Observation timestamps and popularity fluctuations are omitted.
 
 ## anthropics/claude-code-action
 
-[Previous source](https://github.com/anthropics/claude-code-action/tree/8691f69327002595490e21392d8cf8d0308763df/) · [Current source](https://github.com/anthropics/claude-code-action/tree/55f40d5a5f8e26ab89392273c9ba4aa91db07a19/) · [Upstream code diff](https://github.com/anthropics/claude-code-action/compare/8691f69327002595490e21392d8cf8d0308763df...55f40d5a5f8e26ab89392273c9ba4aa91db07a19)
+[Previous source](https://github.com/anthropics/claude-code-action/tree/55f40d5a5f8e26ab89392273c9ba4aa91db07a19/) · [Current source](https://github.com/anthropics/claude-code-action/tree/d305b0f28abc435c6c13fb5a49abec683fbfc74f/) · [Upstream code diff](https://github.com/anthropics/claude-code-action/compare/55f40d5a5f8e26ab89392273c9ba4aa91db07a19...d305b0f28abc435c6c13fb5a49abec683fbfc74f)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 8691f69327002595490e21392d8cf8d0308763df | 55f40d5a5f8e26ab89392273c9ba4aa91db07a19 |
-| Selected tag | v1.0.294 | v1.0.295 |
+| Selected SHA | 55f40d5a5f8e26ab89392273c9ba4aa91db07a19 | d305b0f28abc435c6c13fb5a49abec683fbfc74f |
+| Selected tag | v1.0.295 | v1.0.296 |
 
-## asklokesh/loki-mode
+## anzy-renlab-ai/pronounce
 
-[Previous source](https://github.com/asklokesh/loki-mode/tree/eea8680eca72a26783aba35e167554fdd5a62c54/) · [Current source](https://github.com/asklokesh/loki-mode/tree/d4de2714fc98a1d599cb7882c1a11fdf62a1db99/) · [Upstream code diff](https://github.com/asklokesh/loki-mode/compare/eea8680eca72a26783aba35e167554fdd5a62c54...d4de2714fc98a1d599cb7882c1a11fdf62a1db99)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Scan error | No action.yml or action.yaml at asklokesh/loki-mode@eea8680eca72a26783aba35e167554fdd5a62c54 | No action.yml or action.yaml at asklokesh/loki-mode@d4de2714fc98a1d599cb7882c1a11fdf62a1db99 |
-| Selected SHA | eea8680eca72a26783aba35e167554fdd5a62c54 | d4de2714fc98a1d599cb7882c1a11fdf62a1db99 |
-| Selected tag | v11.199.0 | v11.200.0 |
-
-## awalsh128/cache-apt-pkgs-action
-
-[Previous source](https://github.com/awalsh128/cache-apt-pkgs-action/tree/54581a8d1a80cd2e5c3a14980b06d1d12531a9a0/) · [Current source](https://github.com/awalsh128/cache-apt-pkgs-action/tree/e229f87d784465340debff6031d8a0debd72b2ee/) · [Upstream code diff](https://github.com/awalsh128/cache-apt-pkgs-action/compare/54581a8d1a80cd2e5c3a14980b06d1d12531a9a0...e229f87d784465340debff6031d8a0debd72b2ee)
+[Previous source](https://github.com/anzy-renlab-ai/pronounce/tree/ff12ef4dc1dcb15bb19e192f080e6a76050824b0/) · [Current source](https://github.com/anzy-renlab-ai/pronounce/tree/11824725dc1b028e238b8f2e9c34c77d9c68b67d/) · [Upstream code diff](https://github.com/anzy-renlab-ai/pronounce/compare/ff12ef4dc1dcb15bb19e192f080e6a76050824b0...11824725dc1b028e238b8f2e9c34c77d9c68b67d)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Input: debug | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Enable debugging when there are issues with action. Also uploads the action logs and manifests as a workflow artifact, which is otherwise done only when the action fails. Minor performance penalty.&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Enable debugging when there are issues with action. Shows package queries and their output in the job log, and uploads the action logs and manifests as a workflow artifact, which is otherwise done only when the action fails. Minor performance penalty.&quot;, &quot;required&quot;: false} |
-| Selected SHA | 54581a8d1a80cd2e5c3a14980b06d1d12531a9a0 | e229f87d784465340debff6031d8a0debd72b2ee |
-| Selected tag | v2.0.1 | v2.0.3 |
+| Selected SHA | ff12ef4dc1dcb15bb19e192f080e6a76050824b0 | 11824725dc1b028e238b8f2e9c34c77d9c68b67d |
+| Selected tag | v2.48.0 | v2.49.0 |
 
-## Borales/actions-yarn
+## crazy-max/ghaction-github-labeler
 
-[Previous source](https://github.com/Borales/actions-yarn/tree/3766bb1335b98fb13c60eaf358fe20811b730a88/) · [Current source](https://github.com/Borales/actions-yarn/tree/4766b9233ed7c83dde7b757978326f561ff7ec3c/) · [Upstream code diff](https://github.com/Borales/actions-yarn/compare/3766bb1335b98fb13c60eaf358fe20811b730a88...4766b9233ed7c83dde7b757978326f561ff7ec3c)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Runtime | node20 | node24 |
-| Selected SHA | 3766bb1335b98fb13c60eaf358fe20811b730a88 | 4766b9233ed7c83dde7b757978326f561ff7ec3c |
-| Selected tag | v5.0.0 | v6.0.0 |
-
-## brunnojob/ForgeLabs
-
-[Previous source](https://github.com/brunnojob/ForgeLabs/tree/a93d1286d060974a0d9dd50bb2a400c8971adca9/) · [Current source](https://github.com/brunnojob/ForgeLabs/tree/c039431a200d0d226bf72e40a75507ba5a59ac15/) · [Upstream code diff](https://github.com/brunnojob/ForgeLabs/compare/a93d1286d060974a0d9dd50bb2a400c8971adca9...c039431a200d0d226bf72e40a75507ba5a59ac15)
+[Previous source](https://github.com/crazy-max/ghaction-github-labeler) · [Current source](https://github.com/crazy-max/ghaction-github-labeler/tree/092cfbf23c7572d3b5d55be3d667ede3df412e52/)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Description | Turn GitHub Actions check annotations into a ForgeLab review case without downloading logs. | Turn GitHub Actions check annotations into a ForgeLabs review case without downloading logs. |
-| Outputs | \[&quot;case-path&quot;, &quot;evidence-count&quot;\] | \[&quot;case-path&quot;, &quot;evidence-count&quot;, &quot;report-markdown-path&quot;\] |
-| Selected SHA | a93d1286d060974a0d9dd50bb2a400c8971adca9 | c039431a200d0d226bf72e40a75507ba5a59ac15 |
-| Selected tag | v1.0.0 | v1.2.0 |
+| Input: defaults | null | {&quot;description&quot;: &quot;Label defaults to inherit: path in the owner&#x27;s .github repository, or owner/repo:path in another repository.&quot;, &quot;required&quot;: false} |
+| Input: dry-run | null | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;If enabled, changes will not be applied&quot;, &quot;required&quot;: false} |
+| Input: exclude | null | {&quot;description&quot;: &quot;Newline-delimited list of labels pattern(s)/matcher to exclude&quot;, &quot;required&quot;: false} |
+| Input: files | null | {&quot;description&quot;: &quot;Repository paths to label definition files, one per line&quot;, &quot;required&quot;: false} |
+| Input: github-token | null | {&quot;default&quot;: &quot;${{ github.token }}&quot;, &quot;description&quot;: &quot;GitHub Token as provided by secrets&quot;, &quot;required&quot;: true} |
+| Input: skip-delete | null | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;If enabled, labels will not be deleted if not found in YAML file&quot;, &quot;required&quot;: false} |
+| Observed stability | null | observed |
+| Outputs | null | \[\] |
+| Runtime | null | node24 |
+| Security | unknown | clean |
+| Selected SHA | null | 092cfbf23c7572d3b5d55be3d667ede3df412e52 |
+| Selected tag | null | v7.0.0 |
 
-## chromaui/action
+## dorny/test-reporter
 
-[Previous source](https://github.com/chromaui/action/tree/2f0d984e54aea2fabf88b41e3e0da424af44ede6/) · [Current source](https://github.com/chromaui/action/tree/2bf39c5491a49e013e1be4f110a28999b2057601/) · [Upstream code diff](https://github.com/chromaui/action/compare/2f0d984e54aea2fabf88b41e3e0da424af44ede6...2bf39c5491a49e013e1be4f110a28999b2057601)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 2f0d984e54aea2fabf88b41e3e0da424af44ede6 | 2bf39c5491a49e013e1be4f110a28999b2057601 |
-| Selected tag | v18.16.0 | v18.17.0 |
-
-## ctrf-io/github-test-reporter
-
-[Previous source](https://github.com/ctrf-io/github-test-reporter/tree/c2e2997afb89a9a515d83121ce7499e272630446/) · [Current source](https://github.com/ctrf-io/github-test-reporter/tree/15e755e3b91ecb55ad8f58428be50691d30d4c41/) · [Upstream code diff](https://github.com/ctrf-io/github-test-reporter/compare/c2e2997afb89a9a515d83121ce7499e272630446...15e755e3b91ecb55ad8f58428be50691d30d4c41)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | c2e2997afb89a9a515d83121ce7499e272630446 | 15e755e3b91ecb55ad8f58428be50691d30d4c41 |
-| Selected tag | v1.4.0 | v1.5.0 |
-
-## DeterminateSystems/determinate-nix-action
-
-[Previous source](https://github.com/DeterminateSystems/determinate-nix-action/tree/dc616ff0f765e3d16f5719801515cdfbddd37cd2/) · [Current source](https://github.com/DeterminateSystems/determinate-nix-action/tree/d807decd753207f0fad037e6bef17ded35c92b04/) · [Upstream code diff](https://github.com/DeterminateSystems/determinate-nix-action/compare/dc616ff0f765e3d16f5719801515cdfbddd37cd2...d807decd753207f0fad037e6bef17ded35c92b04)
+[Previous source](https://github.com/dorny/test-reporter/tree/d1b5dff021aa968b288b02285a8bf47471c5928a/) · [Current source](https://github.com/dorny/test-reporter/tree/cfe4f467e06cc05e761e95598cef167f4cdde525/) · [Upstream code diff](https://github.com/dorny/test-reporter/compare/d1b5dff021aa968b288b02285a8bf47471c5928a...cfe4f467e06cc05e761e95598cef167f4cdde525)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Input: source-tag | {&quot;default&quot;: &quot;v3.24.4&quot;, &quot;description&quot;: &quot;The tag of \`nix-installer\` to use (conflicts with \`source-revision\`, \`source-branch\`, \`source-pr\`)&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;v3.24.5&quot;, &quot;description&quot;: &quot;The tag of \`nix-installer\` to use (conflicts with \`source-revision\`, \`source-branch\`, \`source-pr\`)&quot;, &quot;required&quot;: false} |
-| Selected SHA | dc616ff0f765e3d16f5719801515cdfbddd37cd2 | d807decd753207f0fad037e6bef17ded35c92b04 |
-| Selected tag | v3.24.4 | v3.24.5 |
-
-## duriantaco/skylos
-
-[Previous source](https://github.com/duriantaco/skylos/tree/754355dec981b0b6520753dbf6842fb258814242/) · [Current source](https://github.com/duriantaco/skylos/tree/43fbf829955a2daa62a8aa2ed3e28ee747c5ea36/) · [Upstream code diff](https://github.com/duriantaco/skylos/compare/754355dec981b0b6520753dbf6842fb258814242...43fbf829955a2daa62a8aa2ed3e28ee747c5ea36)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 754355dec981b0b6520753dbf6842fb258814242 | 43fbf829955a2daa62a8aa2ed3e28ee747c5ea36 |
-| Selected tag | v5.9.0 | v5.10.1 |
-
-## garnet-org/action
-
-[Previous source](https://github.com/garnet-org/action/tree/24833a47c19aad605bb10bcd9b8cad8f318ca187/) · [Current source](https://github.com/garnet-org/action/tree/800806fc092862eab406a1e7fab048a3608cfbef/) · [Upstream code diff](https://github.com/garnet-org/action/compare/24833a47c19aad605bb10bcd9b8cad8f318ca187...800806fc092862eab406a1e7fab048a3608cfbef)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 24833a47c19aad605bb10bcd9b8cad8f318ca187 | 800806fc092862eab406a1e7fab048a3608cfbef |
-| Selected tag | v2.6.0 | v2.6.1 |
+| Selected SHA | d1b5dff021aa968b288b02285a8bf47471c5928a | cfe4f467e06cc05e761e95598cef167f4cdde525 |
+| Selected tag | v3.2.0 | v3.3.1 |
 
 ## githubnext/projections
 
-[Previous source](https://github.com/githubnext/projections/tree/cfaf25b5e3c2345d8761549a055ac2439068cf8d/) · [Current source](https://github.com/githubnext/projections/tree/8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1/) · [Upstream code diff](https://github.com/githubnext/projections/compare/cfaf25b5e3c2345d8761549a055ac2439068cf8d...8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1)
+[Previous source](https://github.com/githubnext/projections/tree/8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1/) · [Current source](https://github.com/githubnext/projections/tree/6298aadc10597cc8fa3963b38d010147e4ef7fbf/) · [Upstream code diff](https://github.com/githubnext/projections/compare/8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1...6298aadc10597cc8fa3963b38d010147e4ef7fbf)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | cfaf25b5e3c2345d8761549a055ac2439068cf8d | 8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1 |
-| Selected tag | v0.3.2 | v0.3.3 |
+| Description | Extract or compare the repository&#x27;s projections in CI, report each one&#x27;s changes in the job summary and upload them as an artifact | Project the commit the job checked out (or, opted in, compare a pull request with its merge base) in CI, report each projection in the job summary and upload them as an artifact |
+| Input: browser-no-sandbox | null | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Draw snapshots with the browser&#x27;s sandbox off, for a job that runs as root (in a container, say), where Chrome won&#x27;t start with it. Custom renderers from the repository then run without the browser&#x27;s process isolation, so turn it on only where the job itself is isolated. &#x27;true&#x27; turns it off; anything else keeps it.&quot;} |
+| Input: comment | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Also post the summary as one pull request comment, updated on each run (needs pull-requests write)&quot;} | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Also post the summary as one pull request comment, updated on each run (needs pull-requests write). It reports the comparison with compare, else the checked-out merge commit&#x27;s projections.&quot;} |
+| Input: compare | null | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;On pull requests, compare the merge base with the head (projections compare &lt;merge-base&gt;..&lt;head&gt; --definition base) instead of projecting only the commit the job checked out. Runs Git to find the merge base, so the checkout needs full history (actions/checkout with fetch-depth 0); snapshots then render both sides. Pushes always project the pushed commit.&quot;} |
+| Input: reuse-base-artifact | {&quot;default&quot;: &quot;true&quot;, &quot;description&quot;: &quot;On pull requests, reuse the merge base&#x27;s own projections artifact (from the newest successful run of this workflow file for that commit, for a push or a pull request from this repository, never a fork&#x27;s) instead of extracting the base again. The CLI verifies every reused extraction; without one, the base is extracted here, in a workspace prepared by the repository&#x27;s environment file when trust is true.&quot;} | {&quot;default&quot;: &quot;true&quot;, &quot;description&quot;: &quot;With compare, reuse the merge base&#x27;s own projections artifact (from the newest successful run of this workflow file for that commit, for a push or a pull request from this repository, never a fork&#x27;s) instead of extracting the base again. The CLI verifies every reused extraction; without one, the base is extracted here, in a workspace prepared by the repository&#x27;s environment file when trust is true.&quot;} |
+| Input: snapshots | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Projection IDs (separated by commas, spaces or newlines) to render as PNG snapshots, light and dark, with the real renderer in the runner&#x27;s installed Chrome, Chromium or Edge (GitHub-hosted runners have Chrome). On pull requests both the merge base and the head are rendered. The images are uploaded as the &lt;artifact-name&gt;-snapshots artifact. Empty renders none.&quot;} | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Projection IDs (separated by commas, spaces or newlines) to render as PNG snapshots, light and dark, with the real renderer in the runner&#x27;s installed Chrome, Chromium or Edge (GitHub-hosted runners have Chrome). The projected commit is rendered; only with compare are a pull request&#x27;s merge base and head both rendered. The images are uploaded as the &lt;artifact-name&gt;-snapshots artifact. Empty renders none.&quot;} |
+| Input: snapshots-branch | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;On pull requests from this repository, commit the before and after snapshots to this dedicated branch (created without history when missing) under pull/&lt;number&gt;/, so the comment can show them. Needs contents: write. Empty, or a pull request from a fork, links the snapshots artifact instead.&quot;} | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;On pull requests from this repository, commit the snapshots (with compare, before and after) to this dedicated branch (created without history when missing) under pull/&lt;number&gt;/, so the comment can show them. Needs contents: write. Empty, or a pull request from a fork, links the snapshots artifact instead.&quot;} |
+| Input: working-directory | {&quot;default&quot;: &quot;.&quot;, &quot;description&quot;: &quot;The checkout to examine; it needs full history (actions/checkout with fetch-depth 0)&quot;} | {&quot;default&quot;: &quot;.&quot;, &quot;description&quot;: &quot;The checkout to examine&quot;} |
+| Selected SHA | 8c5f2e59b408f8eda223e6168a1bd82eeb5dc5a1 | 6298aadc10597cc8fa3963b38d010147e4ef7fbf |
+| Selected tag | v0.3.3 | v0.3.4 |
 
-## hendrikmuhs/ccache-action
+## localixai/localix-cli
 
-[Previous source](https://github.com/hendrikmuhs/ccache-action/tree/e91f31892a1d1b8c44424b1a94c0b7f52d337168/) · [Current source](https://github.com/hendrikmuhs/ccache-action/tree/c8eb9d11a6190c4bad1cf7dbe822b648672895ae/) · [Upstream code diff](https://github.com/hendrikmuhs/ccache-action/compare/e91f31892a1d1b8c44424b1a94c0b7f52d337168...c8eb9d11a6190c4bad1cf7dbe822b648672895ae)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | e91f31892a1d1b8c44424b1a94c0b7f52d337168 | c8eb9d11a6190c4bad1cf7dbe822b648672895ae |
-| Selected tag | v1.2.26 | v1.2.27 |
-
-## JS-DevTools/npm-publish
-
-[Previous source](https://github.com/JS-DevTools/npm-publish/tree/0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f/) · [Current source](https://github.com/JS-DevTools/npm-publish/tree/adb65b3e0d15329b47ad3b279d8b5afd05ef77ad/) · [Upstream code diff](https://github.com/JS-DevTools/npm-publish/compare/0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f...adb65b3e0d15329b47ad3b279d8b5afd05ef77ad)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f | adb65b3e0d15329b47ad3b279d8b5afd05ef77ad |
-| Selected tag | v4.1.5 | v4.1.6 |
-
-## KengoTODA/actions-setup-docker-compose
-
-[Previous source](https://github.com/KengoTODA/actions-setup-docker-compose/tree/b09fb2b902df45b91982bc46858188f2a714ee5f/) · [Current source](https://github.com/KengoTODA/actions-setup-docker-compose/tree/e6598093cda6a2d7bf0e8a4b5a614d0fc64282a0/) · [Upstream code diff](https://github.com/KengoTODA/actions-setup-docker-compose/compare/b09fb2b902df45b91982bc46858188f2a714ee5f...e6598093cda6a2d7bf0e8a4b5a614d0fc64282a0)
+[Previous source](https://github.com/localixai/localix-cli) · [Current source](https://github.com/localixai/localix-cli/tree/2c69c04b0d4a3afe3340d6b6551033157038dac7/)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | b09fb2b902df45b91982bc46858188f2a714ee5f | e6598093cda6a2d7bf0e8a4b5a614d0fc64282a0 |
-| Selected tag | v1.2.11 | v1.2.12 |
+| Input: allow | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Rules for what runs as it is, without asking, one per line, e.g. bash(gh pr view \*). An allowed command runs outside the sandbox, with the network (in plan mode, still in its sandbox).&quot;, &quot;required&quot;: false} |
+| Input: args | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;More llx exec arguments (--no-advice), split on blanks and lines; quotes are not read, so a rule goes in allow or deny. They come from the workflow, so they are trusted.&quot;, &quot;required&quot;: false} |
+| Input: budget | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Dollars the task may spend (more than 0, e.g. 0.50): the cost each turn reports, else the catalog&#x27;s price for its tokens (a ChatGPT sign-in&#x27;s at its API price). None by default.&quot;, &quot;required&quot;: false} |
+| Input: deny | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Rules that refuse, one per line, e.g. bash(git push \*). A deny wins in every mode.&quot;, &quot;required&quot;: false} |
+| Input: install-only | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;true installs llx, puts it on PATH and runs nothing, for steps that run llx themselves (llx decide). No prompt is needed and the outputs stay empty.&quot;, &quot;required&quot;: false} |
+| Input: instructions-from | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;A git revision whose AGENTS.md, AGENTS.override.md and CLAUDE.md (and what they import) the agent reads instead of the checkout&#x27;s, or base for a pull request&#x27;s base. For a pull request whose author you do not trust. Default: the checkout&#x27;s.&quot;, &quot;required&quot;: false} |
+| Input: max-turns | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Model turns for the task (1 to 10000). None by default; the timeout bounds the task.&quot;, &quot;required&quot;: false} |
+| Input: mode | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;A mode by name (default, plan, bypass, or one from settings.json).&quot;, &quot;required&quot;: false} |
+| Input: model | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;The agent&#x27;s model id. Sets LLX\_MODEL.&quot;, &quot;required&quot;: false} |
+| Input: privileges | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;drop: llx and every command it runs lose sudo and the runner&#x27;s groups (docker&#x27;s among them), so none can read the provider&#x27;s key; Linux only, needs passwordless sudo and setpriv. keep: they run as the step does. Default: drop where it can (a hosted Linux runner), else keep.&quot;, &quot;required&quot;: false} |
+| Input: prompt | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;The task. $NAME and ${NAME} become the value of the environment variable of that name when it is set (the step&#x27;s env:), and nothing else is expanded: no commands, no other syntax.&quot;, &quot;required&quot;: false} |
+| Input: prompt-file | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;A file whose text comes first, read as it is, then prompt. Relative to working-directory. On a pull request the checkout is the author&#x27;s: keep this file on the base branch or write it inline.&quot;, &quot;required&quot;: false} |
+| Input: provider | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;The model catalog&#x27;s provider id. Sets LLX\_PROVIDER.&quot;, &quot;required&quot;: false} |
+| Input: reasoning | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;How much the model reasons: auto (the decision model&#x27;s pick, the default), or off to ultra, as far as the model takes it. Sets LLX\_REASONING.&quot;, &quot;required&quot;: false} |
+| Input: schema | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;A JSON Schema, inline or @path. The answer is then data matching it.&quot;, &quot;required&quot;: false} |
+| Input: timeout | null | {&quot;default&quot;: &quot;900&quot;, &quot;description&quot;: &quot;Seconds the task may take (1 to 86400). A run always has a deadline.&quot;, &quot;required&quot;: false} |
+| Input: version | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;The llx release to install. Default: the one this action&#x27;s tag is (the version in its Cargo.toml). system uses the llx already on PATH.&quot;, &quot;required&quot;: false} |
+| Input: working-directory | null | {&quot;default&quot;: &quot;&quot;, &quot;description&quot;: &quot;Where the agent works. Default is the workspace.&quot;, &quot;required&quot;: false} |
+| Observed stability | null | observed |
+| Outputs | null | \[&quot;cost-usd&quot;, &quot;events-file&quot;, &quot;exit-code&quot;, &quot;result&quot;, &quot;result-file&quot;, &quot;status&quot;, &quot;turns&quot;\] |
+| Runtime | null | composite |
+| Security | unknown | clean |
+| Selected SHA | null | 2c69c04b0d4a3afe3340d6b6551033157038dac7 |
+| Selected tag | null | v0.9.0 |
 
-## mikepenz/release-changelog-builder-action
+## Added: necoz-oss/changelog-bot
 
-[Previous source](https://github.com/mikepenz/release-changelog-builder-action/tree/b0db9d18b53447ef9f940a46c8f31653c4d9f621/) · [Current source](https://github.com/mikepenz/release-changelog-builder-action/tree/fd5e5bd95bc816fdb5da704f80acfdb18895aca6/) · [Upstream code diff](https://github.com/mikepenz/release-changelog-builder-action/compare/b0db9d18b53447ef9f940a46c8f31653c4d9f621...fd5e5bd95bc816fdb5da704f80acfdb18895aca6)
+[Source](https://github.com/necoz-oss/changelog-bot) — Auto-update CHANGELOG.md from git history and release notes, optionally using an LLM. Creates a PR with the changes.
 
-| Changed | Before | After |
-| --- | --- | --- |
-| Input: baseUrl | {&quot;description&quot;: &quot;Defines the base url for GitHub Enterprise authentication, uses \`https://api.github.com\` by default&quot;} | {&quot;description&quot;: &quot;Defines the base url for GitHub Enterprise authentication, uses \`https://api.github.com\` by default. For \`gitea\` set this to the web url of your instance (without \`/api/v1\`), uses \`https://gitea.com\` by default&quot;} |
-| Input: fetchNewContributors | null | {&quot;default&quot;: &quot;false&quot;, &quot;description&quot;: &quot;Will enable identifying the authors whose first pull request was merged in this release (does 1 additional API request per 20 PR authors). Only supported for GitHub in \`PR\` and \`HYBRID\` mode.&quot;} |
-| Input: homeUrl | null | {&quot;description&quot;: &quot;Optional web url of the instance, used for links such as \`RELEASE\_DIFF\`. By default derived from \`baseUrl\` (e.g. \`https://api.github.com\` -&gt; \`https://github.com\`, \`https://github.example.com/api/v3\` -&gt; \`https://github.example.com\`).&quot;} |
-| Outputs | \[&quot;cache&quot;, &quot;categorized\_prs&quot;, &quot;changelog&quot;, &quot;contributors&quot;, &quot;failed&quot;, &quot;fromTag&quot;, &quot;open\_prs&quot;, &quot;owner&quot;, &quot;pull\_requests&quot;, &quot;repo&quot;, &quot;toTag&quot;, &quot;uncategorized\_prs&quot;\] | \[&quot;additions&quot;, &quot;cache&quot;, &quot;categorized&quot;, &quot;categorized\_prs&quot;, &quot;changed\_files&quot;, &quot;changelog&quot;, &quot;changes&quot;, &quot;commits&quot;, &quot;contributors&quot;, &quot;deletions&quot;, &quot;failed&quot;, &quot;fromTag&quot;, &quot;ignored\_prs&quot;, &quot;new\_contributors&quot;, &quot;open\_prs&quot;, &quot;owner&quot;, &quot;pull\_requests&quot;, &quot;repo&quot;, &quot;toTag&quot;, &quot;uncategorized\_prs&quot;\] |
-| Selected SHA | b0db9d18b53447ef9f940a46c8f31653c4d9f621 | fd5e5bd95bc816fdb5da704f80acfdb18895aca6 |
-| Selected tag | v6.5.0 | v6.6.0 |
+New entries still require observed stability and fresh scan evidence before usage.
 
 ## node9-ai/node9-proxy
 
-[Previous source](https://github.com/node9-ai/node9-proxy/tree/0feee6c94947b3ea3de9191c306a9d5f5a1c2085/) · [Current source](https://github.com/node9-ai/node9-proxy/tree/70616a4812ba858809a444960d8872e017df3b36/) · [Upstream code diff](https://github.com/node9-ai/node9-proxy/compare/0feee6c94947b3ea3de9191c306a9d5f5a1c2085...70616a4812ba858809a444960d8872e017df3b36)
+[Previous source](https://github.com/node9-ai/node9-proxy/tree/70616a4812ba858809a444960d8872e017df3b36/) · [Current source](https://github.com/node9-ai/node9-proxy/tree/2c632f10594d25f0fde637fb52b09ee2b9390e70/) · [Upstream code diff](https://github.com/node9-ai/node9-proxy/compare/70616a4812ba858809a444960d8872e017df3b36...2c632f10594d25f0fde637fb52b09ee2b9390e70)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 0feee6c94947b3ea3de9191c306a9d5f5a1c2085 | 70616a4812ba858809a444960d8872e017df3b36 |
-| Selected tag | v2.81.1 | v2.83.0 |
-
-## plengauer/Thoth
-
-[Previous source](https://github.com/plengauer/Thoth/tree/bd10fab7b875725ea1cd2dd3c13450fd018df19d/) · [Current source](https://github.com/plengauer/Thoth/tree/c4b54d70bde4e9144ef7e08efdbe21eb4a72d5fc/) · [Upstream code diff](https://github.com/plengauer/Thoth/compare/bd10fab7b875725ea1cd2dd3c13450fd018df19d...c4b54d70bde4e9144ef7e08efdbe21eb4a72d5fc)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | bd10fab7b875725ea1cd2dd3c13450fd018df19d | c4b54d70bde4e9144ef7e08efdbe21eb4a72d5fc |
-| Selected tag | v5.68.0 | v5.69.0 |
+| Selected SHA | 70616a4812ba858809a444960d8872e017df3b36 | 2c632f10594d25f0fde637fb52b09ee2b9390e70 |
+| Selected tag | v2.83.0 | v2.84.0 |
 
 ## pullfrog/pullfrog
 
-[Previous source](https://github.com/pullfrog/pullfrog/tree/362372298f2a831399dc2bb046775ff9f1e826d1/) · [Current source](https://github.com/pullfrog/pullfrog/tree/f06b548b3709782e60cb21d47a70bf083c82d783/) · [Upstream code diff](https://github.com/pullfrog/pullfrog/compare/362372298f2a831399dc2bb046775ff9f1e826d1...f06b548b3709782e60cb21d47a70bf083c82d783)
+[Previous source](https://github.com/pullfrog/pullfrog/tree/f06b548b3709782e60cb21d47a70bf083c82d783/) · [Current source](https://github.com/pullfrog/pullfrog/tree/4c869d474c6dbee54234b6d311124eedcec9729b/) · [Upstream code diff](https://github.com/pullfrog/pullfrog/compare/f06b548b3709782e60cb21d47a70bf083c82d783...4c869d474c6dbee54234b6d311124eedcec9729b)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | 362372298f2a831399dc2bb046775ff9f1e826d1 | f06b548b3709782e60cb21d47a70bf083c82d783 |
-| Selected tag | v0.1.162 | v0.1.166 |
+| Selected SHA | f06b548b3709782e60cb21d47a70bf083c82d783 | 4c869d474c6dbee54234b6d311124eedcec9729b |
+| Selected tag | v0.1.166 | v0.1.167 |
 
-## reviewdog/action-depup
+## rjstone/discord-webhook-notify
 
-[Previous source](https://github.com/reviewdog/action-depup/tree/a03fa2103b273193becba8cca43a992b9173f5dc/) · [Current source](https://github.com/reviewdog/action-depup/tree/913d79bee393e8781552525257650430a28663e6/) · [Upstream code diff](https://github.com/reviewdog/action-depup/compare/a03fa2103b273193becba8cca43a992b9173f5dc...913d79bee393e8781552525257650430a28663e6)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | a03fa2103b273193becba8cca43a992b9173f5dc | 913d79bee393e8781552525257650430a28663e6 |
-| Selected tag | v1.6.7 | v1.6.8 |
-
-## shogo82148/actions-setup-perl
-
-[Previous source](https://github.com/shogo82148/actions-setup-perl/tree/eebc5c886de14ebbfcd2493d49a12007d2c30477/) · [Current source](https://github.com/shogo82148/actions-setup-perl/tree/5ea674d4659deeadfc66a192e90a239404c012f2/) · [Upstream code diff](https://github.com/shogo82148/actions-setup-perl/compare/eebc5c886de14ebbfcd2493d49a12007d2c30477...5ea674d4659deeadfc66a192e90a239404c012f2)
+[Previous source](https://github.com/rjstone/discord-webhook-notify/tree/132f73d6641aefdf9e0a1612c8a0ff237b9590d2/) · [Current source](https://github.com/rjstone/discord-webhook-notify/tree/f158e0b66f8a590c00711fa246fbcc9b32775680/) · [Upstream code diff](https://github.com/rjstone/discord-webhook-notify/compare/132f73d6641aefdf9e0a1612c8a0ff237b9590d2...f158e0b66f8a590c00711fa246fbcc9b32775680)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | eebc5c886de14ebbfcd2493d49a12007d2c30477 | 5ea674d4659deeadfc66a192e90a239404c012f2 |
-| Selected tag | v1.44.5 | v1.44.6 |
+| Selected SHA | 132f73d6641aefdf9e0a1612c8a0ff237b9590d2 | f158e0b66f8a590c00711fa246fbcc9b32775680 |
+| Selected tag | v2.3.1 | v2.3.2 |
+
+## shogo82148/actions-setup-redis
+
+[Previous source](https://github.com/shogo82148/actions-setup-redis/tree/150906fab87a5a47389690ecfe185c93119ae5dc/) · [Current source](https://github.com/shogo82148/actions-setup-redis/tree/cc4735da33e654601231009b94d3c8ea0a42bf24/) · [Upstream code diff](https://github.com/shogo82148/actions-setup-redis/compare/150906fab87a5a47389690ecfe185c93119ae5dc...cc4735da33e654601231009b94d3c8ea0a42bf24)
+
+| Changed | Before | After |
+| --- | --- | --- |
+| Selected SHA | 150906fab87a5a47389690ecfe185c93119ae5dc | cc4735da33e654601231009b94d3c8ea0a42bf24 |
+| Selected tag | v1.63.0 | v1.64.0 |
 
 ## taiki-e/install-action
 
-[Previous source](https://github.com/taiki-e/install-action/tree/b581dad4aab2de49d9f6c9a8dfadeeef765c8960/) · [Current source](https://github.com/taiki-e/install-action/tree/b5eb9569a29786d1a546d194cfecdb4cb75a3814/) · [Upstream code diff](https://github.com/taiki-e/install-action/compare/b581dad4aab2de49d9f6c9a8dfadeeef765c8960...b5eb9569a29786d1a546d194cfecdb4cb75a3814)
+[Previous source](https://github.com/taiki-e/install-action/tree/b5eb9569a29786d1a546d194cfecdb4cb75a3814/) · [Current source](https://github.com/taiki-e/install-action/tree/b4a0145386adfac90a0e85917a881f5755a52721/) · [Upstream code diff](https://github.com/taiki-e/install-action/compare/b5eb9569a29786d1a546d194cfecdb4cb75a3814...b4a0145386adfac90a0e85917a881f5755a52721)
 
 | Changed | Before | After |
 | --- | --- | --- |
-| Selected SHA | b581dad4aab2de49d9f6c9a8dfadeeef765c8960 | b5eb9569a29786d1a546d194cfecdb4cb75a3814 |
-| Selected tag | v2.90.13 | v2.90.14 |
-
-## taiki-e/setup-cross-toolchain-action
-
-[Previous source](https://github.com/taiki-e/setup-cross-toolchain-action/tree/0375eb1d01bea430aa3202965839a7092960a23b/) · [Current source](https://github.com/taiki-e/setup-cross-toolchain-action/tree/926f9eb3af2b3f41b71e29cebb5615c3114be767/) · [Upstream code diff](https://github.com/taiki-e/setup-cross-toolchain-action/compare/0375eb1d01bea430aa3202965839a7092960a23b...926f9eb3af2b3f41b71e29cebb5615c3114be767)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Selected SHA | 0375eb1d01bea430aa3202965839a7092960a23b | 926f9eb3af2b3f41b71e29cebb5615c3114be767 |
-| Selected tag | v1.43.1 | v1.44.0 |
-
-## UiPath/coder\_eval
-
-[Previous source](https://github.com/UiPath/coder_eval/tree/4779486ec0fbb4b790a31cac3fe672c43e10c224/) · [Current source](https://github.com/UiPath/coder_eval/tree/1255c46eec3b41f038fd82a8efc21cec9b8d67fc/) · [Upstream code diff](https://github.com/UiPath/coder_eval/compare/4779486ec0fbb4b790a31cac3fe672c43e10c224...1255c46eec3b41f038fd82a8efc21cec9b8d67fc)
-
-| Changed | Before | After |
-| --- | --- | --- |
-| Input: version | {&quot;default&quot;: &quot;0.12.18&quot;, &quot;description&quot;: &quot;coder-eval version to install from PyPI, or \\&quot;local\\&quot; to install from the action checkout&quot;, &quot;required&quot;: false} | {&quot;default&quot;: &quot;0.12.19&quot;, &quot;description&quot;: &quot;coder-eval version to install from PyPI, or \\&quot;local\\&quot; to install from the action checkout&quot;, &quot;required&quot;: false} |
-| Selected SHA | 4779486ec0fbb4b790a31cac3fe672c43e10c224 | 1255c46eec3b41f038fd82a8efc21cec9b8d67fc |
-| Selected tag | v0.12.18 | v0.12.19 |
+| Selected SHA | b5eb9569a29786d1a546d194cfecdb4cb75a3814 | b4a0145386adfac90a0e85917a881f5755a52721 |
+| Selected tag | v2.90.14 | v2.90.15 |

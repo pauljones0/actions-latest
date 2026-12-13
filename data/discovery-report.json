@@ -1,5 +1,7 @@
 {
-  "admitted": [],
+  "admitted": [
+    "necoz-oss/changelog-bot"
+  ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
       "checked_at": "2026-12-05T13:51:58.121341+00:00",
@@ -60,8 +62,8 @@
       "status": "rejected"
     },
     "Cloud-CV/EvalAI": {
-      "checked_at": "2026-09-20T09:28:51.994264+00:00",
-      "reason": "No action.yml or action.yaml at Cloud-CV/EvalAI@ab2c497589d5f80757a330deb7dd3782a1055a0f",
+      "checked_at": "2026-12-13T19:33:56.721276+00:00",
+      "reason": "No action.yml or action.yaml at Cloud-CV/EvalAI@486ad919f80cfc3d1d46e8a6a04c9be8d7688c5f",
       "status": "rejected"
     },
     "CodelyTV/pr-size-labeler": {
@@ -225,8 +227,8 @@
       "status": "rejected"
     },
     "Kesin11/CIAnalyzer": {
-      "checked_at": "2026-11-28T13:42:21.758004+00:00",
-      "reason": "No action.yml or action.yaml at Kesin11/CIAnalyzer@c20ebf69c5bb7dab3ea3153ad06dd99451434e83",
+      "checked_at": "2026-12-13T19:33:56.721276+00:00",
+      "reason": "No action.yml or action.yaml at Kesin11/CIAnalyzer@4dfef1dd15dddb0588c1e7b98fc00968879e543b",
       "status": "rejected"
     },
     "Kleidukos/get-tested": {
@@ -834,8 +836,8 @@
       "status": "rejected"
     },
     "f/wvw.dev": {
-      "checked_at": "2026-12-06T13:59:46.916004+00:00",
-      "reason": "No action.yml or action.yaml at f/wvw.dev@ee54356f3fd26d734b3460ce10b88f8578b0b88f",
+      "checked_at": "2026-12-13T19:33:56.721276+00:00",
+      "reason": "No action.yml or action.yaml at f/wvw.dev@42761eae8dea6259e9df261411a7cf1c3bb500f7",
       "status": "rejected"
     },
     "f2calv/yamlizr": {
@@ -996,7 +998,7 @@
       "status": "rejected"
     },
     "headlesshq/mc-runtime-test": {
-      "checked_at": "2026-11-09T13:25:28.909187+00:00",
+      "checked_at": "2026-12-13T19:33:56.721276+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1293,6 +1295,12 @@
       "checked_at": "2026-09-07T07:23:29.528680+00:00",
       "scanner_version": "1.30.0",
       "source_sha": "09b487ee4d14cbba9b85e5e41dee083ddfe940b5",
+      "status": "admitted"
+    },
+    "necoz-oss/changelog-bot": {
+      "checked_at": "2026-12-13T19:33:56.721276+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "066c6d668d562ac448e09e470f8eb1af06f513d2",
       "status": "admitted"
     },
     "neurogenomics/rworkflows": {
@@ -1885,7 +1893,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-12T20:13:29.876538+00:00",
+  "checked_at": "2026-12-13T19:33:56.721276+00:00",
   "errors": [],
-  "inspected": 7
+  "inspected": 5
 }
