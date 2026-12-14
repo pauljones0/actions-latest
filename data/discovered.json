@@ -2944,6 +2944,28 @@
     "reviewed_at": null
   },
   {
+    "action": "trustabl/trustabl-action",
+    "description": "Fix agent reliability issues: Claude, OpenAI, ADK, MCP, LangChain, LangGraph, CrewAI, AutoGen AG2, Pydantic AI, Vercel AI.",
+    "category": "Discovered",
+    "tags": [
+      "agent",
+      "agent-reliability",
+      "reliability",
+      "sarif"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/trustabl/trustabl-action/tree/d424f78697940c3bd537c099dd95363080309617",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "typesafegithub/github-actions-typing",
     "description": "Bring type-safety to your GitHub actions' API!",
     "category": "Discovered",

@@ -1,6 +1,6 @@
 {
   "admitted": [
-    "necoz-oss/changelog-bot"
+    "trustabl/trustabl-action"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -341,8 +341,8 @@
       "status": "rejected"
     },
     "RamiKrispin/useR2024-pipeline-workshop": {
-      "checked_at": "2026-12-06T13:59:46.916004+00:00",
-      "reason": "No action.yml or action.yaml at RamiKrispin/useR2024-pipeline-workshop@d0b3bb188e5c5b42b25976902561b748aeaebd49",
+      "checked_at": "2026-12-14T21:44:18.176245+00:00",
+      "reason": "No action.yml or action.yaml at RamiKrispin/useR2024-pipeline-workshop@69757fd077cd6cd46eb9a5901b1b8d35a0875b0e",
       "status": "rejected"
     },
     "Readme-Workflows/recent-activity": {
@@ -455,6 +455,11 @@
     "aeonfun/aeon": {
       "checked_at": "2026-12-03T04:22:58.887357+00:00",
       "reason": "No action.yml or action.yaml at aeonfun/aeon@5fce23b6f6af6a1dd1c14dbae74c009a2df85b03",
+      "status": "rejected"
+    },
+    "aeonfun/diel-cloud": {
+      "checked_at": "2026-12-14T21:44:18.176245+00:00",
+      "reason": "No action.yml or action.yaml at aeonfun/diel-cloud@711e77f8947f15682f4726dd635792acaa6058f2",
       "status": "rejected"
     },
     "akiomik/mado": {
@@ -656,8 +661,8 @@
       "status": "rejected"
     },
     "commit-check/commit-check": {
-      "checked_at": "2026-11-25T15:01:55.366001+00:00",
-      "reason": "No action.yml or action.yaml at commit-check/commit-check@e991812cde31d045d64318db145bf3b22514551a",
+      "checked_at": "2026-12-14T21:44:18.176245+00:00",
+      "reason": "No action.yml or action.yaml at commit-check/commit-check@51b7cd6ec9c06eee9d3913ab8586ecb053e8b7e5",
       "status": "rejected"
     },
     "community/community": {
@@ -947,8 +952,8 @@
       "status": "admitted"
     },
     "go-gitea/gitea": {
-      "checked_at": "2026-12-05T13:51:58.121341+00:00",
-      "reason": "No action.yml or action.yaml at go-gitea/gitea@bc2fd40b783cc419b24877dc3a1160dcf5dbef20",
+      "checked_at": "2026-12-14T21:44:18.176245+00:00",
+      "reason": "No action.yml or action.yaml at go-gitea/gitea@3a5634350e41b24abd74551521a4fb3a6a15bf4e",
       "status": "rejected"
     },
     "godot-gdunit-labs/gdUnit4-action": {
@@ -973,8 +978,8 @@
       "status": "admitted"
     },
     "graycoreio/github-actions-magento2": {
-      "checked_at": "2026-12-07T16:25:30.672391+00:00",
-      "reason": "No action.yml or action.yaml at graycoreio/github-actions-magento2@72e09784d00ba1fb9eef7877b5f140ec1b6670be",
+      "checked_at": "2026-12-14T21:44:18.176245+00:00",
+      "reason": "No action.yml or action.yaml at graycoreio/github-actions-magento2@9988c8da8c0485324063bc6e6839270852ee642a",
       "status": "rejected"
     },
     "grifosaint/exurd-roblox-leaderboard-archive": {
@@ -1407,7 +1412,7 @@
       "status": "admitted"
     },
     "philips-labs/slsa-provenance-action": {
-      "checked_at": "2026-11-20T13:39:03.843541+00:00",
+      "checked_at": "2026-12-14T21:44:18.176245+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1493,8 +1498,8 @@
       "status": "rejected"
     },
     "raeperd/realworld-springboot-java": {
-      "checked_at": "2026-11-25T15:01:55.366001+00:00",
-      "reason": "No action.yml or action.yaml at raeperd/realworld-springboot-java@c3db51391d5365ad2795dff4a38f9ab3da1775df",
+      "checked_at": "2026-12-14T21:44:18.176245+00:00",
+      "reason": "No action.yml or action.yaml at raeperd/realworld-springboot-java@bd896254f33c85809bc199666380308911861b50",
       "status": "rejected"
     },
     "rakeshnitb23/toolism": {
@@ -1714,6 +1719,12 @@
       "source_sha": "84e0810ed3b3ad9bc79e2dc5a384aa4160f25643",
       "status": "admitted"
     },
+    "trustabl/trustabl-action": {
+      "checked_at": "2026-12-14T21:44:18.176245+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "d424f78697940c3bd537c099dd95363080309617",
+      "status": "admitted"
+    },
     "tryAGI/AutoSDK": {
       "checked_at": "2026-11-16T13:12:00.047619+00:00",
       "reason": "No action.yml or action.yaml at tryAGI/AutoSDK@972435f01a84ae7c74ddc83d9fd0f2f1430b35de",
@@ -1893,7 +1904,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-13T19:33:56.721276+00:00",
+  "checked_at": "2026-12-14T21:44:18.176245+00:00",
   "errors": [],
-  "inspected": 5
+  "inspected": 8
 }
