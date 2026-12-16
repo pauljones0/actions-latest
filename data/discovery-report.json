@@ -1,6 +1,6 @@
 {
   "admitted": [
-    "trustabl/trustabl-action"
+    "evansims/coverlint"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -262,8 +262,8 @@
       "status": "rejected"
     },
     "MauroDruwel/NIMStats": {
-      "checked_at": "2026-12-06T13:59:46.916004+00:00",
-      "reason": "No action.yml or action.yaml at MauroDruwel/NIMStats@d0c855c9ead9e305a1455994d2ded1d1f0c9bfdc",
+      "checked_at": "2026-12-16T00:48:00.810216+00:00",
+      "reason": "No action.yml or action.yaml at MauroDruwel/NIMStats@7452dc7321c9c6b485cf4ca15f4d521ed89356b1",
       "status": "rejected"
     },
     "Mic92/hestia": {
@@ -290,8 +290,8 @@
       "status": "admitted"
     },
     "MohammadBahemmat/V2ray-Collector": {
-      "checked_at": "2026-12-05T13:51:58.121341+00:00",
-      "reason": "No action.yml or action.yaml at MohammadBahemmat/V2ray-Collector@121861a8d8e608b39ad71b9330c8328dec026954",
+      "checked_at": "2026-12-16T00:48:00.810216+00:00",
+      "reason": "No action.yml or action.yaml at MohammadBahemmat/V2ray-Collector@cc1bbcf961dffadc0392ddd18ade5a438129a753",
       "status": "rejected"
     },
     "MustacheCase/zanadir": {
@@ -460,6 +460,11 @@
     "aeonfun/diel-cloud": {
       "checked_at": "2026-12-14T21:44:18.176245+00:00",
       "reason": "No action.yml or action.yaml at aeonfun/diel-cloud@711e77f8947f15682f4726dd635792acaa6058f2",
+      "status": "rejected"
+    },
+    "agentrail-co/software-factory": {
+      "checked_at": "2026-12-16T00:48:00.810216+00:00",
+      "reason": "No action.yml or action.yaml at agentrail-co/software-factory@db8f080f52e4c7222a341bfda6c15c8b3d852167",
       "status": "rejected"
     },
     "akiomik/mado": {
@@ -835,6 +840,12 @@
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
+    "evansims/coverlint": {
+      "checked_at": "2026-12-16T00:48:00.810216+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "b7c44db524834942bbb8e747988143e588844b67",
+      "status": "admitted"
+    },
     "eyupio/zoomies": {
       "checked_at": "2026-12-11T21:30:17.863860+00:00",
       "reason": "No action.yml or action.yaml at eyupio/zoomies@66b1e75632ad21a34243a90345c1e65099459db0",
@@ -871,8 +882,8 @@
       "status": "rejected"
     },
     "fibelatti/pinboard-kotlin": {
-      "checked_at": "2026-11-21T13:05:17.040519+00:00",
-      "reason": "No action.yml or action.yaml at fibelatti/pinboard-kotlin@caeb6cff410c701fed00d79c3d9b4b76f568a0eb",
+      "checked_at": "2026-12-16T00:48:00.810216+00:00",
+      "reason": "No action.yml or action.yaml at fibelatti/pinboard-kotlin@f57ad2a29505882bf5f8dad5160f7f976c0420b0",
       "status": "rejected"
     },
     "firsttris/plugin.video.sendtokodi": {
@@ -886,7 +897,7 @@
       "status": "rejected"
     },
     "garagon/aguara": {
-      "checked_at": "2026-11-24T15:20:57.267879+00:00",
+      "checked_at": "2026-12-16T00:48:00.810216+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -967,8 +978,8 @@
       "status": "rejected"
     },
     "goreleaser/goreleaser-pro": {
-      "checked_at": "2026-09-05T20:49:50.304295+00:00",
-      "reason": "No action.yml or action.yaml at goreleaser/goreleaser-pro@ac8a1a7068cbd14312e1f9eb07292163100938e1",
+      "checked_at": "2026-12-16T00:48:00.810216+00:00",
+      "reason": "No action.yml or action.yaml at goreleaser/goreleaser-pro@5cc217ced335e21dd18a4d47b5cdc39c4d441228",
       "status": "rejected"
     },
     "gradle-update/update-gradle-wrapper-action": {
@@ -1345,8 +1356,8 @@
       "status": "rejected"
     },
     "oasdiff/oasdiff": {
-      "checked_at": "2026-12-07T16:25:30.672391+00:00",
-      "reason": "No action.yml or action.yaml at oasdiff/oasdiff@82f23cc09c5abe2cee582d4b6c0c14f36bb00c0e",
+      "checked_at": "2026-12-16T00:48:00.810216+00:00",
+      "reason": "No action.yml or action.yaml at oasdiff/oasdiff@dea9bfdecc0aaf101e76ae21f6613a503e88980a",
       "status": "rejected"
     },
     "ocaml/setup-ocaml": {
@@ -1904,7 +1915,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-14T21:44:18.176245+00:00",
+  "checked_at": "2026-12-16T00:48:00.810216+00:00",
   "errors": [],
   "inspected": 8
 }

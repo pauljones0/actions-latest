@@ -1032,6 +1032,38 @@
     "reviewed_at": null
   },
   {
+    "action": "evansims/coverlint",
+    "description": "Parse coverage reports and enforce thresholds via GitHub Actions annotations. Minimum permissions: contents: read.",
+    "category": "Discovered",
+    "tags": [
+      "ci",
+      "clover",
+      "cobertura",
+      "code-coverage",
+      "codecov-alternative",
+      "coverage",
+      "coverage-threshold",
+      "golang",
+      "jacoco",
+      "lcov",
+      "pull-requests",
+      "sarif",
+      "slsa",
+      "test-coverage"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/evansims/coverlint/tree/b7c44db524834942bbb8e747988143e588844b67",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "FantasticFiasco/action-update-license-year",
     "description": "Updates the copyright year(s) in your license file and creates a pull request.",
     "category": "Discovered",
