@@ -478,6 +478,29 @@
     "reviewed_at": null
   },
   {
+    "action": "carlosperate/arm-none-eabi-gcc-action",
+    "description": "Install and set up the arm-none-eabi-gcc Arm compiler.",
+    "category": "Discovered",
+    "tags": [
+      "arm-gcc",
+      "arm-none-eabi-gcc",
+      "gcc",
+      "gcc-arm-toolchain",
+      "gcc-cross-compiler"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/carlosperate/arm-none-eabi-gcc-action/tree/0d2c7477686afca7cc9ec1d655bcdbc387512da1",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "chromaui/action",
     "description": "Publish your Storybook to Chromatic and run visual regression tests",
     "category": "Discovered",
@@ -1694,6 +1717,23 @@
     "performance": "",
     "origin": "discovered",
     "source_url": "https://github.com/kerlenton/mcpsnoop/tree/fb8ca5db4793cccbe371c0560f795f8538bd5c41",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
+    "action": "Kesin11/actions-timeline",
+    "description": "An Action shows timeline of a GitHub Action workflow in the run summary page.",
+    "category": "Discovered",
+    "tags": [],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/Kesin11/actions-timeline/tree/e7180b716f5e109b6c1a3caf1f62f283d4427575",
     "reviewed_sha": null,
     "reviewed_at": null
   },

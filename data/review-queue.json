@@ -69,7 +69,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/mikefarah/yq/tree/f2944b823f84906a127dbd29e4c2a3e60c4e550e/",
-    "stars": 16465
+    "stars": 16468
   },
   {
     "action": "super-linter/super-linter",
@@ -78,7 +78,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/super-linter/super-linter/tree/2da136927bd4a73596db63044b504547c62cb854/",
-    "stars": 10704
+    "stars": 10706
   },
   {
     "action": "anthropics/claude-code-action",
@@ -87,7 +87,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/anthropics/claude-code-action/tree/d305b0f28abc435c6c13fb5a49abec683fbfc74f/",
-    "stars": 10332
+    "stars": 10345
   },
   {
     "action": "actions/checkout",
@@ -114,7 +114,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/Platane/snk/tree/d8f6715049803e982ee5ff501b6b9b7d5deeb09b/",
-    "stars": 6232
+    "stars": 6235
   },
   {
     "action": "softprops/action-gh-release",
@@ -150,7 +150,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/peaceiris/actions-gh-pages/tree/84c30a85c19949d7eee79c4ff27748b70285e453/",
-    "stars": 5378
+    "stars": 5377
   },
   {
     "action": "actions/github-script",
@@ -168,7 +168,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/actions/setup-node/tree/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce/",
-    "stars": 5043
+    "stars": 5044
   },
   {
     "action": "JamesIves/github-pages-deploy-action",
@@ -213,7 +213,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/release-drafter/release-drafter/tree/d1a19e60e81a7e650d00a7de9277f87e439117ea/",
-    "stars": 3957
+    "stars": 3958
   },
   {
     "action": "ansible/ansible-lint",
@@ -240,7 +240,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/gautamkrishnar/blog-post-workflow/tree/7d88c6958c21b0d0032567cd37f0eb93f1afce8b/",
-    "stars": 3464
+    "stars": 3463
   },
   {
     "action": "dorny/paths-filter",
@@ -267,7 +267,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/aws-actions/configure-aws-credentials/tree/dc15517bef6b1d2dbba9c6871a971c61ecfbc08e/",
-    "stars": 3035
+    "stars": 3036
   },
   {
     "action": "peter-evans/create-pull-request",
@@ -330,7 +330,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/google-github-actions/run-gemini-cli/tree/f77273f4c914e4bf38440cf36a0369cb64a37489/",
-    "stars": 2160
+    "stars": 2162
   },
   {
     "action": "aklofas/kicad-happy",
@@ -339,7 +339,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/aklofas/kicad-happy/tree/6b9767e19979cdef91631573753b1547efdbeab9/",
-    "stars": 2070
+    "stars": 2084
   },
   {
     "action": "actions/setup-java",
@@ -411,7 +411,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/ncipollo/release-action/tree/339a81892b84b4eeb0f6e744e4574d79d0d9b8dd/",
-    "stars": 1682
+    "stars": 1681
   },
   {
     "action": "tauri-apps/tauri-action",
@@ -420,7 +420,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/tauri-apps/tauri-action/tree/1deb371b0cd8bd54025b384f1cd735e725c4060f/",
-    "stars": 1642
+    "stars": 1643
   },
   {
     "action": "dtolnay/rust-toolchain",
@@ -429,7 +429,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/dtolnay/rust-toolchain/tree/683b588c487a69d01f6c6ddf40f036ff682cc2c8/",
-    "stars": 1616
+    "stars": 1617
   },
   {
     "action": "hashicorp/setup-terraform",
@@ -450,6 +450,15 @@
     "stars": 1587
   },
   {
+    "action": "pullfrog/pullfrog",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/pullfrog/pullfrog/tree/54e7bec06394ece168b8f40ad3eacd1262390226/",
+    "stars": 1574
+  },
+  {
     "action": "peaceiris/actions-hugo",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
@@ -459,22 +468,13 @@
     "stars": 1573
   },
   {
-    "action": "pullfrog/pullfrog",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/pullfrog/pullfrog/tree/54e7bec06394ece168b8f40ad3eacd1262390226/",
-    "stars": 1573
-  },
-  {
     "action": "affaan-m/agentshield",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/affaan-m/agentshield/tree/b0891303bdcd6037376a94263d45cfd2ff3dfb98/",
-    "stars": 1533
+    "stars": 1534
   },
   {
     "action": "docker/login-action",
@@ -483,7 +483,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/docker/login-action/tree/8aa5831fb8d48d8f76594c7ddde61ae58019f550/",
-    "stars": 1520
+    "stars": 1521
   },
   {
     "action": "golangci/golangci-lint-action",
@@ -567,21 +567,21 @@
     "stars": 1329
   },
   {
-    "action": "ReactiveCircus/android-emulator-runner",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/ReactiveCircus/android-emulator-runner/tree/a421e43855164a8197daf9d8d40fe71c6996bb0d/",
-    "stars": 1322
-  },
-  {
     "action": "step-security/harden-runner",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/step-security/harden-runner/tree/a0aec960f8e7f7f2a0335a089fb53d28a4bedeab/",
+    "stars": 1323
+  },
+  {
+    "action": "ReactiveCircus/android-emulator-runner",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/ReactiveCircus/android-emulator-runner/tree/a421e43855164a8197daf9d8d40fe71c6996bb0d/",
     "stars": 1322
   },
   {
@@ -681,7 +681,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/luckyPipewrench/pipelock/tree/556048c1c18d84f7d61d28f686220178a4ff2c4d/",
-    "stars": 1057
+    "stars": 1058
   },
   {
     "action": "goreleaser/goreleaser-action",
@@ -690,7 +690,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/goreleaser/goreleaser-action/tree/a4f02ab5355a589de60d917a659ce617ed19b3de/",
-    "stars": 1039
+    "stars": 1040
   },
   {
     "action": "expo/expo-github-action",
@@ -699,7 +699,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/expo/expo-github-action/tree/5273c2136bd09c2a341fe3340d3e767ce5a13015/",
-    "stars": 1036
+    "stars": 1037
   },
   {
     "action": "tailscale/github-action",
@@ -726,7 +726,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/actions/dependency-review-action/tree/bbc44d14a204704ccc493733616cd1e93a0321ec/",
-    "stars": 942
+    "stars": 941
   },
   {
     "action": "peter-evans/create-or-update-comment",
@@ -780,7 +780,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/peakoss/anti-slop/tree/5de8894f2b5a196bd261fd7a4cdd275218c0284e/",
-    "stars": 899
+    "stars": 898
   },
   {
     "action": "anothrNick/github-tag-action",
@@ -861,7 +861,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/aws-actions/amazon-ecs-deploy-task-definition/tree/a00d4d57ac0de1a99b39fe469f3d898d38717c2b/",
-    "stars": 767
+    "stars": 768
   },
   {
     "action": "amondnet/vercel-action",
@@ -924,7 +924,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/gitleaks/gitleaks-action/tree/e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e/",
-    "stars": 696
+    "stars": 697
   },
   {
     "action": "trstringer/manual-approval",
@@ -1158,7 +1158,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/erlef/setup-beam/tree/54075bcc5e249e4758d363f27d099f55d843f124/",
-    "stars": 460
+    "stars": 461
   },
   {
     "action": "lhotari/action-upterm",
@@ -1239,7 +1239,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/jdx/mise-action/tree/138657d3802327733c2c415677eb495ff96a46ca/",
-    "stars": 415
+    "stars": 416
   },
   {
     "action": "r0adkll/sign-android-release",
@@ -1392,7 +1392,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/vmactions/freebsd-vm/tree/811efaaac0668df8bfb8308c3ec997b5ab50037b/",
-    "stars": 374
+    "stars": 373
   },
   {
     "action": "1Password/load-secrets-action",
@@ -1608,7 +1608,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/bridgecrewio/checkov-action/tree/fbad74212186c2f7e34d7c9ca11520926da12d14/",
-    "stars": 321
+    "stars": 322
   },
   {
     "action": "mr-smithers-excellent/docker-build-push",
@@ -1620,21 +1620,21 @@
     "stars": 319
   },
   {
-    "action": "Borales/actions-yarn",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/Borales/actions-yarn/tree/4766b9233ed7c83dde7b757978326f561ff7ec3c/",
-    "stars": 316
-  },
-  {
     "action": "swift-actions/setup-swift",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/swift-actions/setup-swift/tree/364295d9c23900ce04d4e5cc708387921b4e50f9/",
+    "stars": 317
+  },
+  {
+    "action": "Borales/actions-yarn",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/Borales/actions-yarn/tree/4766b9233ed7c83dde7b757978326f561ff7ec3c/",
     "stars": 316
   },
   {
@@ -2250,21 +2250,21 @@
     "stars": 194
   },
   {
-    "action": "PyO3/maturin-action",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/PyO3/maturin-action/tree/e83996d129638aa358a18fbd1dfb82f0b0fb5d3b/",
-    "stars": 193
-  },
-  {
     "action": "FranzDiebold/github-env-vars-action",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/FranzDiebold/github-env-vars-action/tree/eca289d258cab206fbf074441d993b76882cdd5e/",
+    "stars": 192
+  },
+  {
+    "action": "PyO3/maturin-action",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/PyO3/maturin-action/tree/e83996d129638aa358a18fbd1dfb82f0b0fb5d3b/",
     "stars": 192
   },
   {
@@ -2277,6 +2277,15 @@
     "stars": 191
   },
   {
+    "action": "hendrikmuhs/ccache-action",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/hendrikmuhs/ccache-action/tree/c8eb9d11a6190c4bad1cf7dbe822b648672895ae/",
+    "stars": 190
+  },
+  {
     "action": "terraform-docs/gh-actions",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
@@ -2284,15 +2293,6 @@
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/terraform-docs/gh-actions/tree/6de6da0cefcc6b4b7a5cbea4d79d97060733093c/",
     "stars": 190
-  },
-  {
-    "action": "hendrikmuhs/ccache-action",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/hendrikmuhs/ccache-action/tree/c8eb9d11a6190c4bad1cf7dbe822b648672895ae/",
-    "stars": 189
   },
   {
     "action": "KSXGitHub/github-actions-deploy-aur",
@@ -2547,6 +2547,15 @@
     "stars": 146
   },
   {
+    "action": "vercel/ai-action",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/vercel/ai-action/tree/bd265252c9d1d8295ceda28dadb56ad9321c8ccc/",
+    "stars": 146
+  },
+  {
     "action": "docker/scout-action",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
@@ -2589,15 +2598,6 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/pkgxdev/setup/tree/4d4ae97af87ccb39ab8be4e073dea697fef2c6f7/",
-    "stars": 144
-  },
-  {
-    "action": "vercel/ai-action",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/vercel/ai-action/tree/bd265252c9d1d8295ceda28dadb56ad9321c8ccc/",
     "stars": 144
   },
   {
@@ -2673,21 +2673,21 @@
     "stars": 134
   },
   {
-    "action": "simple-elf/allure-report-action",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/simple-elf/allure-report-action/tree/385367cde61ac68c2568a117f7579f7f148dc459/",
-    "stars": 132
-  },
-  {
     "action": "miloserdow/capistrano-deploy",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/miloserdow/capistrano-deploy/tree/24f6a92bc02b5a708c92095566335f46b411afc9/",
+    "stars": 131
+  },
+  {
+    "action": "simple-elf/allure-report-action",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/simple-elf/allure-report-action/tree/385367cde61ac68c2568a117f7579f7f148dc459/",
     "stars": 131
   },
   {
@@ -3195,15 +3195,6 @@
     "stars": 88
   },
   {
-    "action": "vmactions/openbsd-vm",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/vmactions/openbsd-vm/tree/f1ca8bc8ecc5b6ef7218e5b914836e067e1546d3/",
-    "stars": 87
-  },
-  {
     "action": "egor-tensin/setup-gcc",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
@@ -3219,6 +3210,15 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/prefix-dev/setup-pixi/tree/9936258fee697aff89b3fed6ca1f80a382ef694e/",
+    "stars": 86
+  },
+  {
+    "action": "vmactions/openbsd-vm",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/vmactions/openbsd-vm/tree/f1ca8bc8ecc5b6ef7218e5b914836e067e1546d3/",
     "stars": 86
   },
   {
@@ -3255,7 +3255,7 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/futureware-tech/simulator-action/tree/c768f52966d5f70335ec77881f9806b24a52f80e/",
-    "stars": 83
+    "stars": 84
   },
   {
     "action": "timheuer/base64-to-file",
@@ -3699,15 +3699,6 @@
     "stars": 46
   },
   {
-    "action": "vmactions/solaris-vm",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/vmactions/solaris-vm/tree/1c166978f5a2c1f87f1c9d4d8dd85ae3d1eff6f7/",
-    "stars": 46
-  },
-  {
     "action": "ddev/github-action-setup-ddev",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
@@ -3732,6 +3723,15 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/jonelantha/gatsby-s3-action/tree/fc8b21b0cd1f074b9d9b842b5908a1718a1bb1c6/",
+    "stars": 45
+  },
+  {
+    "action": "vmactions/solaris-vm",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/vmactions/solaris-vm/tree/1c166978f5a2c1f87f1c9d4d8dd85ae3d1eff6f7/",
     "stars": 45
   },
   {
@@ -3933,15 +3933,6 @@
     "stars": 36
   },
   {
-    "action": "vmactions/netbsd-vm",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/vmactions/netbsd-vm/tree/5957cf330aef2e6ddc63c604364c99ce2e02b91d/",
-    "stars": 36
-  },
-  {
     "action": "advanced-security/filter-sarif",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
@@ -3975,6 +3966,15 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/humbletim/install-vulkan-sdk/tree/30ba978f977e81b72d091fc8888feb1fb26f9aff/",
+    "stars": 35
+  },
+  {
+    "action": "vmactions/netbsd-vm",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/vmactions/netbsd-vm/tree/5957cf330aef2e6ddc63c604364c99ce2e02b91d/",
     "stars": 35
   },
   {
@@ -4329,15 +4329,6 @@
     "stars": 20
   },
   {
-    "action": "vmactions/omnios-vm",
-    "priority": 2,
-    "reason": "Historical editorial guidance has not been reviewed",
-    "detail": "",
-    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
-    "source": "https://github.com/vmactions/omnios-vm/tree/aeee92416495d9685b2997d954f6b063ae5b832d/",
-    "stars": 20
-  },
-  {
     "action": "AnimMouse/setup-ffmpeg",
     "priority": 2,
     "reason": "Historical editorial guidance has not been reviewed",
@@ -4362,6 +4353,15 @@
     "detail": "",
     "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
     "source": "https://github.com/iFaxity/wait-on-action/tree/a7d13170ec542bdca4ef8ac4b15e9c6aa00a6866/",
+    "stars": 19
+  },
+  {
+    "action": "vmactions/omnios-vm",
+    "priority": 2,
+    "reason": "Historical editorial guidance has not been reviewed",
+    "detail": "",
+    "next_step": "Review source-backed facts and human claims. Unsupported claims should be corrected or removed.",
+    "source": "https://github.com/vmactions/omnios-vm/tree/aeee92416495d9685b2997d954f6b063ae5b832d/",
     "stars": 19
   },
   {

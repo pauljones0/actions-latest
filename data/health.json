@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-16T00:49:49.502343+00:00",
-  "published_at": "2026-12-16T00:49:47.341997+00:00",
+  "checked_at": "2026-12-16T15:42:00.898290+00:00",
+  "published_at": "2026-12-16T15:41:59.460072+00:00",
   "healthy": true,
   "reasons": [],
-  "actions": 672,
+  "actions": 674,
   "stale_observations": [],
   "update_errors": [],
   "scan_errors": [
@@ -19,7 +19,7 @@
     "clean": 588,
     "warning": 12,
     "blocked": 57,
-    "unknown": 8,
+    "unknown": 10,
     "stale": 0,
     "error": 7
   },

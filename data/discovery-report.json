@@ -1,6 +1,7 @@
 {
   "admitted": [
-    "evansims/coverlint"
+    "carlosperate/arm-none-eabi-gcc-action",
+    "Kesin11/actions-timeline"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -231,6 +232,12 @@
       "reason": "No action.yml or action.yaml at Kesin11/CIAnalyzer@4dfef1dd15dddb0588c1e7b98fc00968879e543b",
       "status": "rejected"
     },
+    "Kesin11/actions-timeline": {
+      "checked_at": "2026-12-16T15:40:39.795766+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "e7180b716f5e109b6c1a3caf1f62f283d4427575",
+      "status": "admitted"
+    },
     "Kleidukos/get-tested": {
       "checked_at": "2026-09-29T10:55:46.601694+00:00",
       "reason": "No supported numeric version tags to observe",
@@ -372,8 +379,8 @@
       "status": "rejected"
     },
     "SpaceTimee/Fusion-JetBrainsMapleMono": {
-      "checked_at": "2026-12-07T16:25:30.672391+00:00",
-      "reason": "No action.yml or action.yaml at SpaceTimee/Fusion-JetBrainsMapleMono@f8c9dbfdc4e39a0258029284ef78beed973f6069",
+      "checked_at": "2026-12-16T15:40:39.795766+00:00",
+      "reason": "No action.yml or action.yaml at SpaceTimee/Fusion-JetBrainsMapleMono@908ba6a6340b95da6a9fcbea1fb5b2f90640694a",
       "status": "rejected"
     },
     "Teamwork/github-sync": {
@@ -385,6 +392,11 @@
     "Terrenceeeee/AI-frontend-engineering-starter": {
       "checked_at": "2026-10-05T11:52:28.116974+00:00",
       "reason": "No action.yml or action.yaml at Terrenceeeee/AI-frontend-engineering-starter@8e0d41eafcdcb2cfaf8a7d169d542221d75fc4a5",
+      "status": "rejected"
+    },
+    "The01Geek/prflow": {
+      "checked_at": "2026-12-16T15:40:39.795766+00:00",
+      "reason": "No action.yml or action.yaml at The01Geek/prflow@d1111f062f2456f9818bf667b8246ff7118ed471",
       "status": "rejected"
     },
     "Thordata/awesome-free-proxy-list": {
@@ -608,6 +620,12 @@
       "checked_at": "2026-09-29T10:55:46.601694+00:00",
       "scanner_version": "1.30.1",
       "source_sha": "c3752f0cc46d3f73677f20c7bfe20ed4601ba2a3",
+      "status": "admitted"
+    },
+    "carlosperate/arm-none-eabi-gcc-action": {
+      "checked_at": "2026-12-16T15:40:39.795766+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "0d2c7477686afca7cc9ec1d655bcdbc387512da1",
       "status": "admitted"
     },
     "chromaui/action": {
@@ -1915,7 +1933,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-16T00:48:00.810216+00:00",
+  "checked_at": "2026-12-16T15:40:39.795766+00:00",
   "errors": [],
-  "inspected": 8
+  "inspected": 4
 }
