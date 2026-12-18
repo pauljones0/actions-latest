@@ -471,6 +471,11 @@
       "reason": "No action.yml or action.yaml at aeonfun/diel-cloud@711e77f8947f15682f4726dd635792acaa6058f2",
       "status": "rejected"
     },
+    "agentrail-co/agentrail": {
+      "checked_at": "2026-12-18T10:50:49.744958+00:00",
+      "reason": "No action.yml or action.yaml at agentrail-co/agentrail@b316600b6cc302daeba1897b9efe018c7797fb9e",
+      "status": "rejected"
+    },
     "agentrail-co/software-factory": {
       "checked_at": "2026-12-16T00:48:00.810216+00:00",
       "reason": "No action.yml or action.yaml at agentrail-co/software-factory@db8f080f52e4c7222a341bfda6c15c8b3d852167",
@@ -1019,8 +1024,8 @@
       "status": "rejected"
     },
     "gy15901580825/Argus": {
-      "checked_at": "2026-12-03T04:22:58.887357+00:00",
-      "reason": "No action.yml or action.yaml at gy15901580825/Argus@58b4d33b16c404256ccb7855129edc32ba60f8ce",
+      "checked_at": "2026-12-18T10:50:49.744958+00:00",
+      "reason": "No action.yml or action.yaml at gy15901580825/Argus@4cdcd596baafc8576d57153da8523169b47b64f4",
       "status": "rejected"
     },
     "haidang666/awesome-tool-for-readme-profile": {
@@ -1153,8 +1158,8 @@
       "status": "admitted"
     },
     "kkzzhizhou/scoop-apps": {
-      "checked_at": "2026-12-09T18:31:21.117011+00:00",
-      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@b617404130bb337bf033f1307d8c08198d28be91",
+      "checked_at": "2026-12-18T10:50:49.744958+00:00",
+      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@afb62b04c12a550a5168aedf60d27664b33b0753",
       "status": "rejected"
     },
     "koki-develop/ghasec": {
@@ -1676,6 +1681,11 @@
       "reason": "No action.yml or action.yaml at sorenlouv/backport@f28b3199d611dfaf426839fce5b093cfde9407d2",
       "status": "rejected"
     },
+    "stacksimplify/devops-real-world-project-implementation-on-aws": {
+      "checked_at": "2026-12-18T10:50:49.744958+00:00",
+      "reason": "No action.yml or action.yaml at stacksimplify/devops-real-world-project-implementation-on-aws@3b1a2e9ddab6ec79d0afda5d7efdcb3c2b4b346b",
+      "status": "rejected"
+    },
     "starslingdev/skills": {
       "checked_at": "2026-11-21T13:05:17.040519+00:00",
       "reason": "No action.yml or action.yaml at starslingdev/skills@5d7a1dbd1643c131430a65ef76ef8b178ba293dc",
@@ -1935,7 +1945,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-17T11:17:56.421734+00:00",
+  "checked_at": "2026-12-18T10:50:49.744958+00:00",
   "errors": [],
-  "inspected": 10
+  "inspected": 4
 }
