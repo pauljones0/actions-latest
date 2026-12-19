@@ -1,5 +1,7 @@
 {
-  "admitted": [],
+  "admitted": [
+    "alokemajumder/Shai-Hulud-2.0-Detector"
+  ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
       "checked_at": "2026-12-05T13:51:58.121341+00:00",
@@ -151,8 +153,8 @@
       "status": "rejected"
     },
     "ITJoker233/BingPicApi": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
-      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@df877fc0c7d6af524e528cddff6ae8914d547ffe",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@ce486d1bfa5cf0eb25f5141c0bb094d5384feab3",
       "status": "rejected"
     },
     "Ikalus1988/MisakaNet": {
@@ -492,6 +494,12 @@
       "reason": "No action.yml or action.yaml at alirezaeiii/TMDb-Compose-Playground@7fba12cd4cb0f22157eba4051987a14ac88278a4",
       "status": "rejected"
     },
+    "alokemajumder/Shai-Hulud-2.0-Detector": {
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "d96885a17a1b9ce40bb669c6fa34bbdf75fe2c17",
+      "status": "admitted"
+    },
     "aminya/setup-cpp": {
       "checked_at": "2026-09-08T09:10:11.633765+00:00",
       "scanner_version": "1.30.0",
@@ -736,8 +744,8 @@
       "status": "admitted"
     },
     "cybersecsi/RAUDI": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
-      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@5fab4f2ebc3819419c263cf616bc6f64715cb768",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@c281f7e6260a5ac2e55c5462e8478b5764ed92e1",
       "status": "rejected"
     },
     "cycjimmy/semantic-release-action": {
@@ -867,8 +875,8 @@
       "status": "admitted"
     },
     "eyupio/zoomies": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
-      "reason": "No action.yml or action.yaml at eyupio/zoomies@66b1e75632ad21a34243a90345c1e65099459db0",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "reason": "No action.yml or action.yaml at eyupio/zoomies@4dc0ea2f19e6709a388e9e42a772427bd8985156",
       "status": "rejected"
     },
     "f/wvw.dev": {
@@ -993,8 +1001,8 @@
       "status": "rejected"
     },
     "goreleaser/goreleaser": {
-      "checked_at": "2026-12-03T04:22:58.887357+00:00",
-      "reason": "No action.yml or action.yaml at goreleaser/goreleaser@9411188a16c5196d98b9a5b66278a4c76fa8ac8e",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "reason": "No action.yml or action.yaml at goreleaser/goreleaser@4df20df228d080ac8dff4dbcffba96cc07f3fc73",
       "status": "rejected"
     },
     "goreleaser/goreleaser-pro": {
@@ -1055,7 +1063,7 @@
       "status": "admitted"
     },
     "hffgzktbcc-blip/ounce-core": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1173,7 +1181,7 @@
       "status": "rejected"
     },
     "kucherenko/jscpd": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1205,8 +1213,8 @@
       "status": "rejected"
     },
     "leohenon/opengh": {
-      "checked_at": "2026-12-08T16:00:27.389502+00:00",
-      "reason": "No action.yml or action.yaml at leohenon/opengh@c79cc365f1b2fb9703dfd20b6fb18a9027614840",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "reason": "No action.yml or action.yaml at leohenon/opengh@24508e359c88697a5a2141dac4a5031d48687b12",
       "status": "rejected"
     },
     "levnikolaevich/claude-code-skills": {
@@ -1376,8 +1384,8 @@
       "status": "rejected"
     },
     "nowscott/EverydayTechNews": {
-      "checked_at": "2026-12-04T05:36:42.836830+00:00",
-      "reason": "No action.yml or action.yaml at nowscott/EverydayTechNews@0e80072edec46fd7caad28f3d377b37e51f86d98",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "reason": "No action.yml or action.yaml at nowscott/EverydayTechNews@902037222e6e16442452e7df7feefcb3e5d2a92c",
       "status": "rejected"
     },
     "oasdiff/oasdiff": {
@@ -1667,8 +1675,8 @@
       "status": "admitted"
     },
     "simonw/simonw": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
-      "reason": "No action.yml or action.yaml at simonw/simonw@66e8918edd4307f8a742d2ef12ccb8edb39fbe1f",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "reason": "No action.yml or action.yaml at simonw/simonw@903720575559bf17515c646b56e25373747f25df",
       "status": "rejected"
     },
     "some-natalie/kubernoodles": {
@@ -1702,8 +1710,8 @@
       "status": "rejected"
     },
     "supercorp-ai/superci": {
-      "checked_at": "2026-12-09T18:31:21.117011+00:00",
-      "reason": "No action.yml or action.yaml at supercorp-ai/superci@e7090d3616c155305da9f0b7b780cd7371c387cc",
+      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "reason": "No action.yml or action.yaml at supercorp-ai/superci@c887496659a072e7c3cfaaf1092f0119d0812a89",
       "status": "rejected"
     },
     "suzuki-shunsuke/ghalint": {
@@ -1945,7 +1953,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-18T10:50:49.744958+00:00",
+  "checked_at": "2026-12-19T10:21:42.124757+00:00",
   "errors": [],
-  "inspected": 4
+  "inspected": 11
 }
