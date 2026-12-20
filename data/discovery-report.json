@@ -1,6 +1,6 @@
 {
   "admitted": [
-    "alokemajumder/Shai-Hulud-2.0-Detector"
+    "NitpickCode/Nitpick"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -50,6 +50,11 @@
       "scanner_version": "1.30.1",
       "source_sha": "f7bc90b4515e46bc0cd2b2a628a58815ff8b4cf5",
       "status": "admitted"
+    },
+    "Bouteillepleine/OnePlus-KsuNext_NMS": {
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "reason": "No action.yml or action.yaml at Bouteillepleine/OnePlus-KsuNext_NMS@8813921480ea2ad9835e4768a5d5746f68a6b5f3",
+      "status": "rejected"
     },
     "Bush2021/chrome_installer": {
       "checked_at": "2026-12-12T20:13:29.876538+00:00",
@@ -310,6 +315,12 @@
       "reason": "No action.yml or action.yaml at NVIDIA/SkillEvaluator@e4738f5b1bfdf109198dd8fa6889116fb192cafe",
       "status": "rejected"
     },
+    "NitpickCode/Nitpick": {
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "d5cf0ec6ea678b8a7ccbc0e39f6e49455d6efc93",
+      "status": "admitted"
+    },
     "Nuitka/Nuitka-Action": {
       "checked_at": "2026-11-28T13:42:21.758004+00:00",
       "reason": "Default-branch action manifest has blocking findings",
@@ -324,6 +335,11 @@
     "Oval-Tutu/bootstrap-love2d-project": {
       "checked_at": "2026-11-25T15:01:55.366001+00:00",
       "reason": "No action.yml or action.yaml at Oval-Tutu/bootstrap-love2d-project@4e77f32ce0ec5d49b9c4c932646a0a3b5795e629",
+      "status": "rejected"
+    },
+    "P-r-e-m-i-u-m/open-source-starter-lab": {
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "reason": "No action.yml or action.yaml at P-r-e-m-i-u-m/open-source-starter-lab@8aae15b4b14abeb5f544c094575776954dee1245",
       "status": "rejected"
     },
     "Pradumnasaraf/DevOps": {
@@ -368,8 +384,8 @@
       "status": "rejected"
     },
     "Sarthzk/internship-tracker": {
-      "checked_at": "2026-12-12T20:13:29.876538+00:00",
-      "reason": "No action.yml or action.yaml at Sarthzk/internship-tracker@c77d2c730e0ba7fd65c7059c928ea0c4d520a7fb",
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "reason": "No action.yml or action.yaml at Sarthzk/internship-tracker@2761bde9c34487922e7d8f3949ee4861daed1846",
       "status": "rejected"
     },
     "SecOpsNews/news": {
@@ -832,8 +848,8 @@
       "status": "rejected"
     },
     "drumdiscipletz-tz/lighter-love-library": {
-      "checked_at": "2026-12-12T20:13:29.876538+00:00",
-      "reason": "No action.yml or action.yaml at drumdiscipletz-tz/lighter-love-library@bf3bd90140076ba871274e562def5258dedd92de",
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "reason": "No action.yml or action.yaml at drumdiscipletz-tz/lighter-love-library@7e86b40b4bcf70e45e8221ab426ab5e472871937",
       "status": "rejected"
     },
     "duriantaco/skylos": {
@@ -980,8 +996,8 @@
       "status": "rejected"
     },
     "github/gh-aw": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
-      "reason": "No action.yml or action.yaml at github/gh-aw@cb9d66e379da3baae8f994f2afd076505dc4949c",
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "reason": "No action.yml or action.yaml at github/gh-aw@efdf771a0edf583626c4676435536d26a3e5a40c",
       "status": "rejected"
     },
     "githubnext/projections": {
@@ -1186,8 +1202,8 @@
       "status": "rejected"
     },
     "kumarsohitcate98-debug/kazehaya-luau-lab": {
-      "checked_at": "2026-11-03T12:25:18.945096+00:00",
-      "reason": "No action.yml or action.yaml at kumarsohitcate98-debug/kazehaya-luau-lab@822d17de30ebcddd1d6c8f0a8707425800058e25",
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "reason": "No action.yml or action.yaml at kumarsohitcate98-debug/kazehaya-luau-lab@ab13086ab9bde3e994dc7bd814e02ae190eefab6",
       "status": "rejected"
     },
     "laincat/vensrc": {
@@ -1466,7 +1482,7 @@
       "status": "rejected"
     },
     "pipelab-org/pipelock": {
-      "checked_at": "2026-12-12T20:13:29.876538+00:00",
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1680,8 +1696,8 @@
       "status": "rejected"
     },
     "some-natalie/kubernoodles": {
-      "checked_at": "2026-10-25T09:27:21.732403+00:00",
-      "reason": "No action.yml or action.yaml at some-natalie/kubernoodles@bf9b1b865ee00eed6b304effde5a58caba23e966",
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "reason": "No action.yml or action.yaml at some-natalie/kubernoodles@cdc683675408799945da5c73f141b3c31f51fe4d",
       "status": "rejected"
     },
     "sorenlouv/backport": {
@@ -1933,7 +1949,7 @@
       "status": "admitted"
     },
     "zhongfly/mpv-winbuild": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "checked_at": "2026-12-20T10:28:04.359063+00:00",
       "reason": "No action.yml or action.yaml at zhongfly/mpv-winbuild@4b2acbd735cb8ed6501fdcd910e152a84221163f",
       "status": "rejected"
     },
@@ -1953,7 +1969,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-19T10:21:42.124757+00:00",
+  "checked_at": "2026-12-20T10:28:04.359063+00:00",
   "errors": [],
-  "inspected": 11
+  "inspected": 10
 }

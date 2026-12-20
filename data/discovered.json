@@ -2155,6 +2155,38 @@
     "reviewed_at": null
   },
   {
+    "action": "NitpickCode/Nitpick",
+    "description": "Free AI code reviewer that flags real bugs and security issues, not style.",
+    "category": "Discovered",
+    "tags": [
+      "ai",
+      "cli",
+      "code-review",
+      "developer-tools",
+      "javatype",
+      "llm",
+      "npm",
+      "npm-package",
+      "pr",
+      "pull-request",
+      "pull-requests",
+      "security",
+      "security-tools",
+      "typescript"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/NitpickCode/Nitpick/tree/d5cf0ec6ea678b8a7ccbc0e39f6e49455d6efc93",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "node9-ai/node9-proxy",
     "description": "Scan a repo for agent-security risks (injectable CI workflows, unsafe agent configs, MCP) and comment on the PR.",
     "category": "Discovered",
