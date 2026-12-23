@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-22T12:12:25.975009+00:00",
-  "published_at": "2026-12-22T12:12:23.659260+00:00",
+  "checked_at": "2026-12-23T11:54:47.818276+00:00",
+  "published_at": "2026-12-23T11:54:46.484418+00:00",
   "healthy": true,
   "reasons": [],
   "actions": 679,
@@ -16,10 +16,10 @@
     "bytecodealliance/actions"
   ],
   "security_counts": {
-    "clean": 595,
+    "clean": 596,
     "warning": 12,
     "blocked": 57,
-    "unknown": 8,
+    "unknown": 7,
     "stale": 0,
     "error": 7
   },
