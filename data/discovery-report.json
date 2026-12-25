@@ -499,13 +499,13 @@
       "status": "rejected"
     },
     "aeonfun/diel-cloud": {
-      "checked_at": "2026-12-14T21:44:18.176245+00:00",
-      "reason": "No action.yml or action.yaml at aeonfun/diel-cloud@711e77f8947f15682f4726dd635792acaa6058f2",
+      "checked_at": "2026-12-25T11:50:22.321842+00:00",
+      "reason": "No action.yml or action.yaml at aeonfun/diel-cloud@f5c1da08a95301dea228bcca74f39fda4db35235",
       "status": "rejected"
     },
     "agentrail-co/agentrail": {
-      "checked_at": "2026-12-18T10:50:49.744958+00:00",
-      "reason": "No action.yml or action.yaml at agentrail-co/agentrail@b316600b6cc302daeba1897b9efe018c7797fb9e",
+      "checked_at": "2026-12-25T11:50:22.321842+00:00",
+      "reason": "No action.yml or action.yaml at agentrail-co/agentrail@f207877fc668c0b0d698a7a669d668b20a354165",
       "status": "rejected"
     },
     "agentrail-co/software-factory": {
@@ -605,7 +605,7 @@
       "status": "rejected"
     },
     "arxdeus/xcross": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
+      "checked_at": "2026-12-25T11:50:22.321842+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1213,8 +1213,8 @@
       "status": "admitted"
     },
     "kkzzhizhou/scoop-apps": {
-      "checked_at": "2026-12-18T10:50:49.744958+00:00",
-      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@afb62b04c12a550a5168aedf60d27664b33b0753",
+      "checked_at": "2026-12-25T11:50:22.321842+00:00",
+      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@aac3f9bbc2a1ce344cdea329bf557a9871dac30e",
       "status": "rejected"
     },
     "koki-develop/ghasec": {
@@ -1238,8 +1238,8 @@
       "status": "rejected"
     },
     "laincat/vensrc": {
-      "checked_at": "2026-12-17T11:17:56.421734+00:00",
-      "reason": "No action.yml or action.yaml at laincat/vensrc@c3cdf53ddfb0ab21ee804a6e44d3f82cc6ce80e8",
+      "checked_at": "2026-12-25T11:50:22.321842+00:00",
+      "reason": "No action.yml or action.yaml at laincat/vensrc@f00c0fe37e1105dcb8c106d4953bbbb7838b03b0",
       "status": "rejected"
     },
     "laminas/automatic-releases": {
@@ -1365,6 +1365,11 @@
     "millertmux/astro-github-actions-kit": {
       "checked_at": "2026-12-21T12:23:56.896809+00:00",
       "reason": "No action.yml or action.yaml at millertmux/astro-github-actions-kit@9ff328c775da4bbadff20dc8ad50439dc0401807",
+      "status": "rejected"
+    },
+    "minikin/cargo-crap": {
+      "checked_at": "2026-12-25T11:50:22.321842+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
     "mizchi/actrun": {
@@ -1859,8 +1864,8 @@
       "status": "admitted"
     },
     "ubicloud/ubicloud": {
-      "checked_at": "2026-12-17T11:17:56.421734+00:00",
-      "reason": "No action.yml or action.yaml at ubicloud/ubicloud@1ce25efa7d265d46f2c38363a56e1f4cfd57ac2c",
+      "checked_at": "2026-12-25T11:50:22.321842+00:00",
+      "reason": "No action.yml or action.yaml at ubicloud/ubicloud@8de2139361a28567b731225f096a14541544eeae",
       "status": "rejected"
     },
     "ugurroski-commits/ticktock-automation": {
@@ -2020,7 +2025,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-24T11:58:58.638400+00:00",
+  "checked_at": "2026-12-25T11:50:22.321842+00:00",
   "errors": [],
-  "inspected": 8
+  "inspected": 7
 }

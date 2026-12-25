@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T12:01:04.740433+00:00",
-  "published_at": "2026-12-24T12:01:03.170931+00:00",
+  "checked_at": "2026-12-25T11:51:53.958018+00:00",
+  "published_at": "2026-12-25T11:51:52.066881+00:00",
   "healthy": true,
   "reasons": [],
   "actions": 679,
@@ -17,8 +17,8 @@
   ],
   "security_counts": {
     "clean": 598,
-    "warning": 12,
-    "blocked": 57,
+    "warning": 11,
+    "blocked": 58,
     "unknown": 5,
     "stale": 0,
     "error": 7
