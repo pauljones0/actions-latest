@@ -1,5 +1,9 @@
 {
-  "admitted": [],
+  "admitted": [
+    "brunnojob/stackatlas",
+    "brunnojob/patchscope",
+    "brunnojob/cifuse"
+  ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
       "checked_at": "2026-12-05T13:51:58.121341+00:00",
@@ -167,8 +171,8 @@
       "status": "rejected"
     },
     "ITJoker233/BingPicApi": {
-      "checked_at": "2026-12-19T10:21:42.124757+00:00",
-      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@ce486d1bfa5cf0eb25f5141c0bb094d5384feab3",
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@9cddc286f4c890fe61c57283b301e56e885a3763",
       "status": "rejected"
     },
     "Ikalus1988/MisakaNet": {
@@ -315,8 +319,8 @@
       "status": "rejected"
     },
     "MustacheCase/zanadir": {
-      "checked_at": "2026-12-09T18:31:21.117011+00:00",
-      "reason": "No action.yml or action.yaml at MustacheCase/zanadir@61d79d2da44bbe17f595e709aa92e464cf2c9e5d",
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "reason": "No action.yml or action.yaml at MustacheCase/zanadir@eb09534b23eb5d9632f7f95450c0e843c3198f96",
       "status": "rejected"
     },
     "NVIDIA/SkillEvaluator": {
@@ -663,10 +667,23 @@
       "source_sha": "6fd18d28811f6bbf169193b16f229b31e13a28d0",
       "status": "admitted"
     },
+    "brunnojob/cifuse": {
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "606aaebfe1a5617c6da99c8df8b3856fff9f97ef",
+      "status": "admitted"
+    },
     "brunnojob/patchscope": {
-      "checked_at": "2026-11-07T11:21:51.548787+00:00",
-      "reason": "Default-branch action manifest has blocking findings",
-      "status": "rejected"
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "4aae47b97bcc84d5c2c5b2336f0d771e0b06f8c5",
+      "status": "admitted"
+    },
+    "brunnojob/stackatlas": {
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "9494e5ff4e68f7d224e84f1015e2d855fcaf1e89",
+      "status": "admitted"
     },
     "calibreapp/image-actions": {
       "checked_at": "2026-09-29T10:55:46.601694+00:00",
@@ -786,8 +803,8 @@
       "status": "admitted"
     },
     "cybersecsi/RAUDI": {
-      "checked_at": "2026-12-19T10:21:42.124757+00:00",
-      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@c281f7e6260a5ac2e55c5462e8478b5764ed92e1",
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@58e0290491bb73a42d28739b8681b925cd74f500",
       "status": "rejected"
     },
     "cycjimmy/semantic-release-action": {
@@ -922,8 +939,8 @@
       "status": "admitted"
     },
     "eyupio/zoomies": {
-      "checked_at": "2026-12-19T10:21:42.124757+00:00",
-      "reason": "No action.yml or action.yaml at eyupio/zoomies@4dc0ea2f19e6709a388e9e42a772427bd8985156",
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "reason": "No action.yml or action.yaml at eyupio/zoomies@9c2036b803ccc4bd8c1ab1876a5a6189277af941",
       "status": "rejected"
     },
     "f/wvw.dev": {
@@ -972,7 +989,7 @@
       "status": "rejected"
     },
     "garagon/aguara": {
-      "checked_at": "2026-12-16T00:48:00.810216+00:00",
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1110,7 +1127,7 @@
       "status": "admitted"
     },
     "hffgzktbcc-blip/ounce-core": {
-      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1142,8 +1159,8 @@
       "status": "admitted"
     },
     "ipitio/backage": {
-      "checked_at": "2026-12-17T11:17:56.421734+00:00",
-      "reason": "No action.yml or action.yaml at ipitio/backage@74a624d9e0970720fe2221f65ef00c6af30b7e6d",
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "reason": "No action.yml or action.yaml at ipitio/backage@e022effd58f41ef19aca71fa0292859dbccf2b85",
       "status": "rejected"
     },
     "irgaly/xcode-cache": {
@@ -1228,7 +1245,7 @@
       "status": "rejected"
     },
     "kucherenko/jscpd": {
-      "checked_at": "2026-12-19T10:21:42.124757+00:00",
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1635,6 +1652,11 @@
       "reason": "No action.yml or action.yaml at relayrunner/relayrunner@d5dee093d3221b6427f86dee072bb51f91815bac",
       "status": "rejected"
     },
+    "rhobuild/runpool": {
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "reason": "No action.yml or action.yaml at rhobuild/runpool@22461560b8c54f18ac4e6806bc38a0694eabbf95",
+      "status": "rejected"
+    },
     "rjstone/discord-webhook-notify": {
       "checked_at": "2026-09-27T10:14:10.079085+00:00",
       "scanner_version": "1.30.1",
@@ -1821,6 +1843,11 @@
     "thelastbackspace/traceperf": {
       "checked_at": "2026-11-17T13:54:34.572670+00:00",
       "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
+    },
+    "thiagodmont/towerline": {
+      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "reason": "No action.yml or action.yaml at thiagodmont/towerline@5542fb4186dde202c7e10e027ffea3e5fa7e87f4",
       "status": "rejected"
     },
     "tiangolo/issue-manager": {
@@ -2025,7 +2052,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-25T11:50:22.321842+00:00",
+  "checked_at": "2026-12-26T11:19:01.089939+00:00",
   "errors": [],
-  "inspected": 7
+  "inspected": 13
 }
