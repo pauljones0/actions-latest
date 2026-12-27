@@ -1,8 +1,6 @@
 {
   "admitted": [
-    "brunnojob/stackatlas",
-    "brunnojob/patchscope",
-    "brunnojob/cifuse"
+    "brunnojob/reporelief"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -402,8 +400,8 @@
       "status": "rejected"
     },
     "Sarthzk/internship-tracker": {
-      "checked_at": "2026-12-20T10:28:04.359063+00:00",
-      "reason": "No action.yml or action.yaml at Sarthzk/internship-tracker@2761bde9c34487922e7d8f3949ee4861daed1846",
+      "checked_at": "2026-12-27T11:28:54.594892+00:00",
+      "reason": "No action.yml or action.yaml at Sarthzk/internship-tracker@be2cb0f6da59ecd4aa1108af8cdadeae15719368",
       "status": "rejected"
     },
     "SecOpsNews/news": {
@@ -453,6 +451,11 @@
       "scanner_version": "1.30.1",
       "source_sha": "d960de1c433a1b050d2509f04d94a60e3cabaaf0",
       "status": "admitted"
+    },
+    "VOID-Anonymity/V.O.I.D-VPN_Bypass": {
+      "checked_at": "2026-12-27T11:28:54.594892+00:00",
+      "reason": "No action.yml or action.yaml at VOID-Anonymity/V.O.I.D-VPN_Bypass@296df5c156cdaad1d5f6bf60a8d6216b016a2d47",
+      "status": "rejected"
     },
     "VeryGoodOpenSource/very_good_workflows": {
       "checked_at": "2026-12-10T20:21:21.569026+00:00",
@@ -677,6 +680,12 @@
       "checked_at": "2026-12-26T11:19:01.089939+00:00",
       "scanner_version": "1.30.1",
       "source_sha": "4aae47b97bcc84d5c2c5b2336f0d771e0b06f8c5",
+      "status": "admitted"
+    },
+    "brunnojob/reporelief": {
+      "checked_at": "2026-12-27T11:28:54.594892+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "4a5c2e79672fcd17991ff5f3fbc0edaedf84a2a4",
       "status": "admitted"
     },
     "brunnojob/stackatlas": {
@@ -1044,8 +1053,8 @@
       "status": "rejected"
     },
     "github/gh-aw": {
-      "checked_at": "2026-12-20T10:28:04.359063+00:00",
-      "reason": "No action.yml or action.yaml at github/gh-aw@efdf771a0edf583626c4676435536d26a3e5a40c",
+      "checked_at": "2026-12-27T11:28:54.594892+00:00",
+      "reason": "No action.yml or action.yaml at github/gh-aw@689209a7e092fcc65092cb9df0517d3c0379927b",
       "status": "rejected"
     },
     "githubnext/projections": {
@@ -1540,7 +1549,7 @@
       "status": "rejected"
     },
     "pipelab-org/pipelock": {
-      "checked_at": "2026-12-20T10:28:04.359063+00:00",
+      "checked_at": "2026-12-27T11:28:54.594892+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -1648,8 +1657,8 @@
       "status": "admitted"
     },
     "relayrunner/relayrunner": {
-      "checked_at": "2026-12-12T20:13:29.876538+00:00",
-      "reason": "No action.yml or action.yaml at relayrunner/relayrunner@d5dee093d3221b6427f86dee072bb51f91815bac",
+      "checked_at": "2026-12-27T11:28:54.594892+00:00",
+      "reason": "No action.yml or action.yaml at relayrunner/relayrunner@ce2ce3b4f5f93bab2e2f3463ab62c8f72ff454e3",
       "status": "rejected"
     },
     "rhobuild/runpool": {
@@ -2032,8 +2041,8 @@
       "status": "admitted"
     },
     "zhongfly/mpv-winbuild": {
-      "checked_at": "2026-12-20T10:28:04.359063+00:00",
-      "reason": "No action.yml or action.yaml at zhongfly/mpv-winbuild@4b2acbd735cb8ed6501fdcd910e152a84221163f",
+      "checked_at": "2026-12-27T11:28:54.594892+00:00",
+      "reason": "No action.yml or action.yaml at zhongfly/mpv-winbuild@1379aa1e4041613cf63c2b98a0bb4faddce84128",
       "status": "rejected"
     },
     "zhuyansen/new-term-radar": {
@@ -2052,7 +2061,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-26T11:19:01.089939+00:00",
+  "checked_at": "2026-12-27T11:28:54.594892+00:00",
   "errors": [],
-  "inspected": 13
+  "inspected": 7
 }

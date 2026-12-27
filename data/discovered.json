@@ -629,6 +629,35 @@
     "reviewed_at": null
   },
   {
+    "action": "brunnojob/reporelief",
+    "description": "Scan a checkout for maintenance gaps and export a Markdown, JSON, or SARIF report.",
+    "category": "Discovered",
+    "tags": [
+      "automation",
+      "code-review",
+      "developer-tools",
+      "documentation",
+      "github-pages",
+      "javascript",
+      "nodejs",
+      "open-source",
+      "static-analysis",
+      "technical-debt",
+      "testing"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/brunnojob/reporelief/tree/4a5c2e79672fcd17991ff5f3fbc0edaedf84a2a4",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "brunnojob/stackatlas",
     "description": "Validate a StackAtlas backup and flag domain renewals and unlinked infrastructure costs.",
     "category": "Discovered",
