@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-27T11:30:15.318454+00:00",
-  "published_at": "2026-12-27T11:30:13.689258+00:00",
+  "checked_at": "2026-12-28T13:46:05.520809+00:00",
+  "published_at": "2026-12-28T13:46:03.866217+00:00",
   "healthy": true,
   "reasons": [],
-  "actions": 683,
+  "actions": 686,
   "stale_observations": [],
   "update_errors": [],
   "scan_errors": [
@@ -16,10 +16,10 @@
     "bytecodealliance/actions"
   ],
   "security_counts": {
-    "clean": 600,
+    "clean": 602,
     "warning": 11,
     "blocked": 58,
-    "unknown": 7,
+    "unknown": 8,
     "stale": 0,
     "error": 7
   },

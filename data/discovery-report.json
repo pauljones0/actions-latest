@@ -1,6 +1,8 @@
 {
   "admitted": [
-    "brunnojob/reporelief"
+    "Albert-Weasker/niubigeo",
+    "hashgraph-online/blood-scanner",
+    "Priyanshu-byte-coder/contributor-magnet"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -37,6 +39,12 @@
       "checked_at": "2026-10-24T09:10:13.944715+00:00",
       "scanner_version": "1.30.1",
       "source_sha": "87e138cdcca2e2929073bb913212dc06769087fc",
+      "status": "admitted"
+    },
+    "Albert-Weasker/niubigeo": {
+      "checked_at": "2026-12-28T13:44:05.104632+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "7e3133de7a09d47bd3c12ea13c7e35703845a6f7",
       "status": "admitted"
     },
     "Aletheore/Aletheore": {
@@ -288,6 +296,11 @@
       "reason": "No action.yml or action.yaml at MauroDruwel/NIMStats@c1a419e6b556d917b90004ecbe15b23b6db1ed10",
       "status": "rejected"
     },
+    "MechanicalFlower/godot-template": {
+      "checked_at": "2026-12-28T13:44:05.104632+00:00",
+      "reason": "No action.yml or action.yaml at MechanicalFlower/godot-template@7ace2bc1f732ae49739bcb5413c7e11cb016a670",
+      "status": "rejected"
+    },
     "Mic92/hestia": {
       "checked_at": "2026-09-22T09:30:22.736679+00:00",
       "scanner_version": "1.30.1",
@@ -363,6 +376,12 @@
       "reason": "No action.yml or action.yaml at Pradumnasaraf/DevOps@27e3f647bcbf1886bcc26887db4476aa2b0e582e",
       "status": "rejected"
     },
+    "Priyanshu-byte-coder/contributor-magnet": {
+      "checked_at": "2026-12-28T13:44:05.104632+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "e05b403714cda1229cba9b493538ab7e729e0cce",
+      "status": "admitted"
+    },
     "ProxyScrape/free-proxy-list": {
       "checked_at": "2026-12-24T11:58:58.638400+00:00",
       "reason": "No action.yml or action.yaml at ProxyScrape/free-proxy-list@449fd62c8838fe597768a06e91878c79c2dd15ad",
@@ -395,8 +414,8 @@
       "status": "rejected"
     },
     "RookieEnough/Morphe-AutoBuilds": {
-      "checked_at": "2026-11-27T14:26:42.118723+00:00",
-      "reason": "No action.yml or action.yaml at RookieEnough/Morphe-AutoBuilds@88faa8c0c3ba338f6fb2ec4102da34130edc48cc",
+      "checked_at": "2026-12-28T13:44:05.104632+00:00",
+      "reason": "No action.yml or action.yaml at RookieEnough/Morphe-AutoBuilds@1cf49ed2b84e30f8eb16c666aedffdbec2e1aa14",
       "status": "rejected"
     },
     "Sarthzk/internship-tracker": {
@@ -431,8 +450,8 @@
       "status": "rejected"
     },
     "Thordata/awesome-free-proxy-list": {
-      "checked_at": "2026-12-12T20:13:29.876538+00:00",
-      "reason": "No action.yml or action.yaml at Thordata/awesome-free-proxy-list@9337370662e9c1fe0cf7d857c2fdbb3f843039c4",
+      "checked_at": "2026-12-28T13:44:05.104632+00:00",
+      "reason": "No action.yml or action.yaml at Thordata/awesome-free-proxy-list@8b51b731815a2d93f706f527d5fc68c5950c60d3",
       "status": "rejected"
     },
     "ThreeMoonsLab/agents-shipgate": {
@@ -885,8 +904,8 @@
       "status": "rejected"
     },
     "djunekz/termux-app-store": {
-      "checked_at": "2026-12-17T11:17:56.421734+00:00",
-      "reason": "No action.yml or action.yaml at djunekz/termux-app-store@579ab9fc327b63645812edcb46cca89308f61382",
+      "checked_at": "2026-12-28T13:44:05.104632+00:00",
+      "reason": "No action.yml or action.yaml at djunekz/termux-app-store@af2592e02a44605b32085fd8e981ddc60551bde8",
       "status": "rejected"
     },
     "docker/actions-toolkit": {
@@ -1113,6 +1132,12 @@
       "checked_at": "2026-11-24T15:20:57.267879+00:00",
       "reason": "No action.yml or action.yaml at haidang666/awesome-tool-for-readme-profile@79e0ec189111d0cf15fb11376249fbfe3ff5f344",
       "status": "rejected"
+    },
+    "hashgraph-online/blood-scanner": {
+      "checked_at": "2026-12-28T13:44:05.104632+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "ca74df14855c1bbe9e7d059eaf73f01b22f78ec7",
+      "status": "admitted"
     },
     "headlesshq/mc-runtime-test": {
       "checked_at": "2026-12-13T19:33:56.721276+00:00",
@@ -1808,8 +1833,8 @@
       "status": "rejected"
     },
     "supercorp-ai/superci": {
-      "checked_at": "2026-12-19T10:21:42.124757+00:00",
-      "reason": "No action.yml or action.yaml at supercorp-ai/superci@c887496659a072e7c3cfaaf1092f0119d0812a89",
+      "checked_at": "2026-12-28T13:44:05.104632+00:00",
+      "reason": "No action.yml or action.yaml at supercorp-ai/superci@e673a6be39bdc5de236852614e614451c11def4b",
       "status": "rejected"
     },
     "suzuki-shunsuke/ghalint": {
@@ -2061,7 +2086,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-27T11:28:54.594892+00:00",
+  "checked_at": "2026-12-28T13:44:05.104632+00:00",
   "errors": [],
-  "inspected": 7
+  "inspected": 8
 }
