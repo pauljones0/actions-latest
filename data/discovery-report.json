@@ -1,8 +1,8 @@
 {
   "admitted": [
-    "Albert-Weasker/niubigeo",
-    "hashgraph-online/blood-scanner",
-    "Priyanshu-byte-coder/contributor-magnet"
+    "creyD/prettier_action",
+    "ShintoKosei/apple-cross-action",
+    "cypress-io/github-action"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -155,6 +155,11 @@
       "reason": "No action.yml or action.yaml at HengXin666/BiLiBiLi_DanMu_Crawling@6e071f57cf2633da75c674c0188ca0dab82a7f38",
       "status": "rejected"
     },
+    "Highnorthpatch65/github-desktop-portable": {
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "reason": "No action.yml or action.yaml at Highnorthpatch65/github-desktop-portable@6d6ccf9b76fad05d885ab469f4c50848e8245ef0",
+      "status": "rejected"
+    },
     "HoussemDellai/github-actions-course": {
       "checked_at": "2026-11-18T13:30:26.544589+00:00",
       "reason": "No action.yml or action.yaml at HoussemDellai/github-actions-course@ef48d9c7bd62de559c4a7de3d591708d2c2b76f9",
@@ -291,6 +296,11 @@
       "reason": "No action.yml or action.yaml at LindseyB/dummy@394311800eafa7ebf441592185b4f169ff6ffa79",
       "status": "rejected"
     },
+    "LuanRoger/electron-shadcn": {
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "reason": "No action.yml or action.yaml at LuanRoger/electron-shadcn@dac047fd7bad13dddb7ec6e946ee927e3468116d",
+      "status": "rejected"
+    },
     "MauroDruwel/NIMStats": {
       "checked_at": "2026-12-23T11:52:40.096022+00:00",
       "reason": "No action.yml or action.yaml at MauroDruwel/NIMStats@c1a419e6b556d917b90004ecbe15b23b6db1ed10",
@@ -335,8 +345,8 @@
       "status": "rejected"
     },
     "NVIDIA/SkillEvaluator": {
-      "checked_at": "2026-12-11T21:30:17.863860+00:00",
-      "reason": "No action.yml or action.yaml at NVIDIA/SkillEvaluator@e4738f5b1bfdf109198dd8fa6889116fb192cafe",
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "reason": "No action.yml or action.yaml at NVIDIA/SkillEvaluator@6354459ff0d59262fa66f0bc397d63fee46eb3fe",
       "status": "rejected"
     },
     "NitpickCode/Nitpick": {
@@ -398,8 +408,8 @@
       "status": "rejected"
     },
     "RamiKrispin/useR2024-pipeline-workshop": {
-      "checked_at": "2026-12-14T21:44:18.176245+00:00",
-      "reason": "No action.yml or action.yaml at RamiKrispin/useR2024-pipeline-workshop@69757fd077cd6cd46eb9a5901b1b8d35a0875b0e",
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "reason": "No action.yml or action.yaml at RamiKrispin/useR2024-pipeline-workshop@a9e941c9fa43e8989295f340907f744223d6a2af",
       "status": "rejected"
     },
     "Readme-Workflows/recent-activity": {
@@ -428,9 +438,15 @@
       "reason": "No action.yml or action.yaml at SecOpsNews/news@9392cb4578297b349845c1391a4f220219e13da3",
       "status": "rejected"
     },
+    "ShintoKosei/apple-cross-action": {
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "896591db19037a7ce7ddce045b992520d97e8e6a",
+      "status": "admitted"
+    },
     "SpaceTimee/Fusion-JetBrainsMapleMono": {
-      "checked_at": "2026-12-16T15:40:39.795766+00:00",
-      "reason": "No action.yml or action.yaml at SpaceTimee/Fusion-JetBrainsMapleMono@908ba6a6340b95da6a9fcbea1fb5b2f90640694a",
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "reason": "No action.yml or action.yaml at SpaceTimee/Fusion-JetBrainsMapleMono@083ba55a1054b2dfb08a25dfe8045b4f40a73abf",
       "status": "rejected"
     },
     "Teamwork/github-sync": {
@@ -510,8 +526,8 @@
       "status": "admitted"
     },
     "actions/actions-runner-controller": {
-      "checked_at": "2026-12-17T11:17:56.421734+00:00",
-      "reason": "No action.yml or action.yaml at actions/actions-runner-controller@13ba955a1c3424ae626b7f5fa3afdbd43598e3e5",
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "reason": "No action.yml or action.yaml at actions/actions-runner-controller@a8d2b334f2b55a04949c7d7017b049d157917d26",
       "status": "rejected"
     },
     "actions/scaleset": {
@@ -824,6 +840,12 @@
       "source_sha": "092cfbf23c7572d3b5d55be3d667ede3df412e52",
       "status": "admitted"
     },
+    "creyD/prettier_action": {
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "73fbcf7c06c0cc7699943d827788e4fc9d28830e",
+      "status": "admitted"
+    },
     "cucuwang/geoptimize": {
       "checked_at": "2026-09-26T09:34:33.065894+00:00",
       "scanner_version": "1.30.1",
@@ -839,6 +861,12 @@
       "checked_at": "2026-10-09T11:32:08.649652+00:00",
       "scanner_version": "1.30.1",
       "source_sha": "7261f53f41d97434955b6ca5e26a2b0805f0cba2",
+      "status": "admitted"
+    },
+    "cypress-io/github-action": {
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "ad8a3f111df5fcc7ff5670e01e816ccddfd2b5d7",
       "status": "admitted"
     },
     "danger/danger-js": {
@@ -1150,8 +1178,8 @@
       "status": "rejected"
     },
     "hect0x7/JMComic-Crawler-Python": {
-      "checked_at": "2026-12-03T04:22:58.887357+00:00",
-      "reason": "No action.yml or action.yaml at hect0x7/JMComic-Crawler-Python@f60b752c771dbc50212a7c9b7929951573c76001",
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "reason": "No action.yml or action.yaml at hect0x7/JMComic-Crawler-Python@67e619370dff6e75851bfa6aff953095bec4e852",
       "status": "rejected"
     },
     "hermes-labs-ai/lintlang": {
@@ -1669,6 +1697,11 @@
       "reason": "No action.yml or action.yaml at randifajar/developer-portfolio@77e50fc98f198e1ec7c83e293baa711c7972324f",
       "status": "rejected"
     },
+    "ravilab619/braintrust-data": {
+      "checked_at": "2026-12-29T13:10:06.583372+00:00",
+      "reason": "No action.yml or action.yaml at ravilab619/braintrust-data@d2834756682d0fbe5e620d4f7be2d163a4f352f0",
+      "status": "rejected"
+    },
     "reagento/relator": {
       "checked_at": "2026-11-27T14:26:42.118723+00:00",
       "scanner_version": "1.30.1",
@@ -2086,7 +2119,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-28T13:44:05.104632+00:00",
+  "checked_at": "2026-12-29T13:10:06.583372+00:00",
   "errors": [],
-  "inspected": 8
+  "inspected": 11
 }
