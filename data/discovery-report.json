@@ -1,8 +1,6 @@
 {
   "admitted": [
-    "creyD/prettier_action",
-    "ShintoKosei/apple-cross-action",
-    "cypress-io/github-action"
+    "kentaro-m/auto-assign-action"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -255,6 +253,11 @@
       "reason": "No action.yml or action.yaml at KaelLee335/enterprise-support-agent-v2@d9269cdd678c9eedc43c85c9954576612ed2eff2",
       "status": "rejected"
     },
+    "KenMwaura1/Fast-Api-example": {
+      "checked_at": "2026-12-30T12:20:57.300554+00:00",
+      "reason": "No action.yml or action.yaml at KenMwaura1/Fast-Api-example@82144cb75997d5f2d9f4b1ed99220422c129cb23",
+      "status": "rejected"
+    },
     "Kesin11/CIAnalyzer": {
       "checked_at": "2026-12-13T19:33:56.721276+00:00",
       "reason": "No action.yml or action.yaml at Kesin11/CIAnalyzer@4dfef1dd15dddb0588c1e7b98fc00968879e543b",
@@ -302,8 +305,8 @@
       "status": "rejected"
     },
     "MauroDruwel/NIMStats": {
-      "checked_at": "2026-12-23T11:52:40.096022+00:00",
-      "reason": "No action.yml or action.yaml at MauroDruwel/NIMStats@c1a419e6b556d917b90004ecbe15b23b6db1ed10",
+      "checked_at": "2026-12-30T12:20:57.300554+00:00",
+      "reason": "No action.yml or action.yaml at MauroDruwel/NIMStats@48e9f0646b58b4973cb8a15068948b985df8bbe0",
       "status": "rejected"
     },
     "MechanicalFlower/godot-template": {
@@ -335,8 +338,8 @@
       "status": "admitted"
     },
     "MohammadBahemmat/V2ray-Collector": {
-      "checked_at": "2026-12-23T11:52:40.096022+00:00",
-      "reason": "No action.yml or action.yaml at MohammadBahemmat/V2ray-Collector@b8908145bdba559ddb28c659187a4d6ef666e9a9",
+      "checked_at": "2026-12-30T12:20:57.300554+00:00",
+      "reason": "No action.yml or action.yaml at MohammadBahemmat/V2ray-Collector@6f6c2e66cb9ae33a58bdba27be030cae4c5fae69",
       "status": "rejected"
     },
     "MustacheCase/zanadir": {
@@ -710,6 +713,11 @@
       "scanner_version": "1.30.1",
       "source_sha": "606aaebfe1a5617c6da99c8df8b3856fff9f97ef",
       "status": "admitted"
+    },
+    "brunnojob/devrescue": {
+      "checked_at": "2026-12-30T12:20:57.300554+00:00",
+      "reason": "No supported numeric version tags to observe",
+      "status": "rejected"
     },
     "brunnojob/patchscope": {
       "checked_at": "2026-12-26T11:19:01.089939+00:00",
@@ -1285,6 +1293,12 @@
       "reason": "No action.yml or action.yaml at kdeldycke/repomatic@98918d7fd60e3a943e752b7231181fd3d913642d",
       "status": "rejected"
     },
+    "kentaro-m/auto-assign-action": {
+      "checked_at": "2026-12-30T12:20:57.300554+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "08e722927f78bb79a0081e4e4289a55ee9764971",
+      "status": "admitted"
+    },
     "kerlenton/mcpsnoop": {
       "checked_at": "2026-10-03T10:05:17.356534+00:00",
       "scanner_version": "1.30.1",
@@ -1597,8 +1611,8 @@
       "status": "rejected"
     },
     "pierridotite/mobile-agent-testers": {
-      "checked_at": "2026-12-21T12:23:56.896809+00:00",
-      "reason": "No action.yml or action.yaml at pierridotite/mobile-agent-testers@69f12cb89219e87fb6d9d2806348623927cf93c6",
+      "checked_at": "2026-12-30T12:20:57.300554+00:00",
+      "reason": "No action.yml or action.yaml at pierridotite/mobile-agent-testers@1e504e6423bc52c5d9c855d65b186d88f22c46c3",
       "status": "rejected"
     },
     "pipelab-org/pipelock": {
@@ -1841,7 +1855,7 @@
       "status": "rejected"
     },
     "srpadmanabhuni/agentest": {
-      "checked_at": "2026-12-23T11:52:40.096022+00:00",
+      "checked_at": "2026-12-30T12:20:57.300554+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -2119,7 +2133,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-29T13:10:06.583372+00:00",
+  "checked_at": "2026-12-30T12:20:57.300554+00:00",
   "errors": [],
-  "inspected": 11
+  "inspected": 7
 }

@@ -2077,6 +2077,27 @@
     "reviewed_at": null
   },
   {
+    "action": "kentaro-m/auto-assign-action",
+    "description": "Add reviewers to pull requests when pull requests are opened.",
+    "category": "Discovered",
+    "tags": [
+      "my-portfolio",
+      "pull-request",
+      "workflow"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/kentaro-m/auto-assign-action/tree/08e722927f78bb79a0081e4e4289a55ee9764971",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "kerlenton/mcpsnoop",
     "description": "Fail CI on what an MCP server actually did on the wire, and file every finding as a code scanning alert.",
     "category": "Discovered",
