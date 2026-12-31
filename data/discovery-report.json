@@ -1,7 +1,5 @@
 {
-  "admitted": [
-    "kentaro-m/auto-assign-action"
-  ],
+  "admitted": [],
   "candidates": {
     "15H4NT/Grade-Prophet": {
       "checked_at": "2026-12-05T13:51:58.121341+00:00",
@@ -295,8 +293,8 @@
       "status": "rejected"
     },
     "LindseyB/dummy": {
-      "checked_at": "2026-12-24T11:58:58.638400+00:00",
-      "reason": "No action.yml or action.yaml at LindseyB/dummy@394311800eafa7ebf441592185b4f169ff6ffa79",
+      "checked_at": "2026-12-31T12:45:33.625691+00:00",
+      "reason": "No action.yml or action.yaml at LindseyB/dummy@be87b51c209d41bdbc8627ea34748b8b48e6f968",
       "status": "rejected"
     },
     "LuanRoger/electron-shadcn": {
@@ -396,8 +394,8 @@
       "status": "admitted"
     },
     "ProxyScrape/free-proxy-list": {
-      "checked_at": "2026-12-24T11:58:58.638400+00:00",
-      "reason": "No action.yml or action.yaml at ProxyScrape/free-proxy-list@449fd62c8838fe597768a06e91878c79c2dd15ad",
+      "checked_at": "2026-12-31T12:45:33.625691+00:00",
+      "reason": "No action.yml or action.yaml at ProxyScrape/free-proxy-list@aa7cef3200d01ee28d07af322d883f2beabc9d81",
       "status": "rejected"
     },
     "RamiKrispin/ai-dev-2024-ml-workshop": {
@@ -480,8 +478,8 @@
       "status": "admitted"
     },
     "TideDra/zotero-arxiv-daily": {
-      "checked_at": "2026-12-01T23:15:12.637424+00:00",
-      "reason": "No action.yml or action.yaml at TideDra/zotero-arxiv-daily@808e6a05e9db02ab946744a331a2ee3f922e4d12",
+      "checked_at": "2026-12-31T12:45:33.625691+00:00",
+      "reason": "No action.yml or action.yaml at TideDra/zotero-arxiv-daily@d5691edb411ab3799cf07c3c153a2152ee39a553",
       "status": "rejected"
     },
     "UiPath/coder_eval": {
@@ -563,6 +561,11 @@
       "scanner_version": "1.30.0",
       "source_sha": "f41b281d09625079ca2b3f0e60165e4d975f991d",
       "status": "admitted"
+    },
+    "akshaysharma1088/dataranger": {
+      "checked_at": "2026-12-31T12:45:33.625691+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
     },
     "alirezaeiii/TMDb-Compose-Playground": {
       "checked_at": "2026-11-17T13:54:34.572670+00:00",
@@ -654,9 +657,14 @@
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
+    "ashishtiwari03/work-in-germany": {
+      "checked_at": "2026-12-31T12:45:33.625691+00:00",
+      "reason": "No action.yml or action.yaml at ashishtiwari03/work-in-germany@c15d60cb2f21d0bd0d5e64864bb639ac6c1d458b",
+      "status": "rejected"
+    },
     "ashleymavericks/ashleymavericks": {
-      "checked_at": "2026-11-11T12:13:33.931925+00:00",
-      "reason": "No action.yml or action.yaml at ashleymavericks/ashleymavericks@9ade3f1771a8337736657318fe6a99ec7e09be2c",
+      "checked_at": "2026-12-31T12:45:33.625691+00:00",
+      "reason": "No action.yml or action.yaml at ashleymavericks/ashleymavericks@c2a25ac9664cd78027c61c3292ac962a259873af",
       "status": "rejected"
     },
     "ashtanko/flutter_bloc_app_template": {
@@ -1379,7 +1387,7 @@
       "status": "admitted"
     },
     "loophalt/loophalt": {
-      "checked_at": "2026-12-24T11:58:58.638400+00:00",
+      "checked_at": "2026-12-31T12:45:33.625691+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -2133,7 +2141,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-30T12:20:57.300554+00:00",
+  "checked_at": "2026-12-31T12:45:33.625691+00:00",
   "errors": [],
   "inspected": 7
 }
