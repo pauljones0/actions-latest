@@ -1,5 +1,7 @@
 {
-  "admitted": [],
+  "admitted": [
+    "taiki-e/create-gh-release-action"
+  ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
       "checked_at": "2026-12-05T13:51:58.121341+00:00",
@@ -108,6 +110,11 @@
       "scanner_version": "1.30.1",
       "source_sha": "2d1f442621614d9c9154c0a7780e21257c524ec1",
       "status": "admitted"
+    },
+    "Defelo/nixpkgs-review-gha": {
+      "checked_at": "2027-01-01T13:15:32.187325+00:00",
+      "reason": "No action.yml or action.yaml at Defelo/nixpkgs-review-gha@13a455c5d5b9f4dca3a5365f74a49aebaf5c7e49",
+      "status": "rejected"
     },
     "DenverCoder1/DenverCoder1": {
       "checked_at": "2026-12-06T13:59:46.916004+00:00",
@@ -547,8 +554,8 @@
       "status": "rejected"
     },
     "agentrail-co/agentrail": {
-      "checked_at": "2026-12-25T11:50:22.321842+00:00",
-      "reason": "No action.yml or action.yaml at agentrail-co/agentrail@f207877fc668c0b0d698a7a669d668b20a354165",
+      "checked_at": "2027-01-01T13:15:32.187325+00:00",
+      "reason": "No action.yml or action.yaml at agentrail-co/agentrail@303d4698f76856f7026a070d8cf34a4fcb6f6f2f",
       "status": "rejected"
     },
     "agentrail-co/software-factory": {
@@ -1016,8 +1023,8 @@
       "status": "rejected"
     },
     "f/wvw.dev": {
-      "checked_at": "2026-12-13T19:33:56.721276+00:00",
-      "reason": "No action.yml or action.yaml at f/wvw.dev@42761eae8dea6259e9df261411a7cf1c3bb500f7",
+      "checked_at": "2027-01-01T13:15:32.187325+00:00",
+      "reason": "No action.yml or action.yaml at f/wvw.dev@1976ff7722c58c090861860dd1dde5f335aebf20",
       "status": "rejected"
     },
     "f2calv/yamlizr": {
@@ -1036,8 +1043,8 @@
       "status": "rejected"
     },
     "fastapi/full-stack-fastapi-template": {
-      "checked_at": "2026-11-03T12:25:18.945096+00:00",
-      "reason": "No action.yml or action.yaml at fastapi/full-stack-fastapi-template@9c81b46ff7e250fffdbfa1b258746c849f9bcbb4",
+      "checked_at": "2027-01-01T13:15:32.187325+00:00",
+      "reason": "No action.yml or action.yaml at fastapi/full-stack-fastapi-template@72214c573fb2cdf3d234382ca0a0890c00b8234c",
       "status": "rejected"
     },
     "fatwang2/awesome-jev": {
@@ -1791,6 +1798,11 @@
       "source_sha": "85d8eb6943dd77b2dfdc5ce98a6dc418cd17b30a",
       "status": "admitted"
     },
+    "sagarithm/sagarithm": {
+      "checked_at": "2027-01-01T13:15:32.187325+00:00",
+      "reason": "No action.yml or action.yaml at sagarithm/sagarithm@701bccb6d824ca36a3db8459a4a3ed6f954935e5",
+      "status": "rejected"
+    },
     "sandro2211/powerbi-ml-insight-engine": {
       "checked_at": "2026-12-22T12:10:50.851679+00:00",
       "reason": "No action.yml or action.yaml at sandro2211/powerbi-ml-insight-engine@484d2467dadcd8315759847f5b47010f96619932",
@@ -1918,6 +1930,12 @@
       "checked_at": "2026-11-12T13:19:38.892595+00:00",
       "reason": "No action.yml or action.yaml at synacktiv/octoscan@9ec236ebfcc8fbc5421cf8dff4dd2313ca932866",
       "status": "rejected"
+    },
+    "taiki-e/create-gh-release-action": {
+      "checked_at": "2027-01-01T13:15:32.187325+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "4da405b48bfd8935f321d525f3ae275872480eb5",
+      "status": "admitted"
     },
     "tailcallhq/gh-workflow": {
       "checked_at": "2026-10-10T10:50:14.851620+00:00",
@@ -2141,7 +2159,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2026-12-31T12:45:33.625691+00:00",
+  "checked_at": "2027-01-01T13:15:32.187325+00:00",
   "errors": [],
-  "inspected": 7
+  "inspected": 6
 }

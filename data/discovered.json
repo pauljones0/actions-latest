@@ -3413,6 +3413,23 @@
     "reviewed_at": null
   },
   {
+    "action": "taiki-e/create-gh-release-action",
+    "description": "GitHub Action for creating GitHub Releases based on changelog",
+    "category": "Discovered",
+    "tags": [],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/taiki-e/create-gh-release-action/tree/4da405b48bfd8935f321d525f3ae275872480eb5",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "Teamwork/github-sync",
     "description": "This action helps you to sync your PRs with tasks in Teamwork to streamline team collaboration and your development workflows.",
     "category": "Discovered",
