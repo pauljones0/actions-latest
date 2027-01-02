@@ -6,7 +6,7 @@
 
 Stored observations outside the 72-hour window: 0.
 
-691 catalog entries. 7 action-specific fetch/scan failures; 0 reviews invalidated by revision changes; 541 historical guidance reviews.
+693 catalog entries. 7 action-specific fetch/scan failures; 0 reviews invalidated by revision changes; 541 historical guidance reviews.
 
 Routine observations and compatible Python/tool maintenance are automatic. Historical editorial reviews are a backlog, not a reason to stop all updates.
 
@@ -16,7 +16,7 @@ Routine observations and compatible Python/tool maintenance are automatic. Histo
 
 | Action | Why it is here | Next step |
 | --- | --- | --- |
-| [asklokesh/loki-mode](https://github.com/asklokesh/loki-mode/tree/ee215f97e7d8e684509662ed315cfa5bd1bbe77b/) | Fetch or scan failed: No action.yml or action.yaml at asklokesh/loki-mode@ee215f97e7d8e684509662ed315cfa5bd1bbe77b | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review asklokesh/loki-mode`. |
+| [asklokesh/loki-mode](https://github.com/asklokesh/loki-mode/tree/771006e769c8a835ff9e5a5cefc4d5da247cb51f/) | Fetch or scan failed: No action.yml or action.yaml at asklokesh/loki-mode@771006e769c8a835ff9e5a5cefc4d5da247cb51f | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review asklokesh/loki-mode`. |
 | [aalsanie/shamash](https://github.com/aalsanie/shamash/tree/63234551db917159032d120df875d668039dbc54/) | Fetch or scan failed: No action.yml or action.yaml at aalsanie/shamash@63234551db917159032d120df875d668039dbc54 | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review aalsanie/shamash`. |
 | [asdf-vm/actions](https://github.com/asdf-vm/actions/tree/b7bcd026f18772e44fe1026d729e1611cc435d47/) | Fetch or scan failed: No action.yml or action.yaml at asdf-vm/actions@b7bcd026f18772e44fe1026d729e1611cc435d47 | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review asdf-vm/actions`. |
 | [actions/actions-sync](https://github.com/actions/actions-sync/tree/e0ceb2ddae6eb7a5b609770e3793738f796b13ac/) | Fetch or scan failed: No action.yml or action.yaml at actions/actions-sync@e0ceb2ddae6eb7a5b609770e3793738f796b13ac | Inspect the immutable source. For a missing root manifest, check subdirectory actions; for a transient failure, rerun refresh. Never mark this clean. Run `uv run python manage.py review actions/actions-sync`. |

@@ -1,6 +1,7 @@
 {
   "admitted": [
-    "taiki-e/create-gh-release-action"
+    "crazy-max/ghaction-upx",
+    "crazy-max/ghaction-import-gpg"
   ],
   "candidates": {
     "15H4NT/Grade-Prophet": {
@@ -80,6 +81,11 @@
     "Cloud-CV/EvalAI": {
       "checked_at": "2026-12-24T11:58:58.638400+00:00",
       "reason": "No action.yml or action.yaml at Cloud-CV/EvalAI@07ca727f845751b795b985391709258109e88d0c",
+      "status": "rejected"
+    },
+    "CloudDevOpsHub/MultiCloud-DevOps-AI-Challenge": {
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
+      "reason": "No action.yml or action.yaml at CloudDevOpsHub/MultiCloud-DevOps-AI-Challenge@294e5c8f68142e86728aa7129c349c0987a1c5a7",
       "status": "rejected"
     },
     "CodelyTV/pr-size-labeler": {
@@ -185,8 +191,8 @@
       "status": "rejected"
     },
     "ITJoker233/BingPicApi": {
-      "checked_at": "2026-12-26T11:19:01.089939+00:00",
-      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@9cddc286f4c890fe61c57283b301e56e885a3763",
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
+      "reason": "No action.yml or action.yaml at ITJoker233/BingPicApi@84ca1394af24c18cbf59c4becc306bc12a048ac9",
       "status": "rejected"
     },
     "Ikalus1988/MisakaNet": {
@@ -365,6 +371,11 @@
     },
     "Nuitka/Nuitka-Action": {
       "checked_at": "2026-11-28T13:42:21.758004+00:00",
+      "reason": "Default-branch action manifest has blocking findings",
+      "status": "rejected"
+    },
+    "OWASP/www-project-api-security-testing-framework": {
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -559,8 +570,8 @@
       "status": "rejected"
     },
     "agentrail-co/software-factory": {
-      "checked_at": "2026-12-24T11:58:58.638400+00:00",
-      "reason": "No action.yml or action.yaml at agentrail-co/software-factory@43b27ad91e754e44c9bb1ced0b2add9a88e69c2b",
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
+      "reason": "No action.yml or action.yaml at agentrail-co/software-factory@70b0a29cf3f197a69a27b80ed930ab634c346e91",
       "status": "rejected"
     },
     "akiomik/mado": {
@@ -863,6 +874,18 @@
       "source_sha": "092cfbf23c7572d3b5d55be3d667ede3df412e52",
       "status": "admitted"
     },
+    "crazy-max/ghaction-import-gpg": {
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "2ec8fca1bdf3eb4ea53e2e888e52e39e6c4a7ea3",
+      "status": "admitted"
+    },
+    "crazy-max/ghaction-upx": {
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
+      "scanner_version": "1.30.1",
+      "source_sha": "3bd03f070d33bddda16bb5f5fa9917526a42fe35",
+      "status": "admitted"
+    },
     "creyD/prettier_action": {
       "checked_at": "2026-12-29T13:10:06.583372+00:00",
       "scanner_version": "1.30.1",
@@ -876,8 +899,8 @@
       "status": "admitted"
     },
     "cybersecsi/RAUDI": {
-      "checked_at": "2026-12-26T11:19:01.089939+00:00",
-      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@58e0290491bb73a42d28739b8681b925cd74f500",
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
+      "reason": "No action.yml or action.yaml at cybersecsi/RAUDI@29353995a26dec29f044a582544560e545ffb616",
       "status": "rejected"
     },
     "cycjimmy/semantic-release-action": {
@@ -1090,8 +1113,8 @@
       "status": "admitted"
     },
     "gh-intel/sisakulint": {
-      "checked_at": "2026-12-22T12:10:50.851679+00:00",
-      "reason": "No action.yml or action.yaml at gh-intel/sisakulint@4a74b1dd0385e52eef468513ec0e2e3249868af0",
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
+      "reason": "No action.yml or action.yaml at gh-intel/sisakulint@fa753fab32095b63cb48acbbaddb1b76079a31ea",
       "status": "rejected"
     },
     "ghalactic/github-release-from-tag": {
@@ -1321,8 +1344,8 @@
       "status": "admitted"
     },
     "kkzzhizhou/scoop-apps": {
-      "checked_at": "2026-12-25T11:50:22.321842+00:00",
-      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@aac3f9bbc2a1ce344cdea329bf557a9871dac30e",
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
+      "reason": "No action.yml or action.yaml at kkzzhizhou/scoop-apps@39c830b44d29ad77cbb983ad1f26d1ae1bd608e7",
       "status": "rejected"
     },
     "koki-develop/ghasec": {
@@ -1336,7 +1359,7 @@
       "status": "rejected"
     },
     "kucherenko/jscpd": {
-      "checked_at": "2026-12-26T11:19:01.089939+00:00",
+      "checked_at": "2027-01-02T11:48:18.902371+00:00",
       "reason": "Default-branch action manifest has blocking findings",
       "status": "rejected"
     },
@@ -2159,7 +2182,7 @@
       "status": "rejected"
     }
   },
-  "checked_at": "2027-01-01T13:15:32.187325+00:00",
+  "checked_at": "2027-01-02T11:48:18.902371+00:00",
   "errors": [],
-  "inspected": 6
+  "inspected": 10
 }

@@ -1035,6 +1035,50 @@
     "reviewed_at": null
   },
   {
+    "action": "crazy-max/ghaction-import-gpg",
+    "description": "GitHub Action to easily import a GPG key",
+    "category": "Discovered",
+    "tags": [
+      "actions",
+      "git",
+      "gnupg",
+      "gnupg2",
+      "openpgp",
+      "signing"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/crazy-max/ghaction-import-gpg/tree/2ec8fca1bdf3eb4ea53e2e888e52e39e6c4a7ea3",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
+    "action": "crazy-max/ghaction-upx",
+    "description": "GitHub Action for UPX, the Ultimate Packer for eXecutables",
+    "category": "Discovered",
+    "tags": [
+      "actions",
+      "upx"
+    ],
+    "match_logic": "",
+    "requires": [],
+    "conflicts": [],
+    "permissions": {},
+    "auth": "",
+    "side_effects": [],
+    "performance": "",
+    "origin": "discovered",
+    "source_url": "https://github.com/crazy-max/ghaction-upx/tree/3bd03f070d33bddda16bb5f5fa9917526a42fe35",
+    "reviewed_sha": null,
+    "reviewed_at": null
+  },
+  {
     "action": "creyD/prettier_action",
     "description": "Automatically runs prettier on all your changes.",
     "category": "Discovered",
